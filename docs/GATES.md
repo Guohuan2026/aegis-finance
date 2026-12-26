@@ -41,34 +41,38 @@ aegis build --companyfacts data/raw/sec/2026-11-25/companyfacts/companyfacts_HSY
 aegis sample --db data/local/aegis_m1.duckdb --cik 47111 --basis latest --per-stratum 5 --seed 2026 --out docs/G1_EXPLAIN_SAMPLE.md
 ```
 
-## G6 Release: **under review** (2026-12-26; D-245 to D-249)
+## G6 Release: **closed with one waiver** (2026-12-26; recorded by Guohuan, D-250)
 
 The work is done in one private repository. The release is a second one: a copy of the files that may be published, made
-from one saved version (METHODOLOGY §36.1). The commits named here are those of the copy; the first, `fc70217`, was a
-trial in a private repository. A commit cannot hold the verdict on itself, so the commit under review says "under
-review", and the verdict goes into the next one, which changes words only and needs a green run too (D-246).
+from one saved version (METHODOLOGY §36.1). A first upload on 2026-12-25, `fc70217`, was a trial. It has another name
+now and stays private. The public repository was made anew on 2026-12-26 and starts with one clean commit, `d0f6cd0`,
+made from the saved version `90e010e`. That is the release commit that was reviewed.
+
+A commit cannot hold the verdict on itself. So `d0f6cd0` still says "under review", and the verdict stands in the next
+commit. That one changes documents only, which is checked on its difference. It needs a green run of its own and is
+searched like the first (D-246, D-247). Any other change opens the review again.
 
 One criterion is waived: the Excel check by a person's own hand (E5, D-249). A waiver does not turn a criterion into a
-pass (VALIDATION §1), so this gate cannot be recorded as passed. If every other criterion holds, it is closed with one
-waiver.
+pass (VALIDATION §1), so this gate is not recorded as passed. Every other criterion holds, and Guohuan closed it with
+one waiver.
+
+Codex reviewed the steps of the release (BBG, BBH). It has not reviewed the waiver or this verdict, because it was out
+of service that night; Guohuan told Claude to go on alone.
 
 | Criterion | Status | Evidence |
 |---|---|---|
-| On a clean machine, a fresh clone plus the documented commands and pinned tool versions reproduce the public fixture to canonical checksums | **Met** for the first commit, `fc70217`; to be repeated on the release commit | A new Linux machine of GitHub (Ubuntu 24.04, x86-64) clones the release, installs it with the lines of `docs/INSTALL.md` (uv 0.13.7, the lock file) and runs `aegis reproduce`: 21 of 21 checksums the same, 9 of 9 reports checked, 0 problems. A second one does the same with pip. Five fresh clones on the owner's Mac gave the same (`docs/REPRODUCIBILITY.md`). It needs no key and no connection, and it reads only files of the release: the public case, the assumption sets in `configs`, the cited tables in `data/curated`, and the reports with the two lists they cite. Codex agrees that a fresh machine of GitHub counts as a clean one (BBG3). |
-| CI green on the release commit | **Met** for `fc70217`; to be repeated on the release commit | Run 51858200474 (2026-12-25): both installs, both rebuilds, lint, format, and 1,944 tests passed, 53 skipped, none failed. The 53 need LibreOffice or files that are not published, and each says so (L15, L64). |
+| On a clean machine, a fresh clone plus the documented commands and pinned tool versions reproduce the public fixture to canonical checksums | **Met** | A new Linux machine of GitHub (Ubuntu 24.04, x86-64) cloned the release commit, installed it with the lines of `docs/INSTALL.md` (uv 0.13.7, the lock file) and ran `aegis reproduce`: 21 of 21 checksums the same, 9 of 9 reports checked, 0 problems. A second one did the same with pip. Six fresh clones on the owner's Mac gave the same (`docs/REPRODUCIBILITY.md`). It needs no key and no connection, and it reads only files of the release: the public case, the assumption sets in `configs`, the cited tables in `data/curated`, and the reports with the two lists they cite. Codex agrees that a fresh machine of GitHub counts as a clean one (BBG3). |
+| CI green on the release commit | **Met** | Run 51917057875 on `d0f6cd0` (2026-12-26): both installs, both rebuilds, lint, format, and 1,948 tests passed, 53 skipped, none failed. The 53 need LibreOffice or files that are not published, and each says so (L15, L64). |
 | Native Excel: open, edit and recalculate (E5), logged | **Not met; waived by Guohuan** (2026-12-26, D-249) | The exception: E5 asks for Guohuan's own hand, and no person has done the check. The reason: Claude did the steps in Excel for Mac on Guohuan's word, and what Excel stored was compared by a program: the model's values in the 452 cells of the statements and the valve, and LibreOffice's in all 4,411 formula cells, as published and after one change (D-243, `data/public/excel_check.json`). The approver: Guohuan, asked whether that is enough although the rule wants a person (L164). |
-| LIMITATIONS complete | **Met** for this version | All 167 numbered limits were read again on 2026-12-26 (D-249); 16 of them are closed, and the ten main ones stand first. |
-| Licensing review of every shipped file | **Met** for this version | `configs/release.toml` gives each file its decision, source and reason, `docs/RELEASE_SOURCES.md` the terms that were read; `aegis release check --final`: 0 problems (D-233, D-245). On 2026-12-26 the source of each of the 857 files was compared with that table: each has its terms there (D-249). A test fails on a new file without a decision. |
-| Nothing that was taken out can be read in an earlier commit or in the log of a run | **Open**, to be settled before H8 | `fc70217` still holds wording on a private part that Guohuan had taken out after it (D-246), and a public repository shows its whole history. Guohuan decided on 2026-12-26 that the public repository is made anew from the release version, with one clean commit, and that the trial stays private under another name (D-248). Neither is done yet. Before H8, every commit, run and page of the new repository is searched (METHODOLOGY §36.1, L167; Codex BBH1, BBH2). |
-| Guohuan approves the public release (H8) | **Open** | The repository is private. |
+| LIMITATIONS complete | **Met** | All 167 numbered limits were read again on 2026-12-26 (D-249). 16 of them are closed, and the ten main ones stand first. One was added with this verdict: what a person has read of the release (L168). |
+| Licensing review of every shipped file | **Met** | `configs/release.toml` gives each file its decision, source and reason, `docs/RELEASE_SOURCES.md` the terms that were read; `aegis release check --final`: 0 problems (D-233, D-245). On 2026-12-26 the source of each of the 857 files was compared with that table: each has its terms there (D-249). A test fails on a new file without a decision. |
+| Nothing that was taken out can be read in an earlier commit or in the log of a run | **Met** for `d0f6cd0` | The repository has one branch, one commit and no tag. Its commit, with author and message, its 857 files, the log of its run, and its page were searched for private files, private details, typed closes and the wording that was taken out: nothing was found. The run has no summary and no files, and there is no release, issue or pull request. The trial, whose commit still holds that wording, has another name and is private (D-248). The commit with this verdict is searched in the same way before the repository becomes public (METHODOLOGY §36.1, L167; Codex BBH1, BBH2). |
+| Guohuan approves the public release (H8) | **Decided by Guohuan** (2026-12-26, D-250) | Guohuan decided that the project becomes public if the run is green and the search finds nothing. A commit cannot name itself, so the last step is Guohuan's own act: they make the repository public by their own hand, after the run and the search of this commit. Until then it is private, so whoever finds this page in the public repository reads it after that step. The number of the commit and GitHub's id of the repository stand in the owner's private record. Before it they had read the README (L168). |
 | The condition of G3: the typed closes are compared with a second source | **Met** (2026-12-26, D-248) | Seven closes of 2026-11-27, Hershey's and six peers', were read on one website and typed. A Claude session read them on a second one, StockAnalysis, at Guohuan's direction (Codex BBH3): 7 of 7 are the same, to the cent, with the same listing and currency and without adjustment for dividends. The closes of the trading days before and after differ. No price is kept or published (L101). |
 
 The last row is older than this gate. When G3 passed, Codex asked for a second source for the typed closes before any
 public release (D-114), and it confirmed this on 2026-12-26 (BBG4): that no close is published, nor a number from which
 one could be worked out (H3, D-245, L166), does not show that they are right.
-
-The commit with the verdict may change documents only. That is checked on its difference, its run must be green, and
-Guohuan's approval names that very commit. Any other change opens the review again (Codex BBG7, D-247).
 
 ## G5 Reporting: **passed** (2026-12-18; recorded by Guohuan, D-213; criteria reviewed, D-212, Codex AAY)
 

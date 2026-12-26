@@ -3743,7 +3743,8 @@ support removes only sensitive data such as passwords. So:
 
 - The first upload, `fc70217`, was a trial in a private repository. It holds wording on a private part that Guohuan had
   taken out after it (D-246). No public version is built on it: the public repository is made anew from the release
-  version and starts with that one clean commit. The trial gets another name and stays private (Guohuan, D-248).
+  version and starts with that one clean commit. The trial has another name now and stays private (Guohuan, D-248,
+  D-250).
 - If something has to be taken out after an upload, one more commit does not repair it. The repository is made anew.
 - Before a repository is made public, everything that can be reached in it is searched, not only the newest commit: every
   commit with its author, message and tags; the summary, log and files of every run; and any release, issue or pull

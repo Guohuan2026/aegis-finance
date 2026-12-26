@@ -16,11 +16,16 @@ Guohuan waived it (last section).
 | 5 | fresh clone of commit `89a5dc6`, 2026-12-25 17:29 EST | the packages of `requirements-lock.txt` | 21 of 21 the same, 9 of 9 reports checked, 0 problems, 8.5 seconds | 1,975 passed, 32 skipped, 0 failed |
 | 6 | GitHub's copy of the public folder, commit `fc70217` (made from `89a5dc6`), on Linux, 2026-12-25 17:35 EST | the lines of [INSTALL.md](INSTALL.md), packages downloaded | 21 of 21 the same, 9 of 9 reports checked, 0 problems, 23.8 seconds | 1,944 passed, 53 skipped, 0 failed |
 | 7 | GitHub's copy of the same commit, on a second Linux machine at the same time | pip, as [INSTALL.md](INSTALL.md) says, packages downloaded | 21 of 21 the same, 9 of 9 reports checked, 0 problems, about 23 seconds | not run |
+| 8 | fresh clone of commit `90e010e`, the version that is published, 2026-12-26 02:31 EST | the packages of `requirements-lock.txt` | 21 of 21 the same, 9 of 9 reports checked, 0 problems, 8.5 seconds | 1,980 passed, 32 skipped, 0 failed |
+| 9 | GitHub's copy of the release commit `d0f6cd0` (made from `90e010e`), on Linux, 2026-12-26 02:43 EST | the lines of [INSTALL.md](INSTALL.md), packages downloaded | 21 of 21 the same, 9 of 9 reports checked, 0 problems, 15.4 seconds | 1,948 passed, 53 skipped, 0 failed |
+| 10 | GitHub's copy of the same commit, on a second Linux machine at the same time | pip, as [INSTALL.md](INSTALL.md) says, packages downloaded | 21 of 21 the same, 9 of 9 reports checked, 0 problems, about 20 seconds | not run |
 
-Runs 1 to 5 were on macOS 27.2.1 on an Apple chip (arm64), with Python 3.12.14, duckdb 2.0.1, numpy 2.5.5, openpyxl 3.1.5
-and pandas 3.1.1, and with an empty home folder, so that no setting of the owner's account could help. Runs 6 and 7 were
-on two new machines of GitHub with Ubuntu 24.04, an x86-64 processor, Python 3.12.16 and the same packages (D-246). The
-tests of run 6 took 13 minutes. Their commit was a trial in a private repository, so a reader cannot open it (D-248).
+Runs 1 to 5 and run 8 were on macOS 27.2.1 on an Apple chip (arm64), with Python 3.12.14, duckdb 2.0.1, numpy 2.5.5,
+openpyxl 3.1.5 and pandas 3.1.1, and with an empty home folder, so that no setting of the owner's account could help.
+Runs 6, 7, 9 and 10 were on four new machines of GitHub with Ubuntu 24.04, an x86-64 processor, Python 3.12.16 and the
+same packages (D-246, D-250). The tests of run 6 took 13 minutes, those of run 9 took 7.5. The commit of runs 6 and 7
+was a trial in a private repository, so a reader cannot open it (D-248). Runs 9 and 10 are run 51917057875 of the public
+repository, and its log can be read there while GitHub keeps it.
 
 To do it yourself, follow [INSTALL.md](INSTALL.md). Your own record is written to
 `outputs/reproduce-<time>/report.json`: the commit, the platform, the package versions and every checksum.
@@ -94,23 +99,24 @@ again from the public extract of that log and compares it.
 - **It covers Hershey's case, not the monitor.** The tables of 46 companies need several hundred SEC files that are not
   in this repository. The page shows the tables as they were logged (L161).
 - **Two kinds of machine only.** Numbers at the edge of the tenth digit could still differ on a third.
-- **32 tests were skipped in the fifth run** (28 in the first three, 29 in the fourth). They read files that are not
+- **32 tests were skipped in runs 5 and 8** (28 in the first three, 29 in the fourth). They read files that are not
   published: 16 the raw files as they were downloaded, 9 the whole run log, 1 both, 2 the monitor's export as it was
   logged, 1 the workbooks that Excel saved, and 3 the typed share prices. In the public copy 36 are skipped: 6 more need
-  one of the four papers that are left out, and 2 of the 32 are not in it. In run 6 it was 53: those 36, and 17 that
-  need LibreOffice, which GitHub's machine does not have.
+  one of the four papers that are left out, and 2 of the 32 are not in it. In runs 6 and 9 it was 53: those 36, and 17
+  that need LibreOffice, which GitHub's machine does not have.
 
 ## Before the release
 
-Gate G6 ([VALIDATION.md](VALIDATION.md), section 4) asks for more than this report shows today:
+Gate G6 ([VALIDATION.md](VALIDATION.md), section 4) asks for more than a rebuild. It was closed with one waiver on
+2026-12-26 ([GATES.md](GATES.md), D-250):
 
 | Check | State |
 |---|---|
-| Rebuild from a fresh clone with the documented commands | done, runs 1 to 7; to be repeated on the release commit |
-| The same on a second machine | done, runs 6 and 7 on GitHub's Linux machines (D-246); to be repeated on the release commit |
-| CI on Linux, green on the release commit | the first run was green, on `fc70217` (run 51858200474, D-246): install, rebuild, lint and tests; the release commit needs a green run of its own (L15) |
+| Rebuild from a fresh clone with the documented commands | done, runs 1 to 10; the last three on the release version |
+| The same on a second machine | done, runs 6, 7, 9 and 10 on GitHub's Linux machines; the last two on the release commit `d0f6cd0` (D-250) |
+| CI on Linux, green on the release commit | green on the release commit `d0f6cd0` (run 51917057875, D-250): install, rebuild, lint and tests. The commit with the verdict changes documents only and has a run of its own (L15) |
 | Opening, editing and recalculating the workbook in native Excel | Excel for Mac agrees with the model and with LibreOffice (2026-12-25, D-243, [record](../data/public/excel_check.json)). Claude worked in Excel; the rule asks for Guohuan's own hand. Guohuan waived that on 2026-12-26: an exception, not a pass (D-249, L164) |
 | Limits complete | read in full on 2026-12-25 (D-242) and again on 2026-12-26 (D-249) |
 | Licences of every shipped file | reviewed 2026-12-23 (D-233), again for each file added since, and looked through on 2026-12-26 (D-249); `aegis release check` fails on a file without a recorded decision, but it does not read the terms |
 | The typed share prices, compared with a second source | done 2026-12-26: all seven are the same (D-248, L101). The prices are not published, so a reader cannot repeat it |
-| Guohuan's approval of the public release (H8) | open |
+| Guohuan's approval of the public release (H8) | decided 2026-12-26 (D-250); Guohuan makes the repository public by their own hand |

@@ -34,7 +34,7 @@ reviewed, and only for a decimal that fills its field in one named column: a key
 **What the check cannot do.** It knows the forms of private details listed in `src/aegis/release.py`, not every
 possible one, and it does not read pictures: a file that is not text ships only as the exact bytes a person reviewed. It
 finds a typed price only as the number itself, not a number worked out from one (L166). A person reads the release
-before it is published.
+before it is published; what was read is in L168.
 
 ## Where this copy comes from
 

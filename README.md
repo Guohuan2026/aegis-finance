@@ -95,7 +95,7 @@ All limits, each with its effect: [docs/LIMITATIONS.md](docs/LIMITATIONS.md).
 | G3 | credit and valuation | passed 2026-12-14 |
 | G4 | the monitor on many companies | failed twice, then passed 2026-12-23 under an amended design |
 | G5 | reports and committee | passed 2026-12-18 |
-| G6 | public release | open: a green run of the final version, and Guohuan's approval. One waiver: no person has done the Excel check by hand |
+| G6 | public release | closed 2026-12-26 with one waiver: no person has done the Excel check by hand |
 
 The criteria and the evidence are in [docs/GATES.md](docs/GATES.md).
 

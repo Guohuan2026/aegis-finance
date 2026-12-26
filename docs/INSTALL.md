@@ -52,7 +52,7 @@ Type each line in a terminal.
 ## Check that it works
 
 One command rebuilds Hershey's case from the public files, all of it that needs no share price, and compares it with the
-approved results. It takes about ten seconds on a Mac and took 24 on GitHub's Linux machine:
+approved results. It takes about ten seconds on a Mac and took 15 to 24 on GitHub's Linux machines:
 
 ```bash
 aegis reproduce
@@ -105,7 +105,7 @@ The Excel workbook with live formulas is in the newest folder under `outputs/hsy
 
 ## Run the tests
 
-All tests take about four minutes in one run on a Mac, and took 13 on GitHub's Linux machine. None needs a
+All tests take about four minutes in one run on a Mac, and took 8 to 13 on GitHub's Linux machines. None needs a
 connection:
 
 ```bash
@@ -117,7 +117,7 @@ recalculates the workbook, 17 more are skipped. Each one says why.
 
 ## With pip instead of uv
 
-GitHub's Linux machine followed this way on 2026-12-25 and rebuilt Hershey's case (run 7 of the
+GitHub's Linux machine followed this way on 2026-12-26 and rebuilt Hershey's case (run 10 of the
 [reproducibility report](REPRODUCIBILITY.md)). It has not been tried on a Mac (L162):
 
 ```bash
