@@ -1,0 +1,2075 @@
+{
+  "allow_dirty": false,
+  "as_of": "2026-11-28",
+  "cik": 47111,
+  "code": {
+    "commit": "8e506a41bb1ed3dc21dac4fa65d8c69bc856f93a",
+    "dirty_paths": [],
+    "state": "clean"
+  },
+  "decision_entry": "05ef8dfc24402917b0042549a83cee865ae59814bd5bee7ab15afafd2a4a1d08",
+  "draft": "docs/deliverables/hsy/2026-11-28/credit_memo",
+  "draft_manifest_sha256": "38fc718fcd4c611f054e9ed13b90c8c37309cf315ac4ce9041c3c199ee2d7c9e",
+  "entries": [
+    {
+      "as_of": "2026-11-28",
+      "code": "1ac0ef3f7f2bf49256ac3d3c639eb4b0ad9bbd90",
+      "command": "committee decision",
+      "entry_id": "05ef8dfc24402917b0042549a83cee865ae59814bd5bee7ab15afafd2a4a1d08",
+      "result_sha256": "43148adf1b5485d10543c9f62ae616725f4c488441ed293f12743f8bdbe70e2c"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ladder",
+      "entry_id": "069384d7db1f4b2180f1458423d14c960fdbfb5153d5011d8321b0f862a98ef3",
+      "result_sha256": "aa646ff816394bada8db8070c5219dbfab9b5aa97fb9d79f70c22c9c9e0a5d7e"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ltm",
+      "entry_id": "ad081214d9f35006d6598f09ddb4eaf3d0c8433c3e199b31a2ca6562ef784eac",
+      "result_sha256": "f9b80f16550f431e3e93b1d145951e9c0d40be1ba7528f690ffc9308c9e7d3c6"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit risk",
+      "entry_id": "7794d4bdfe4f0e19b4c2437b59c028415da6f1a90960cfc91850fc18c27f7578",
+      "result_sha256": "49e61ae950f66ff0bd7589796044d868db06874e48d4f9065bb42faecb4422b0"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity covenant",
+      "entry_id": "c524e74638bf9eb79f23a3d2fb79cb1fcf2a772bc6ed94bb8601e7481b2b0c05",
+      "result_sha256": "6fd6af95cff26ff269e078bc294a73c9880b6802c16ca4de7cd409bc8e6692eb"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity headroom",
+      "entry_id": "f9a40e24073f930f0d135ea3cab0e1de8ebb4f758ea913fb69ec2c3e86f003ab",
+      "result_sha256": "bedbd3d7c6c3b7c6d5f157ebb5b4eb3ec050c30aefc3bf0a84b51fd10b888e5a"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity quarterly",
+      "entry_id": "234bec88163a9289f8af25ac58cb54c0041155cc789e2337cb17f6e713127323",
+      "result_sha256": "74d6c88fbd0a3a373c46919334d2a85bc9ab1c2531e4062a7bfffdbb026bd829"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity refinancing",
+      "entry_id": "868c1b3bd8c85a2bde0c8f92db2cd0dc15e90af33a7e18a77e35add12bca774c",
+      "result_sha256": "12bec48fb86ee352e716d91cebf2a5242151f2d12c8bf5d0297e982b91ebf9df"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "d994de6e333a38177c42ee48ac20da7a5fd463d2",
+      "command": "portfolio hold",
+      "entry_id": "7e3e1f71d31bd87c7f4c296516caed7db3c325c864b84006cc6e239f8f0f6109",
+      "result_sha256": "7413590d95a84b63d6a6fa6d13ff05f77e5329a514c490828b2d1fffb0e1be59"
+    }
+  ],
+  "figures": [
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ltm",
+      "digits": 1,
+      "entry_id": "ad081214d9f35006d6598f09ddb4eaf3d0c8433c3e199b31a2ca6562ef784eac",
+      "key": "cutoff",
+      "path": [
+        "ltm",
+        "cutoff"
+      ],
+      "period": "the data cutoff",
+      "raw": "2026-11-28",
+      "result_sha256": "f9b80f16550f431e3e93b1d145951e9c0d40be1ba7528f690ffc9308c9e7d3c6",
+      "scenario": "base",
+      "shown": "2026-11-28",
+      "unit": "date"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ltm",
+      "digits": 1,
+      "entry_id": "ad081214d9f35006d6598f09ddb4eaf3d0c8433c3e199b31a2ca6562ef784eac",
+      "key": "test_date",
+      "path": [
+        "ltm",
+        "test_date"
+      ],
+      "period": "the latest approved quarter end",
+      "raw": "2026-09-27",
+      "result_sha256": "f9b80f16550f431e3e93b1d145951e9c0d40be1ba7528f690ffc9308c9e7d3c6",
+      "scenario": "base",
+      "shown": "2026-09-27",
+      "unit": "date"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ltm",
+      "digits": 1,
+      "entry_id": "ad081214d9f35006d6598f09ddb4eaf3d0c8433c3e199b31a2ca6562ef784eac",
+      "key": "ebitda",
+      "path": [
+        "ltm",
+        "components",
+        "ebitda"
+      ],
+      "period": "four quarters to the test date",
+      "raw": "3083.7920000000004",
+      "result_sha256": "f9b80f16550f431e3e93b1d145951e9c0d40be1ba7528f690ffc9308c9e7d3c6",
+      "scenario": "base",
+      "shown": "3,083.8",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ltm",
+      "digits": 1,
+      "entry_id": "ad081214d9f35006d6598f09ddb4eaf3d0c8433c3e199b31a2ca6562ef784eac",
+      "key": "total_debt",
+      "path": [
+        "ltm",
+        "components",
+        "total_debt"
+      ],
+      "period": "at the test date",
+      "raw": "5126.489",
+      "result_sha256": "f9b80f16550f431e3e93b1d145951e9c0d40be1ba7528f690ffc9308c9e7d3c6",
+      "scenario": "base",
+      "shown": "5,126.5",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ltm",
+      "digits": 1,
+      "entry_id": "ad081214d9f35006d6598f09ddb4eaf3d0c8433c3e199b31a2ca6562ef784eac",
+      "key": "cash",
+      "path": [
+        "ltm",
+        "components",
+        "cash"
+      ],
+      "period": "at the test date",
+      "raw": "676.688",
+      "result_sha256": "f9b80f16550f431e3e93b1d145951e9c0d40be1ba7528f690ffc9308c9e7d3c6",
+      "scenario": "base",
+      "shown": "676.7",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ltm",
+      "digits": 1,
+      "entry_id": "ad081214d9f35006d6598f09ddb4eaf3d0c8433c3e199b31a2ca6562ef784eac",
+      "key": "net_debt",
+      "path": [
+        "ltm",
+        "components",
+        "net_debt"
+      ],
+      "period": "at the test date",
+      "raw": "4449.8009999999995",
+      "result_sha256": "f9b80f16550f431e3e93b1d145951e9c0d40be1ba7528f690ffc9308c9e7d3c6",
+      "scenario": "base",
+      "shown": "4,449.8",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ltm",
+      "digits": 1,
+      "entry_id": "ad081214d9f35006d6598f09ddb4eaf3d0c8433c3e199b31a2ca6562ef784eac",
+      "key": "fcf",
+      "path": [
+        "ltm",
+        "components",
+        "fcf"
+      ],
+      "period": "four quarters to the test date",
+      "raw": "2122.2850000000003",
+      "result_sha256": "f9b80f16550f431e3e93b1d145951e9c0d40be1ba7528f690ffc9308c9e7d3c6",
+      "scenario": "base",
+      "shown": "2,122.3",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ltm",
+      "digits": 2,
+      "entry_id": "ad081214d9f35006d6598f09ddb4eaf3d0c8433c3e199b31a2ca6562ef784eac",
+      "key": "debt_ebitda",
+      "path": [
+        "ltm",
+        "ratios",
+        {
+          "metric_id": "debt_to_ebitda"
+        },
+        "value"
+      ],
+      "period": "four quarters to the test date",
+      "raw": "1.662397788177672",
+      "result_sha256": "f9b80f16550f431e3e93b1d145951e9c0d40be1ba7528f690ffc9308c9e7d3c6",
+      "scenario": "base",
+      "shown": "1.66x",
+      "unit": "x"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ltm",
+      "digits": 2,
+      "entry_id": "ad081214d9f35006d6598f09ddb4eaf3d0c8433c3e199b31a2ca6562ef784eac",
+      "key": "net_debt_ebitda",
+      "path": [
+        "ltm",
+        "ratios",
+        {
+          "metric_id": "net_debt_to_ebitda"
+        },
+        "value"
+      ],
+      "period": "four quarters to the test date",
+      "raw": "1.4429640520502027",
+      "result_sha256": "f9b80f16550f431e3e93b1d145951e9c0d40be1ba7528f690ffc9308c9e7d3c6",
+      "scenario": "base",
+      "shown": "1.44x",
+      "unit": "x"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ltm",
+      "digits": 1,
+      "entry_id": "ad081214d9f35006d6598f09ddb4eaf3d0c8433c3e199b31a2ca6562ef784eac",
+      "key": "ebitda_interest",
+      "path": [
+        "ltm",
+        "ratios",
+        {
+          "metric_id": "ebitda_to_net_interest"
+        },
+        "value"
+      ],
+      "period": "four quarters to the test date",
+      "raw": "15.691122520111332",
+      "result_sha256": "f9b80f16550f431e3e93b1d145951e9c0d40be1ba7528f690ffc9308c9e7d3c6",
+      "scenario": "base",
+      "shown": "15.7x",
+      "unit": "x"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ltm",
+      "digits": 1,
+      "entry_id": "ad081214d9f35006d6598f09ddb4eaf3d0c8433c3e199b31a2ca6562ef784eac",
+      "key": "ebit_interest",
+      "path": [
+        "ltm",
+        "ratios",
+        {
+          "metric_id": "ebit_to_net_interest"
+        },
+        "value"
+      ],
+      "period": "four quarters to the test date",
+      "raw": "12.95419043306145",
+      "result_sha256": "f9b80f16550f431e3e93b1d145951e9c0d40be1ba7528f690ffc9308c9e7d3c6",
+      "scenario": "base",
+      "shown": "13.0x",
+      "unit": "x"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ltm",
+      "digits": 0,
+      "entry_id": "ad081214d9f35006d6598f09ddb4eaf3d0c8433c3e199b31a2ca6562ef784eac",
+      "key": "cfo_debt",
+      "path": [
+        "ltm",
+        "ratios",
+        {
+          "metric_id": "cfo_to_debt"
+        },
+        "value"
+      ],
+      "period": "four quarters to the test date",
+      "raw": "0.5004118803336943",
+      "result_sha256": "f9b80f16550f431e3e93b1d145951e9c0d40be1ba7528f690ffc9308c9e7d3c6",
+      "scenario": "base",
+      "shown": "50%",
+      "unit": "%"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ltm",
+      "digits": 0,
+      "entry_id": "ad081214d9f35006d6598f09ddb4eaf3d0c8433c3e199b31a2ca6562ef784eac",
+      "key": "fcf_debt",
+      "path": [
+        "ltm",
+        "ratios",
+        {
+          "metric_id": "fcf_to_debt"
+        },
+        "value"
+      ],
+      "period": "four quarters to the test date",
+      "raw": "0.4139841127133991",
+      "result_sha256": "f9b80f16550f431e3e93b1d145951e9c0d40be1ba7528f690ffc9308c9e7d3c6",
+      "scenario": "base",
+      "shown": "41%",
+      "unit": "%"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ltm",
+      "digits": 1,
+      "entry_id": "ad081214d9f35006d6598f09ddb4eaf3d0c8433c3e199b31a2ca6562ef784eac",
+      "key": "cov_pti",
+      "path": [
+        "ltm",
+        "covenant",
+        "pti_usd"
+      ],
+      "period": "four quarters to the test date",
+      "raw": "2521444000.000000",
+      "result_sha256": "f9b80f16550f431e3e93b1d145951e9c0d40be1ba7528f690ffc9308c9e7d3c6",
+      "scenario": "base",
+      "shown": "2,521.4",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ltm",
+      "digits": 1,
+      "entry_id": "ad081214d9f35006d6598f09ddb4eaf3d0c8433c3e199b31a2ca6562ef784eac",
+      "key": "cov_cie",
+      "path": [
+        "ltm",
+        "covenant",
+        "cie_usd"
+      ],
+      "period": "four quarters to the test date",
+      "raw": "205832000.000000",
+      "result_sha256": "f9b80f16550f431e3e93b1d145951e9c0d40be1ba7528f690ffc9308c9e7d3c6",
+      "scenario": "base",
+      "shown": "205.8",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ltm",
+      "digits": 2,
+      "entry_id": "ad081214d9f35006d6598f09ddb4eaf3d0c8433c3e199b31a2ca6562ef784eac",
+      "key": "cov_ratio",
+      "path": [
+        "ltm",
+        "covenant",
+        "ratio"
+      ],
+      "period": "four quarters to the test date",
+      "raw": "12.25000971666213222433829531",
+      "result_sha256": "f9b80f16550f431e3e93b1d145951e9c0d40be1ba7528f690ffc9308c9e7d3c6",
+      "scenario": "base",
+      "shown": "12.25x",
+      "unit": "x"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ltm",
+      "digits": 1,
+      "entry_id": "ad081214d9f35006d6598f09ddb4eaf3d0c8433c3e199b31a2ca6562ef784eac",
+      "key": "cov_headroom",
+      "path": [
+        "ltm",
+        "covenant",
+        "headroom_usd"
+      ],
+      "period": "four quarters to the test date",
+      "raw": "2109780000.0000000",
+      "result_sha256": "f9b80f16550f431e3e93b1d145951e9c0d40be1ba7528f690ffc9308c9e7d3c6",
+      "scenario": "base",
+      "shown": "2,109.8",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ltm",
+      "digits": 0,
+      "entry_id": "ad081214d9f35006d6598f09ddb4eaf3d0c8433c3e199b31a2ca6562ef784eac",
+      "key": "cov_decline",
+      "path": [
+        "ltm",
+        "covenant",
+        "decline_to_threshold"
+      ],
+      "period": "four quarters to the test date",
+      "raw": "0.8367348233789844232114613690",
+      "result_sha256": "f9b80f16550f431e3e93b1d145951e9c0d40be1ba7528f690ffc9308c9e7d3c6",
+      "scenario": "base",
+      "shown": "84%",
+      "unit": "%"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ltm",
+      "digits": 1,
+      "entry_id": "ad081214d9f35006d6598f09ddb4eaf3d0c8433c3e199b31a2ca6562ef784eac",
+      "key": "cov_compliance",
+      "path": [
+        "ltm",
+        "covenant",
+        "compliance"
+      ],
+      "period": "four quarters to the test date",
+      "raw": "pass",
+      "result_sha256": "f9b80f16550f431e3e93b1d145951e9c0d40be1ba7528f690ffc9308c9e7d3c6",
+      "scenario": "base",
+      "shown": "pass",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ltm",
+      "digits": 1,
+      "entry_id": "ad081214d9f35006d6598f09ddb4eaf3d0c8433c3e199b31a2ca6562ef784eac",
+      "key": "cov_label",
+      "path": [
+        "ltm",
+        "covenant",
+        "label"
+      ],
+      "period": "four quarters to the test date",
+      "raw": "covenant measure, reviewed",
+      "result_sha256": "f9b80f16550f431e3e93b1d145951e9c0d40be1ba7528f690ffc9308c9e7d3c6",
+      "scenario": "base",
+      "shown": "covenant measure, reviewed",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ladder",
+      "digits": 1,
+      "entry_id": "069384d7db1f4b2180f1458423d14c960fdbfb5153d5011d8321b0f862a98ef3",
+      "key": "lad_as_of",
+      "path": [
+        "ladder",
+        "as_of"
+      ],
+      "period": "the latest balance sheet at the cutoff",
+      "raw": "2026-09-27",
+      "result_sha256": "aa646ff816394bada8db8070c5219dbfab9b5aa97fb9d79f70c22c9c9e0a5d7e",
+      "scenario": "base",
+      "shown": "2026-09-27",
+      "unit": "date"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ladder",
+      "digits": 1,
+      "entry_id": "069384d7db1f4b2180f1458423d14c960fdbfb5153d5011d8321b0f862a98ef3",
+      "key": "lad_form",
+      "path": [
+        "ladder",
+        "form"
+      ],
+      "period": "the filing",
+      "raw": "10-Q",
+      "result_sha256": "aa646ff816394bada8db8070c5219dbfab9b5aa97fb9d79f70c22c9c9e0a5d7e",
+      "scenario": "base",
+      "shown": "10-Q",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ladder",
+      "digits": 1,
+      "entry_id": "069384d7db1f4b2180f1458423d14c960fdbfb5153d5011d8321b0f862a98ef3",
+      "key": "lad_accession",
+      "path": [
+        "ladder",
+        "accession"
+      ],
+      "period": "the filing",
+      "raw": "0001628280-26-068136",
+      "result_sha256": "aa646ff816394bada8db8070c5219dbfab9b5aa97fb9d79f70c22c9c9e0a5d7e",
+      "scenario": "base",
+      "shown": "0001628280-26-068136",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ladder",
+      "digits": 1,
+      "entry_id": "069384d7db1f4b2180f1458423d14c960fdbfb5153d5011d8321b0f862a98ef3",
+      "key": "lad_cash",
+      "path": [
+        "ladder",
+        "cash"
+      ],
+      "period": "at the balance-sheet date",
+      "raw": "676688000.000000",
+      "result_sha256": "aa646ff816394bada8db8070c5219dbfab9b5aa97fb9d79f70c22c9c9e0a5d7e",
+      "scenario": "base",
+      "shown": "676.7",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ladder",
+      "digits": 1,
+      "entry_id": "069384d7db1f4b2180f1458423d14c960fdbfb5153d5011d8321b0f862a98ef3",
+      "key": "lad_commitment",
+      "path": [
+        "ladder",
+        "commitment"
+      ],
+      "period": "at the balance-sheet date",
+      "raw": "1875000000",
+      "result_sha256": "aa646ff816394bada8db8070c5219dbfab9b5aa97fb9d79f70c22c9c9e0a5d7e",
+      "scenario": "base",
+      "shown": "1,875.0",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ladder",
+      "digits": 1,
+      "entry_id": "069384d7db1f4b2180f1458423d14c960fdbfb5153d5011d8321b0f862a98ef3",
+      "key": "lad_expiry",
+      "path": [
+        "ladder",
+        "expiry"
+      ],
+      "period": "the revolver's expiry",
+      "raw": "2030-10-21",
+      "result_sha256": "aa646ff816394bada8db8070c5219dbfab9b5aa97fb9d79f70c22c9c9e0a5d7e",
+      "scenario": "base",
+      "shown": "2030-10-21",
+      "unit": "date"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ladder",
+      "digits": 1,
+      "entry_id": "069384d7db1f4b2180f1458423d14c960fdbfb5153d5011d8321b0f862a98ef3",
+      "key": "lad_cp",
+      "path": [
+        "ladder",
+        "cp"
+      ],
+      "period": "at the balance-sheet date",
+      "raw": "269116000",
+      "result_sha256": "aa646ff816394bada8db8070c5219dbfab9b5aa97fb9d79f70c22c9c9e0a5d7e",
+      "scenario": "base",
+      "shown": "269.1",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ladder",
+      "digits": 1,
+      "entry_id": "069384d7db1f4b2180f1458423d14c960fdbfb5153d5011d8321b0f862a98ef3",
+      "key": "lad_draws",
+      "path": [
+        "ladder",
+        "draws"
+      ],
+      "period": "at the balance-sheet date",
+      "raw": "0",
+      "result_sha256": "aa646ff816394bada8db8070c5219dbfab9b5aa97fb9d79f70c22c9c9e0a5d7e",
+      "scenario": "base",
+      "shown": "0.0",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ladder",
+      "digits": 1,
+      "entry_id": "069384d7db1f4b2180f1458423d14c960fdbfb5153d5011d8321b0f862a98ef3",
+      "key": "lad_headroom",
+      "path": [
+        "ladder",
+        "headroom"
+      ],
+      "period": "at the balance-sheet date",
+      "raw": "1605884000",
+      "result_sha256": "aa646ff816394bada8db8070c5219dbfab9b5aa97fb9d79f70c22c9c9e0a5d7e",
+      "scenario": "base",
+      "shown": "1,605.9",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ladder",
+      "digits": 1,
+      "entry_id": "069384d7db1f4b2180f1458423d14c960fdbfb5153d5011d8321b0f862a98ef3",
+      "key": "bucket0_label",
+      "path": [
+        "ladder",
+        "buckets",
+        0,
+        "label"
+      ],
+      "period": "maturity bucket",
+      "raw": "rest of FY2026",
+      "result_sha256": "aa646ff816394bada8db8070c5219dbfab9b5aa97fb9d79f70c22c9c9e0a5d7e",
+      "scenario": "base",
+      "shown": "rest of FY2026",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ladder",
+      "digits": 1,
+      "entry_id": "069384d7db1f4b2180f1458423d14c960fdbfb5153d5011d8321b0f862a98ef3",
+      "key": "bucket0",
+      "path": [
+        "ladder",
+        "buckets",
+        0,
+        "principal"
+      ],
+      "period": "principal due in the bucket",
+      "raw": "0",
+      "result_sha256": "aa646ff816394bada8db8070c5219dbfab9b5aa97fb9d79f70c22c9c9e0a5d7e",
+      "scenario": "base",
+      "shown": "0.0",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ladder",
+      "digits": 1,
+      "entry_id": "069384d7db1f4b2180f1458423d14c960fdbfb5153d5011d8321b0f862a98ef3",
+      "key": "bucket1_label",
+      "path": [
+        "ladder",
+        "buckets",
+        1,
+        "label"
+      ],
+      "period": "maturity bucket",
+      "raw": "FY2027",
+      "result_sha256": "aa646ff816394bada8db8070c5219dbfab9b5aa97fb9d79f70c22c9c9e0a5d7e",
+      "scenario": "base",
+      "shown": "FY2027",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ladder",
+      "digits": 1,
+      "entry_id": "069384d7db1f4b2180f1458423d14c960fdbfb5153d5011d8321b0f862a98ef3",
+      "key": "bucket1",
+      "path": [
+        "ladder",
+        "buckets",
+        1,
+        "principal"
+      ],
+      "period": "principal due in the bucket",
+      "raw": "193639000",
+      "result_sha256": "aa646ff816394bada8db8070c5219dbfab9b5aa97fb9d79f70c22c9c9e0a5d7e",
+      "scenario": "base",
+      "shown": "193.6",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ladder",
+      "digits": 1,
+      "entry_id": "069384d7db1f4b2180f1458423d14c960fdbfb5153d5011d8321b0f862a98ef3",
+      "key": "bucket2_label",
+      "path": [
+        "ladder",
+        "buckets",
+        2,
+        "label"
+      ],
+      "period": "maturity bucket",
+      "raw": "FY2028",
+      "result_sha256": "aa646ff816394bada8db8070c5219dbfab9b5aa97fb9d79f70c22c9c9e0a5d7e",
+      "scenario": "base",
+      "shown": "FY2028",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ladder",
+      "digits": 1,
+      "entry_id": "069384d7db1f4b2180f1458423d14c960fdbfb5153d5011d8321b0f862a98ef3",
+      "key": "bucket2",
+      "path": [
+        "ladder",
+        "buckets",
+        2,
+        "principal"
+      ],
+      "period": "principal due in the bucket",
+      "raw": "850000000",
+      "result_sha256": "aa646ff816394bada8db8070c5219dbfab9b5aa97fb9d79f70c22c9c9e0a5d7e",
+      "scenario": "base",
+      "shown": "850.0",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ladder",
+      "digits": 1,
+      "entry_id": "069384d7db1f4b2180f1458423d14c960fdbfb5153d5011d8321b0f862a98ef3",
+      "key": "bucket3_label",
+      "path": [
+        "ladder",
+        "buckets",
+        3,
+        "label"
+      ],
+      "period": "maturity bucket",
+      "raw": "FY2029",
+      "result_sha256": "aa646ff816394bada8db8070c5219dbfab9b5aa97fb9d79f70c22c9c9e0a5d7e",
+      "scenario": "base",
+      "shown": "FY2029",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ladder",
+      "digits": 1,
+      "entry_id": "069384d7db1f4b2180f1458423d14c960fdbfb5153d5011d8321b0f862a98ef3",
+      "key": "bucket3",
+      "path": [
+        "ladder",
+        "buckets",
+        3,
+        "principal"
+      ],
+      "period": "principal due in the bucket",
+      "raw": "300000000",
+      "result_sha256": "aa646ff816394bada8db8070c5219dbfab9b5aa97fb9d79f70c22c9c9e0a5d7e",
+      "scenario": "base",
+      "shown": "300.0",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ladder",
+      "digits": 1,
+      "entry_id": "069384d7db1f4b2180f1458423d14c960fdbfb5153d5011d8321b0f862a98ef3",
+      "key": "bucket4_label",
+      "path": [
+        "ladder",
+        "buckets",
+        4,
+        "label"
+      ],
+      "period": "maturity bucket",
+      "raw": "FY2030",
+      "result_sha256": "aa646ff816394bada8db8070c5219dbfab9b5aa97fb9d79f70c22c9c9e0a5d7e",
+      "scenario": "base",
+      "shown": "FY2030",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ladder",
+      "digits": 1,
+      "entry_id": "069384d7db1f4b2180f1458423d14c960fdbfb5153d5011d8321b0f862a98ef3",
+      "key": "bucket4",
+      "path": [
+        "ladder",
+        "buckets",
+        4,
+        "principal"
+      ],
+      "period": "principal due in the bucket",
+      "raw": "850000000",
+      "result_sha256": "aa646ff816394bada8db8070c5219dbfab9b5aa97fb9d79f70c22c9c9e0a5d7e",
+      "scenario": "base",
+      "shown": "850.0",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ladder",
+      "digits": 1,
+      "entry_id": "069384d7db1f4b2180f1458423d14c960fdbfb5153d5011d8321b0f862a98ef3",
+      "key": "bucket5_label",
+      "path": [
+        "ladder",
+        "buckets",
+        5,
+        "label"
+      ],
+      "period": "maturity bucket",
+      "raw": "FY2031 and later",
+      "result_sha256": "aa646ff816394bada8db8070c5219dbfab9b5aa97fb9d79f70c22c9c9e0a5d7e",
+      "scenario": "base",
+      "shown": "FY2031 and later",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ladder",
+      "digits": 1,
+      "entry_id": "069384d7db1f4b2180f1458423d14c960fdbfb5153d5011d8321b0f862a98ef3",
+      "key": "bucket5",
+      "path": [
+        "ladder",
+        "buckets",
+        5,
+        "principal"
+      ],
+      "period": "principal due in the bucket",
+      "raw": "2450000000",
+      "result_sha256": "aa646ff816394bada8db8070c5219dbfab9b5aa97fb9d79f70c22c9c9e0a5d7e",
+      "scenario": "base",
+      "shown": "2,450.0",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity quarterly",
+      "digits": 1,
+      "entry_id": "234bec88163a9289f8af25ac58cb54c0041155cc789e2337cb17f6e713127323",
+      "key": "q_label",
+      "path": [
+        "schedule",
+        "label"
+      ],
+      "period": "the verified base forecast, quarterly allocation",
+      "raw": "modelled, quarterly allocation of run 20261202T210421.356488Z-623c2fe45b7c",
+      "result_sha256": "74d6c88fbd0a3a373c46919334d2a85bc9ab1c2531e4062a7bfffdbb026bd829",
+      "scenario": "base",
+      "shown": "modelled, quarterly allocation of run 20261202T210421.356488Z-623c2fe45b7c",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity quarterly",
+      "digits": 1,
+      "entry_id": "234bec88163a9289f8af25ac58cb54c0041155cc789e2337cb17f6e713127323",
+      "key": "q_min_cash",
+      "path": [
+        "schedule",
+        "min_cash"
+      ],
+      "period": "the verified base forecast, quarterly allocation",
+      "raw": "686.169",
+      "result_sha256": "74d6c88fbd0a3a373c46919334d2a85bc9ab1c2531e4062a7bfffdbb026bd829",
+      "scenario": "base",
+      "shown": "686.2",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity quarterly",
+      "digits": 1,
+      "entry_id": "234bec88163a9289f8af25ac58cb54c0041155cc789e2337cb17f6e713127323",
+      "key": "q_gap",
+      "path": [
+        "schedule",
+        "first_gap",
+        "gap"
+      ],
+      "period": "the verified base forecast, quarterly allocation",
+      "raw": "586.1888346895596",
+      "result_sha256": "74d6c88fbd0a3a373c46919334d2a85bc9ab1c2531e4062a7bfffdbb026bd829",
+      "scenario": "base",
+      "shown": "586.2",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity quarterly",
+      "digits": 1,
+      "entry_id": "234bec88163a9289f8af25ac58cb54c0041155cc789e2337cb17f6e713127323",
+      "key": "q_gap_when",
+      "path": [
+        "schedule",
+        "first_gap",
+        "when"
+      ],
+      "period": "the verified base forecast, quarterly allocation",
+      "raw": "2030-10-21",
+      "result_sha256": "74d6c88fbd0a3a373c46919334d2a85bc9ab1c2531e4062a7bfffdbb026bd829",
+      "scenario": "base",
+      "shown": "2030-10-21",
+      "unit": "date"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity quarterly",
+      "digits": 1,
+      "entry_id": "234bec88163a9289f8af25ac58cb54c0041155cc789e2337cb17f6e713127323",
+      "key": "q_gap_event",
+      "path": [
+        "schedule",
+        "first_gap",
+        "event"
+      ],
+      "period": "the verified base forecast, quarterly allocation",
+      "raw": "revolver expires; CP repaid",
+      "result_sha256": "74d6c88fbd0a3a373c46919334d2a85bc9ab1c2531e4062a7bfffdbb026bd829",
+      "scenario": "base",
+      "shown": "revolver expires; CP repaid",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity quarterly",
+      "digits": 1,
+      "entry_id": "234bec88163a9289f8af25ac58cb54c0041155cc789e2337cb17f6e713127323",
+      "key": "q_need",
+      "path": [
+        "schedule",
+        "first_gap",
+        "shortfall"
+      ],
+      "period": "the verified base forecast, quarterly allocation",
+      "raw": "1272.3578346895597",
+      "result_sha256": "74d6c88fbd0a3a373c46919334d2a85bc9ab1c2531e4062a7bfffdbb026bd829",
+      "scenario": "base",
+      "shown": "1,272.4",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity quarterly",
+      "digits": 1,
+      "entry_id": "234bec88163a9289f8af25ac58cb54c0041155cc789e2337cb17f6e713127323",
+      "key": "q_peak",
+      "path": [
+        "schedule",
+        "peak_draw",
+        "draws"
+      ],
+      "period": "the verified base forecast, quarterly allocation",
+      "raw": "1055.6789888263183",
+      "result_sha256": "74d6c88fbd0a3a373c46919334d2a85bc9ab1c2531e4062a7bfffdbb026bd829",
+      "scenario": "base",
+      "shown": "1,055.7",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity quarterly",
+      "digits": 1,
+      "entry_id": "234bec88163a9289f8af25ac58cb54c0041155cc789e2337cb17f6e713127323",
+      "key": "q_peak_when",
+      "path": [
+        "schedule",
+        "peak_draw",
+        "when"
+      ],
+      "period": "the verified base forecast, quarterly allocation",
+      "raw": "2030-09-30",
+      "result_sha256": "74d6c88fbd0a3a373c46919334d2a85bc9ab1c2531e4062a7bfffdbb026bd829",
+      "scenario": "base",
+      "shown": "2030-09-30",
+      "unit": "date"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity covenant",
+      "digits": 1,
+      "entry_id": "c524e74638bf9eb79f23a3d2fb79cb1fcf2a772bc6ed94bb8601e7481b2b0c05",
+      "key": "c_end",
+      "path": [
+        "coverage",
+        "tightest",
+        "end"
+      ],
+      "period": "the tightest forecast four quarters",
+      "raw": "2027-09-30",
+      "result_sha256": "6fd6af95cff26ff269e078bc294a73c9880b6802c16ca4de7cd409bc8e6692eb",
+      "scenario": "base",
+      "shown": "2027-09-30",
+      "unit": "date"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity covenant",
+      "digits": 2,
+      "entry_id": "c524e74638bf9eb79f23a3d2fb79cb1fcf2a772bc6ed94bb8601e7481b2b0c05",
+      "key": "c_ratio",
+      "path": [
+        "coverage",
+        "tightest",
+        "ratio"
+      ],
+      "period": "the tightest forecast four quarters",
+      "raw": "8.71873794029303",
+      "result_sha256": "6fd6af95cff26ff269e078bc294a73c9880b6802c16ca4de7cd409bc8e6692eb",
+      "scenario": "base",
+      "shown": "8.72x",
+      "unit": "x"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity covenant",
+      "digits": 1,
+      "entry_id": "c524e74638bf9eb79f23a3d2fb79cb1fcf2a772bc6ed94bb8601e7481b2b0c05",
+      "key": "c_headroom",
+      "path": [
+        "coverage",
+        "tightest",
+        "headroom"
+      ],
+      "period": "the tightest forecast four quarters",
+      "raw": "1527.4094561189002",
+      "result_sha256": "6fd6af95cff26ff269e078bc294a73c9880b6802c16ca4de7cd409bc8e6692eb",
+      "scenario": "base",
+      "shown": "1,527.4",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity covenant",
+      "digits": 0,
+      "entry_id": "c524e74638bf9eb79f23a3d2fb79cb1fcf2a772bc6ed94bb8601e7481b2b0c05",
+      "key": "c_decline",
+      "path": [
+        "coverage",
+        "tightest",
+        "decline"
+      ],
+      "period": "the tightest forecast four quarters",
+      "raw": "0.7706090017045768",
+      "result_sha256": "6fd6af95cff26ff269e078bc294a73c9880b6802c16ca4de7cd409bc8e6692eb",
+      "scenario": "base",
+      "shown": "77%",
+      "unit": "%"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity refinancing",
+      "digits": 1,
+      "entry_id": "868c1b3bd8c85a2bde0c8f92db2cd0dc15e90af33a7e18a77e35add12bca774c",
+      "key": "refi2028_year",
+      "path": [
+        "years",
+        {
+          "fiscal_year": 2028
+        },
+        "fiscal_year"
+      ],
+      "period": "forecast fiscal year",
+      "raw": "2028",
+      "result_sha256": "12bec48fb86ee352e716d91cebf2a5242151f2d12c8bf5d0297e982b91ebf9df",
+      "scenario": "base",
+      "shown": "FY2028",
+      "unit": "year"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity refinancing",
+      "digits": 1,
+      "entry_id": "868c1b3bd8c85a2bde0c8f92db2cd0dc15e90af33a7e18a77e35add12bca774c",
+      "key": "refi2028",
+      "path": [
+        "years",
+        {
+          "fiscal_year": 2028
+        },
+        "exposure"
+      ],
+      "period": "refinanced principal outstanding in the year",
+      "raw": "850.7622876712329",
+      "result_sha256": "12bec48fb86ee352e716d91cebf2a5242151f2d12c8bf5d0297e982b91ebf9df",
+      "scenario": "base",
+      "shown": "850.8",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity refinancing",
+      "digits": 1,
+      "entry_id": "868c1b3bd8c85a2bde0c8f92db2cd0dc15e90af33a7e18a77e35add12bca774c",
+      "key": "refi2028_breakeven",
+      "path": [
+        "years",
+        {
+          "fiscal_year": 2028
+        },
+        "breakeven_bp"
+      ],
+      "period": "added coupon that would breach",
+      "raw": "12000.846103884604",
+      "result_sha256": "12bec48fb86ee352e716d91cebf2a5242151f2d12c8bf5d0297e982b91ebf9df",
+      "scenario": "base",
+      "shown": "12,001 bp",
+      "unit": "bp"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity refinancing",
+      "digits": 1,
+      "entry_id": "868c1b3bd8c85a2bde0c8f92db2cd0dc15e90af33a7e18a77e35add12bca774c",
+      "key": "refi2029_year",
+      "path": [
+        "years",
+        {
+          "fiscal_year": 2029
+        },
+        "fiscal_year"
+      ],
+      "period": "forecast fiscal year",
+      "raw": "2029",
+      "result_sha256": "12bec48fb86ee352e716d91cebf2a5242151f2d12c8bf5d0297e982b91ebf9df",
+      "scenario": "base",
+      "shown": "FY2029",
+      "unit": "year"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity refinancing",
+      "digits": 1,
+      "entry_id": "868c1b3bd8c85a2bde0c8f92db2cd0dc15e90af33a7e18a77e35add12bca774c",
+      "key": "refi2029",
+      "path": [
+        "years",
+        {
+          "fiscal_year": 2029
+        },
+        "exposure"
+      ],
+      "period": "refinanced principal outstanding in the year",
+      "raw": "1081.4472191780822",
+      "result_sha256": "12bec48fb86ee352e716d91cebf2a5242151f2d12c8bf5d0297e982b91ebf9df",
+      "scenario": "base",
+      "shown": "1,081.4",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity refinancing",
+      "digits": 1,
+      "entry_id": "868c1b3bd8c85a2bde0c8f92db2cd0dc15e90af33a7e18a77e35add12bca774c",
+      "key": "refi2029_breakeven",
+      "path": [
+        "years",
+        {
+          "fiscal_year": 2029
+        },
+        "breakeven_bp"
+      ],
+      "period": "added coupon that would breach",
+      "raw": "9892.469876615656",
+      "result_sha256": "12bec48fb86ee352e716d91cebf2a5242151f2d12c8bf5d0297e982b91ebf9df",
+      "scenario": "base",
+      "shown": "9,892 bp",
+      "unit": "bp"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity refinancing",
+      "digits": 1,
+      "entry_id": "868c1b3bd8c85a2bde0c8f92db2cd0dc15e90af33a7e18a77e35add12bca774c",
+      "key": "refi2030_year",
+      "path": [
+        "years",
+        {
+          "fiscal_year": 2030
+        },
+        "fiscal_year"
+      ],
+      "period": "forecast fiscal year",
+      "raw": "2030",
+      "result_sha256": "12bec48fb86ee352e716d91cebf2a5242151f2d12c8bf5d0297e982b91ebf9df",
+      "scenario": "base",
+      "shown": "FY2030",
+      "unit": "year"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity refinancing",
+      "digits": 1,
+      "entry_id": "868c1b3bd8c85a2bde0c8f92db2cd0dc15e90af33a7e18a77e35add12bca774c",
+      "key": "refi2030",
+      "path": [
+        "years",
+        {
+          "fiscal_year": 2030
+        },
+        "exposure"
+      ],
+      "period": "refinanced principal outstanding in the year",
+      "raw": "1972.543109589041",
+      "result_sha256": "12bec48fb86ee352e716d91cebf2a5242151f2d12c8bf5d0297e982b91ebf9df",
+      "scenario": "base",
+      "shown": "1,972.5",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity refinancing",
+      "digits": 1,
+      "entry_id": "868c1b3bd8c85a2bde0c8f92db2cd0dc15e90af33a7e18a77e35add12bca774c",
+      "key": "refi2030_breakeven",
+      "path": [
+        "years",
+        {
+          "fiscal_year": 2030
+        },
+        "breakeven_bp"
+      ],
+      "period": "added coupon that would breach",
+      "raw": "5655.765250687982",
+      "result_sha256": "12bec48fb86ee352e716d91cebf2a5242151f2d12c8bf5d0297e982b91ebf9df",
+      "scenario": "base",
+      "shown": "5,656 bp",
+      "unit": "bp"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "f9a40e24073f930f0d135ea3cab0e1de8ebb4f758ea913fb69ec2c3e86f003ab",
+      "key": "base_gap",
+      "path": [
+        "columns",
+        {
+          "scenario": "base"
+        },
+        "measures",
+        {
+          "key": "first_gap"
+        },
+        "value"
+      ],
+      "period": "the verified base forecast, quarterly allocation",
+      "raw": "586.1888346895596",
+      "result_sha256": "bedbd3d7c6c3b7c6d5f157ebb5b4eb3ec050c30aefc3bf0a84b51fd10b888e5a",
+      "scenario": "base",
+      "shown": "586.2",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "f9a40e24073f930f0d135ea3cab0e1de8ebb4f758ea913fb69ec2c3e86f003ab",
+      "key": "base_gap_at",
+      "path": [
+        "columns",
+        {
+          "scenario": "base"
+        },
+        "measures",
+        {
+          "key": "first_gap"
+        },
+        "at"
+      ],
+      "period": "the verified base forecast, quarterly allocation",
+      "raw": "2030-10-21 (revolver expires; CP repaid)",
+      "result_sha256": "bedbd3d7c6c3b7c6d5f157ebb5b4eb3ec050c30aefc3bf0a84b51fd10b888e5a",
+      "scenario": "base",
+      "shown": "2030-10-21 (revolver expires; CP repaid)",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "f9a40e24073f930f0d135ea3cab0e1de8ebb4f758ea913fb69ec2c3e86f003ab",
+      "key": "base_peak",
+      "path": [
+        "columns",
+        {
+          "scenario": "base"
+        },
+        "measures",
+        {
+          "key": "peak_draw"
+        },
+        "value"
+      ],
+      "period": "the verified base forecast, quarterly allocation",
+      "raw": "1055.6789888263183",
+      "result_sha256": "bedbd3d7c6c3b7c6d5f157ebb5b4eb3ec050c30aefc3bf0a84b51fd10b888e5a",
+      "scenario": "base",
+      "shown": "1,055.7",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "f9a40e24073f930f0d135ea3cab0e1de8ebb4f758ea913fb69ec2c3e86f003ab",
+      "key": "base_peak_at",
+      "path": [
+        "columns",
+        {
+          "scenario": "base"
+        },
+        "measures",
+        {
+          "key": "peak_draw"
+        },
+        "at"
+      ],
+      "period": "the verified base forecast, quarterly allocation",
+      "raw": "2030-09-30 (Q3 FY2030 end)",
+      "result_sha256": "bedbd3d7c6c3b7c6d5f157ebb5b4eb3ec050c30aefc3bf0a84b51fd10b888e5a",
+      "scenario": "base",
+      "shown": "2030-09-30 (Q3 FY2030 end)",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "f9a40e24073f930f0d135ea3cab0e1de8ebb4f758ea913fb69ec2c3e86f003ab",
+      "key": "base_cov",
+      "path": [
+        "columns",
+        {
+          "scenario": "base"
+        },
+        "measures",
+        {
+          "key": "tightest_covenant"
+        },
+        "value"
+      ],
+      "period": "the verified base forecast, quarterly allocation",
+      "raw": "8.71873794029303",
+      "result_sha256": "bedbd3d7c6c3b7c6d5f157ebb5b4eb3ec050c30aefc3bf0a84b51fd10b888e5a",
+      "scenario": "base",
+      "shown": "8.72x",
+      "unit": "x"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "f9a40e24073f930f0d135ea3cab0e1de8ebb4f758ea913fb69ec2c3e86f003ab",
+      "key": "base_cov_at",
+      "path": [
+        "columns",
+        {
+          "scenario": "base"
+        },
+        "measures",
+        {
+          "key": "tightest_covenant"
+        },
+        "at"
+      ],
+      "period": "the verified base forecast, quarterly allocation",
+      "raw": "four quarters to 2027-09-30, pass",
+      "result_sha256": "bedbd3d7c6c3b7c6d5f157ebb5b4eb3ec050c30aefc3bf0a84b51fd10b888e5a",
+      "scenario": "base",
+      "shown": "four quarters to 2027-09-30, pass",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "f9a40e24073f930f0d135ea3cab0e1de8ebb4f758ea913fb69ec2c3e86f003ab",
+      "key": "base_lev",
+      "path": [
+        "columns",
+        {
+          "scenario": "base"
+        },
+        "measures",
+        {
+          "key": "highest_leverage"
+        },
+        "value"
+      ],
+      "period": "the verified base forecast, quarterly allocation",
+      "raw": "1.8367329344936514",
+      "result_sha256": "bedbd3d7c6c3b7c6d5f157ebb5b4eb3ec050c30aefc3bf0a84b51fd10b888e5a",
+      "scenario": "base",
+      "shown": "1.84x",
+      "unit": "x"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "f9a40e24073f930f0d135ea3cab0e1de8ebb4f758ea913fb69ec2c3e86f003ab",
+      "key": "base_lev_at",
+      "path": [
+        "columns",
+        {
+          "scenario": "base"
+        },
+        "measures",
+        {
+          "key": "highest_leverage"
+        },
+        "at"
+      ],
+      "period": "the verified base forecast, quarterly allocation",
+      "raw": "FY2026",
+      "result_sha256": "bedbd3d7c6c3b7c6d5f157ebb5b4eb3ec050c30aefc3bf0a84b51fd10b888e5a",
+      "scenario": "base",
+      "shown": "FY2026",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "f9a40e24073f930f0d135ea3cab0e1de8ebb4f758ea913fb69ec2c3e86f003ab",
+      "key": "down_gap",
+      "path": [
+        "columns",
+        {
+          "scenario": "downside"
+        },
+        "measures",
+        {
+          "key": "first_gap"
+        },
+        "value"
+      ],
+      "period": "the verified base forecast, quarterly allocation",
+      "raw": "6.089095140639358",
+      "result_sha256": "bedbd3d7c6c3b7c6d5f157ebb5b4eb3ec050c30aefc3bf0a84b51fd10b888e5a",
+      "scenario": "downside",
+      "shown": "6.1",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "f9a40e24073f930f0d135ea3cab0e1de8ebb4f758ea913fb69ec2c3e86f003ab",
+      "key": "down_gap_at",
+      "path": [
+        "columns",
+        {
+          "scenario": "downside"
+        },
+        "measures",
+        {
+          "key": "first_gap"
+        },
+        "at"
+      ],
+      "period": "the verified base forecast, quarterly allocation",
+      "raw": "2028-02-24 (hsy-note-2028-4550 matures)",
+      "result_sha256": "bedbd3d7c6c3b7c6d5f157ebb5b4eb3ec050c30aefc3bf0a84b51fd10b888e5a",
+      "scenario": "downside",
+      "shown": "2028-02-24 (hsy-note-2028-4550 matures)",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "f9a40e24073f930f0d135ea3cab0e1de8ebb4f758ea913fb69ec2c3e86f003ab",
+      "key": "down_peak",
+      "path": [
+        "columns",
+        {
+          "scenario": "downside"
+        },
+        "measures",
+        {
+          "key": "peak_draw"
+        },
+        "value"
+      ],
+      "period": "the verified base forecast, quarterly allocation",
+      "raw": "1605.884",
+      "result_sha256": "bedbd3d7c6c3b7c6d5f157ebb5b4eb3ec050c30aefc3bf0a84b51fd10b888e5a",
+      "scenario": "downside",
+      "shown": "1,605.9",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "f9a40e24073f930f0d135ea3cab0e1de8ebb4f758ea913fb69ec2c3e86f003ab",
+      "key": "down_peak_at",
+      "path": [
+        "columns",
+        {
+          "scenario": "downside"
+        },
+        "measures",
+        {
+          "key": "peak_draw"
+        },
+        "at"
+      ],
+      "period": "the verified base forecast, quarterly allocation",
+      "raw": "2027-09-30 (Q3 FY2027 end)",
+      "result_sha256": "bedbd3d7c6c3b7c6d5f157ebb5b4eb3ec050c30aefc3bf0a84b51fd10b888e5a",
+      "scenario": "downside",
+      "shown": "2027-09-30 (Q3 FY2027 end)",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "f9a40e24073f930f0d135ea3cab0e1de8ebb4f758ea913fb69ec2c3e86f003ab",
+      "key": "down_cov",
+      "path": [
+        "columns",
+        {
+          "scenario": "downside"
+        },
+        "measures",
+        {
+          "key": "tightest_covenant"
+        },
+        "value"
+      ],
+      "period": "the verified base forecast, quarterly allocation",
+      "raw": "2.271557894478814",
+      "result_sha256": "bedbd3d7c6c3b7c6d5f157ebb5b4eb3ec050c30aefc3bf0a84b51fd10b888e5a",
+      "scenario": "downside",
+      "shown": "2.27x",
+      "unit": "x"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "f9a40e24073f930f0d135ea3cab0e1de8ebb4f758ea913fb69ec2c3e86f003ab",
+      "key": "down_cov_at",
+      "path": [
+        "columns",
+        {
+          "scenario": "downside"
+        },
+        "measures",
+        {
+          "key": "tightest_covenant"
+        },
+        "at"
+      ],
+      "period": "the verified base forecast, quarterly allocation",
+      "raw": "four quarters to 2028-12-31, pass",
+      "result_sha256": "bedbd3d7c6c3b7c6d5f157ebb5b4eb3ec050c30aefc3bf0a84b51fd10b888e5a",
+      "scenario": "downside",
+      "shown": "four quarters to 2028-12-31, pass",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "f9a40e24073f930f0d135ea3cab0e1de8ebb4f758ea913fb69ec2c3e86f003ab",
+      "key": "down_lev",
+      "path": [
+        "columns",
+        {
+          "scenario": "downside"
+        },
+        "measures",
+        {
+          "key": "highest_leverage"
+        },
+        "value"
+      ],
+      "period": "the verified base forecast, quarterly allocation",
+      "raw": "4.968167313086526",
+      "result_sha256": "bedbd3d7c6c3b7c6d5f157ebb5b4eb3ec050c30aefc3bf0a84b51fd10b888e5a",
+      "scenario": "downside",
+      "shown": "4.97x",
+      "unit": "x"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "f9a40e24073f930f0d135ea3cab0e1de8ebb4f758ea913fb69ec2c3e86f003ab",
+      "key": "down_lev_at",
+      "path": [
+        "columns",
+        {
+          "scenario": "downside"
+        },
+        "measures",
+        {
+          "key": "highest_leverage"
+        },
+        "at"
+      ],
+      "period": "the verified base forecast, quarterly allocation",
+      "raw": "FY2028",
+      "result_sha256": "bedbd3d7c6c3b7c6d5f157ebb5b4eb3ec050c30aefc3bf0a84b51fd10b888e5a",
+      "scenario": "downside",
+      "shown": "FY2028",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "f9a40e24073f930f0d135ea3cab0e1de8ebb4f758ea913fb69ec2c3e86f003ab",
+      "key": "down_validation",
+      "path": [
+        "columns",
+        {
+          "scenario": "downside"
+        },
+        "validation"
+      ],
+      "period": "the verified base forecast, quarterly allocation",
+      "raw": "failed",
+      "result_sha256": "bedbd3d7c6c3b7c6d5f157ebb5b4eb3ec050c30aefc3bf0a84b51fd10b888e5a",
+      "scenario": "downside",
+      "shown": "failed",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit risk",
+      "digits": 1,
+      "entry_id": "7794d4bdfe4f0e19b4c2437b59c028415da6f1a90960cfc91850fc18c27f7578",
+      "key": "risk_as_of",
+      "path": [
+        "assessment",
+        "as_of"
+      ],
+      "period": "the latest assessment at the cutoff",
+      "raw": "2026-11-28",
+      "result_sha256": "49e61ae950f66ff0bd7589796044d868db06874e48d4f9065bb42faecb4422b0",
+      "scenario": "base",
+      "shown": "2026-11-28",
+      "unit": "date"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit risk",
+      "digits": 1,
+      "entry_id": "7794d4bdfe4f0e19b4c2437b59c028415da6f1a90960cfc91850fc18c27f7578",
+      "key": "risk_business",
+      "path": [
+        "family_means",
+        "business"
+      ],
+      "period": "the latest assessment at the cutoff",
+      "raw": "2.6666666666666665",
+      "result_sha256": "49e61ae950f66ff0bd7589796044d868db06874e48d4f9065bb42faecb4422b0",
+      "scenario": "base",
+      "shown": "2.7",
+      "unit": "score"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit risk",
+      "digits": 1,
+      "entry_id": "7794d4bdfe4f0e19b4c2437b59c028415da6f1a90960cfc91850fc18c27f7578",
+      "key": "risk_financial",
+      "path": [
+        "family_means",
+        "financial"
+      ],
+      "period": "the latest assessment at the cutoff",
+      "raw": "2.0",
+      "result_sha256": "49e61ae950f66ff0bd7589796044d868db06874e48d4f9065bb42faecb4422b0",
+      "scenario": "base",
+      "shown": "2.0",
+      "unit": "score"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "1ac0ef3f7f2bf49256ac3d3c639eb4b0ad9bbd90",
+      "command": "committee decision",
+      "digits": 1,
+      "entry_id": "05ef8dfc24402917b0042549a83cee865ae59814bd5bee7ab15afafd2a4a1d08",
+      "key": "decision_outcome",
+      "path": [
+        "outcome"
+      ],
+      "period": "the committee's decision",
+      "raw": "approve_with_conditions",
+      "result_sha256": "43148adf1b5485d10543c9f62ae616725f4c488441ed293f12743f8bdbe70e2c",
+      "scenario": "base",
+      "shown": "approve_with_conditions",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "1ac0ef3f7f2bf49256ac3d3c639eb4b0ad9bbd90",
+      "command": "committee decision",
+      "digits": 1,
+      "entry_id": "05ef8dfc24402917b0042549a83cee865ae59814bd5bee7ab15afafd2a4a1d08",
+      "key": "decision_by",
+      "path": [
+        "approved_by"
+      ],
+      "period": "the sign-off",
+      "raw": "Guohuan",
+      "result_sha256": "43148adf1b5485d10543c9f62ae616725f4c488441ed293f12743f8bdbe70e2c",
+      "scenario": "base",
+      "shown": "Guohuan",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "1ac0ef3f7f2bf49256ac3d3c639eb4b0ad9bbd90",
+      "command": "committee decision",
+      "digits": 1,
+      "entry_id": "05ef8dfc24402917b0042549a83cee865ae59814bd5bee7ab15afafd2a4a1d08",
+      "key": "decision_pack",
+      "path": [
+        "pack_sha256"
+      ],
+      "period": "the signed pack",
+      "raw": "ecc65ffa3e729dec663c5dfb320d040ed76aa2d9f5cc0650ef86c496e8707c17",
+      "result_sha256": "43148adf1b5485d10543c9f62ae616725f4c488441ed293f12743f8bdbe70e2c",
+      "scenario": "base",
+      "shown": "ecc65ffa3e729dec663c5dfb320d040ed76aa2d9f5cc0650ef86c496e8707c17",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "1ac0ef3f7f2bf49256ac3d3c639eb4b0ad9bbd90",
+      "command": "committee decision",
+      "digits": 1,
+      "entry_id": "05ef8dfc24402917b0042549a83cee865ae59814bd5bee7ab15afafd2a4a1d08",
+      "key": "decision_on",
+      "path": [
+        "approved_on"
+      ],
+      "period": "the sign-off",
+      "raw": "2026-12-17",
+      "result_sha256": "43148adf1b5485d10543c9f62ae616725f4c488441ed293f12743f8bdbe70e2c",
+      "scenario": "base",
+      "shown": "2026-12-17",
+      "unit": "date"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "1ac0ef3f7f2bf49256ac3d3c639eb4b0ad9bbd90",
+      "command": "committee decision",
+      "digits": 1,
+      "entry_id": "05ef8dfc24402917b0042549a83cee865ae59814bd5bee7ab15afafd2a4a1d08",
+      "key": "stance_credit_officer",
+      "path": [
+        "stances",
+        "credit_officer"
+      ],
+      "period": "the committee's decision",
+      "raw": "support_with_conditions",
+      "result_sha256": "43148adf1b5485d10543c9f62ae616725f4c488441ed293f12743f8bdbe70e2c",
+      "scenario": "base",
+      "shown": "support_with_conditions",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "1ac0ef3f7f2bf49256ac3d3c639eb4b0ad9bbd90",
+      "command": "committee decision",
+      "digits": 1,
+      "entry_id": "05ef8dfc24402917b0042549a83cee865ae59814bd5bee7ab15afafd2a4a1d08",
+      "key": "stance_equity_analyst",
+      "path": [
+        "stances",
+        "equity_analyst"
+      ],
+      "period": "the committee's decision",
+      "raw": "support",
+      "result_sha256": "43148adf1b5485d10543c9f62ae616725f4c488441ed293f12743f8bdbe70e2c",
+      "scenario": "base",
+      "shown": "support",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "1ac0ef3f7f2bf49256ac3d3c639eb4b0ad9bbd90",
+      "command": "committee decision",
+      "digits": 1,
+      "entry_id": "05ef8dfc24402917b0042549a83cee865ae59814bd5bee7ab15afafd2a4a1d08",
+      "key": "stance_treasury",
+      "path": [
+        "stances",
+        "treasury"
+      ],
+      "period": "the committee's decision",
+      "raw": "support",
+      "result_sha256": "43148adf1b5485d10543c9f62ae616725f4c488441ed293f12743f8bdbe70e2c",
+      "scenario": "base",
+      "shown": "support",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "1ac0ef3f7f2bf49256ac3d3c639eb4b0ad9bbd90",
+      "command": "committee decision",
+      "digits": 1,
+      "entry_id": "05ef8dfc24402917b0042549a83cee865ae59814bd5bee7ab15afafd2a4a1d08",
+      "key": "stance_validator",
+      "path": [
+        "stances",
+        "validator"
+      ],
+      "period": "the committee's decision",
+      "raw": "support_with_conditions",
+      "result_sha256": "43148adf1b5485d10543c9f62ae616725f4c488441ed293f12743f8bdbe70e2c",
+      "scenario": "base",
+      "shown": "support_with_conditions",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "d994de6e333a38177c42ee48ac20da7a5fd463d2",
+      "command": "portfolio hold",
+      "digits": 1,
+      "entry_id": "7e3e1f71d31bd87c7f4c296516caed7db3c325c864b84006cc6e239f8f0f6109",
+      "key": "quote_exposure_bd_bucket",
+      "path": [
+        "facilities",
+        {
+          "facility": "bond"
+        },
+        "maturity_bucket"
+      ],
+      "period": "the hold case",
+      "raw": "1-3y",
+      "result_sha256": "7413590d95a84b63d6a6fa6d13ff05f77e5329a514c490828b2d1fffb0e1be59",
+      "scenario": "base",
+      "shown": "1-3y",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "d994de6e333a38177c42ee48ac20da7a5fd463d2",
+      "command": "portfolio hold",
+      "digits": 1,
+      "entry_id": "7e3e1f71d31bd87c7f4c296516caed7db3c325c864b84006cc6e239f8f0f6109",
+      "key": "quote_exposure_bd_funded",
+      "path": [
+        "facilities",
+        {
+          "facility": "bond"
+        },
+        "funded"
+      ],
+      "period": "the hold case",
+      "raw": "15700000",
+      "result_sha256": "7413590d95a84b63d6a6fa6d13ff05f77e5329a514c490828b2d1fffb0e1be59",
+      "scenario": "base",
+      "shown": "15.7",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "d994de6e333a38177c42ee48ac20da7a5fd463d2",
+      "command": "portfolio hold",
+      "digits": 1,
+      "entry_id": "7e3e1f71d31bd87c7f4c296516caed7db3c325c864b84006cc6e239f8f0f6109",
+      "key": "quote_exposure_bd_undrawn",
+      "path": [
+        "facilities",
+        {
+          "facility": "bond"
+        },
+        "undrawn"
+      ],
+      "period": "the hold case",
+      "raw": "0",
+      "result_sha256": "7413590d95a84b63d6a6fa6d13ff05f77e5329a514c490828b2d1fffb0e1be59",
+      "scenario": "base",
+      "shown": "0.0",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ladder",
+      "digits": 1,
+      "entry_id": "069384d7db1f4b2180f1458423d14c960fdbfb5153d5011d8321b0f862a98ef3",
+      "key": "quote_memo_bucket2",
+      "path": [
+        "ladder",
+        "buckets",
+        2,
+        "principal"
+      ],
+      "period": "principal due in the bucket",
+      "raw": "850000000",
+      "result_sha256": "aa646ff816394bada8db8070c5219dbfab9b5aa97fb9d79f70c22c9c9e0a5d7e",
+      "scenario": "base",
+      "shown": "850.0",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "credit ladder",
+      "digits": 1,
+      "entry_id": "069384d7db1f4b2180f1458423d14c960fdbfb5153d5011d8321b0f862a98ef3",
+      "key": "quote_memo_bucket2_label",
+      "path": [
+        "ladder",
+        "buckets",
+        2,
+        "label"
+      ],
+      "period": "maturity bucket",
+      "raw": "FY2028",
+      "result_sha256": "aa646ff816394bada8db8070c5219dbfab9b5aa97fb9d79f70c22c9c9e0a5d7e",
+      "scenario": "base",
+      "shown": "FY2028",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity covenant",
+      "digits": 2,
+      "entry_id": "c524e74638bf9eb79f23a3d2fb79cb1fcf2a772bc6ed94bb8601e7481b2b0c05",
+      "key": "quote_memo_c_ratio",
+      "path": [
+        "coverage",
+        "tightest",
+        "ratio"
+      ],
+      "period": "the tightest forecast four quarters",
+      "raw": "8.71873794029303",
+      "result_sha256": "6fd6af95cff26ff269e078bc294a73c9880b6802c16ca4de7cd409bc8e6692eb",
+      "scenario": "base",
+      "shown": "8.72x",
+      "unit": "x"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "b428ca39ce0158ffe0b610264fe7f46e77733c5a",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "f9a40e24073f930f0d135ea3cab0e1de8ebb4f758ea913fb69ec2c3e86f003ab",
+      "key": "quote_memo_down_gap_at",
+      "path": [
+        "columns",
+        {
+          "scenario": "downside"
+        },
+        "measures",
+        {
+          "key": "first_gap"
+        },
+        "at"
+      ],
+      "period": "the verified base forecast, quarterly allocation",
+      "raw": "2028-02-24 (hsy-note-2028-4550 matures)",
+      "result_sha256": "bedbd3d7c6c3b7c6d5f157ebb5b4eb3ec050c30aefc3bf0a84b51fd10b888e5a",
+      "scenario": "downside",
+      "shown": "2028-02-24 (hsy-note-2028-4550 matures)",
+      "unit": "text"
+    }
+  ],
+  "file": "final_credit_memo.md",
+  "kind": "final-memo",
+  "log": "outputs/run_log.jsonl",
+  "pack": "docs/committee/hsy/2026-11-28",
+  "pack_sha256": "ecc65ffa3e729dec663c5dfb320d040ed76aa2d9f5cc0650ef86c496e8707c17",
+  "stamp": {
+    "as_of": "2026-11-28",
+    "basis": [
+      "as_of:2026-11-28",
+      "committee record, no filing",
+      "simulated, no filing"
+    ],
+    "built": "2026-12-17",
+    "source_cutoffs": [
+      "2026-11-28"
+    ],
+    "version": 1
+  },
+  "template_sha256": "3bfda0b52aa5d5b28a483298eaf972333ec61061edc1b47d410d30e0c5b8bff7",
+  "text_sha256": "6beae751cb3bf43376f392364d6f4a7fc94dec3bd0c930be86e224a9ce3dcd13"
+}

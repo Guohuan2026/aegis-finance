@@ -1,0 +1,2 @@
+concept,axis,verify_with,corroborate_with,reason,author,approved_by
+us-gaap:CommonStockValue,us-gaap:StatementClassOfStockAxis,us-gaap:CommonStockSharesIssued,dei:EntityCommonStockSharesOutstanding,"Each share belongs to exactly one legal class of common stock, so the classes are exclusive and their par values add; at each balance-sheet date the issued-share counts by class must name the same classes and add exactly to the issued total, which shows the classes are complete; the cover page's classes only corroborate",claude,Codex DDD6 (design)

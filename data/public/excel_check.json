@@ -1,0 +1,137 @@
+{
+  "check": "the model workbook in native Excel",
+  "status": "passed",
+  "workbook": {
+    "run_id": "20261202T210421.356488Z-623c2fe45b7c",
+    "sha256": "43ebca2d76913224dfb3c27dd4b6d5167295d5250f90bd609972c5c40907f7a8",
+    "content_sha256": "221c8b07e1a87e0c4a96fe7aca05e6360f613ecef545d3453ebc3b94c45bb649",
+    "content_checksum": "354e51660885db874d0d055ccf9553536105b2932401a119c96dd52203d0b15e"
+  },
+  "list_sha256": "9bf0e3db8d4a70efc2aff976711c95714b4be264a6d1ad5b308ead5670b74cdd",
+  "prepared_at": "2026-12-25T12:02:46+00:00",
+  "change": {
+    "input": "revenue_growth",
+    "fiscal_year": 2026,
+    "cell": "Inputs!D50",
+    "from": 0.03622542047991609,
+    "to": 0.05
+  },
+  "look": [
+    {
+      "sheet": "IS",
+      "cell": "D2",
+      "line": "revenue",
+      "fiscal_year": 2026,
+      "opened": "12,116.1",
+      "changed": "12,277.2",
+      "number_format": "#,##0.0;-#,##0.0"
+    },
+    {
+      "sheet": "IS",
+      "cell": "D17",
+      "line": "net_income",
+      "fiscal_year": 2026,
+      "opened": "1,723.3",
+      "changed": "1,750.7",
+      "number_format": "#,##0.0;-#,##0.0"
+    },
+    {
+      "sheet": "IS",
+      "cell": "H17",
+      "line": "net_income",
+      "fiscal_year": 2030,
+      "opened": "2,046.5",
+      "changed": "2,079.9",
+      "number_format": "#,##0.0;-#,##0.0"
+    },
+    {
+      "sheet": "BS",
+      "cell": "D12",
+      "line": "total_assets",
+      "fiscal_year": 2026,
+      "opened": "13,908.4",
+      "changed": "13,956.1",
+      "number_format": "#,##0.0;-#,##0.0"
+    },
+    {
+      "sheet": "BS",
+      "cell": "D24",
+      "line": "total_liabilities_and_equity",
+      "fiscal_year": 2026,
+      "opened": "13,908.4",
+      "changed": "13,956.1",
+      "number_format": "#,##0.0;-#,##0.0"
+    },
+    {
+      "sheet": "BS",
+      "cell": "H2",
+      "line": "cash",
+      "fiscal_year": 2030,
+      "opened": "151.3",
+      "changed": "259.2",
+      "number_format": "#,##0.0;-#,##0.0"
+    },
+    {
+      "sheet": "Inputs",
+      "cell": "B16",
+      "line": "flags",
+      "fiscal_year": null,
+      "opened": "0",
+      "changed": "0",
+      "number_format": "0"
+    }
+  ],
+  "engine_checksum": {
+    "opened": "19b0533c2898bd4ae72dea9755701b064505aa13117a5358ee7ca2e86c0d1696",
+    "changed": "889915eda53ed38d4ec4d52c134cfc5643956f215d9571a0ca587b4d1ed166a1"
+  },
+  "files": {
+    "opened": {
+      "sha256": "9d7b476172e0ba86bb0db8d61370ceeee292a218fea59b0cf46398b25f2c2afa",
+      "saved_by": {
+        "application": "Microsoft Macintosh Excel",
+        "version": "16.0300",
+        "calculation_engine": "191029",
+        "saved_at": "2026-12-25T12:37:43Z"
+      },
+      "formulas": 4411,
+      "typed": [],
+      "engine": {
+        "compared": 452,
+        "largest_difference": 6.366462912410498e-12
+      },
+      "libreoffice": {
+        "version": "26.8.3.1",
+        "compared": 4411,
+        "largest_difference": 4.547473508864641e-11
+      }
+    },
+    "changed": {
+      "sha256": "bb050718f0735ac5a0391410541c0e3005cebd2609ad57cba063b08fb1d8c996",
+      "saved_by": {
+        "application": "Microsoft Macintosh Excel",
+        "version": "16.0300",
+        "calculation_engine": "191029",
+        "saved_at": "2026-12-25T12:41:15Z"
+      },
+      "formulas": 4411,
+      "typed": [
+        {
+          "cell": "Inputs!D50",
+          "from": 0.03622542047991609,
+          "to": 0.05
+        }
+      ],
+      "engine": {
+        "compared": 452,
+        "largest_difference": 5.4569682106375694e-12
+      },
+      "libreoffice": {
+        "version": "26.8.3.1",
+        "compared": 4411,
+        "largest_difference": 4.547473508864641e-11
+      }
+    }
+  },
+  "problems": []
+}

@@ -1,0 +1,233 @@
+# Hershey (CIK 47111), one-factor stress "rates", as of 2026-11-28 (M3 increment 4, slice 4c, D-084).
+# One driver of the approved base set (45040ec5934d, D-059) moved from FY2027 to FY2030, everything else
+# held (the sensitivity mechanics, D-037); FY2026 keeps the base (nine months reported). The size is
+# Claude's, under Guohuan's standing instruction to choose the numbers (basis "judgment:Claude").
+#
+#   aegis model --db data/local/aegis_m1.duckdb --cik 47111 --as-of 2026-11-28 --assumptions configs/assumptions/hsy_stress_rates.toml
+
+[set]
+cik = 47111
+scenario = "stress_rates"
+as_of = 2026-11-28
+horizon_years = 5
+status = "approved"
+approved_by = "Claude, under Guohuan's standing instruction"
+label = "one-factor stress: new borrowing 2 points dearer, FY2027-FY2030 (slice 4c, D-084)"
+
+# Accrued liabilities / revenue [ratio; allowed 0.0 to 1.0]
+[assumptions.accrued_pct_revenue]
+values = 0.07760185646763014
+basis = "hist_avg_3y"
+rationale = "mean of FY2023-FY2025"
+
+# Amortization of intangibles ($m) [usd_m; allowed 0.0 to inf]
+[assumptions.amortization]
+values = [99.861, 98.769, 98.769, 97.598, 93.843]
+basis = "guidance:0001628280-26-008586"
+source_ref = "0001628280-26-008586 us-gaap facts at the FY2025 year end: FY2026 FiniteLivedIntangibleAssetsAmortizationExpenseNextTwelveMonths, FY2027 FiniteLivedIntangibleAssetsAmortizationExpenseYearTwo, FY2028 FiniteLivedIntangibleAssetsAmortizationExpenseYearThree, FY2029 FiniteLivedIntangibleAssetsAmortizationExpenseYearFour, FY2030 FiniteLivedIntangibleAssetsAmortizationExpenseYearFive"
+rationale = "the 10-K's estimated amortization expense for each of the next five years"
+
+# Interest rate on bank borrowings, on opening balances [ratio; allowed 0.0 to 0.5]
+[assumptions.bank_rate]
+values = [0.034456484150783166, 0.05445648415078316, 0.05445648415078316, 0.05445648415078316, 0.05445648415078316]
+basis = "judgment:Claude"
+rationale = "Claude's pick under Guohuan's standing instruction ('You decide the best number ... I'm giving you the full autonomy in this', 2026-12-05; slice 4c, D-084): the base 3.45% plus 2 points (5.45%), FY2027-FY2030; near FRED's high-quality 10-year corporate yield (6.02%) for notes; the revolver, CP and bank rates move with it"
+
+# Share of each year's opening bank borrowings rolled over at the year end; the rest is repaid then (J9, D-042: the lines have no disclosed term) [ratio; allowed 0.0 to 1.0]
+[assumptions.bank_rollover_share]
+values = 0.0
+basis = "judgment:Guohuan"
+source_ref = "bank borrowings of 169.5, 157.3 and 166.9 $m at the 2026 quarter ends (0001628280-26-028682, 0001628280-26-050900, 0001628280-26-068136)"
+rationale = "Guohuan's pick (guided H5, D-059): none rolled over: repaid at each year end (J9)"
+
+# New repurchase authorization assumed each year ($m; added to the budget at the start of the year, L5) [usd_m; allowed 0.0 to inf]
+[assumptions.buyback_new_authorization]
+values = [0.0, 0.0, 0.0, 0.0, 500.0]
+basis = "judgment:Guohuan"
+source_ref = "470.0 $m remaining at 2025-12-31 (0001628280-26-008586); program 2026-06, 500.0 $m (0001628280-26-050900)"
+rationale = "Guohuan's pick (guided H5, D-059): a new 500 $m program in FY2030, the same size as June 2026's, added the year the current ones run out"
+
+# Share repurchases offsetting incentive-plan issuance ($m; outside any authorization, L5) [usd_m; allowed 0.0 to inf]
+[assumptions.buybacks_offset]
+values = [239.4, 39.733333333333334, 39.733333333333334, 39.733333333333334, 39.733333333333334]
+basis = "judgment:Guohuan"
+source_ref = "0001628280-26-068136: offset purchases of 239.4 $m through 2026-09-27; FY2023-FY2025 offset purchases of 25.0, 94.2 and 0.0 $m cited from 0001628280-26-008586"
+rationale = "Guohuan's pick (guided H5, D-059): FY2026 only what is already reported, nothing more in Q4; FY2027-FY2030 the FY2023-FY2025 average"
+
+# Share repurchases under Board authorizations ($m; capped by the remaining authorization, K4, L5) [usd_m; allowed 0.0 to inf]
+# FY2026 MUST BE AT LEAST 200.0 (disclosed through 2026-09-27, L5); a changed value needs a new basis
+[assumptions.buybacks_program]
+values = 213.29999999999998
+basis = "hist_avg_3y"
+rationale = "mean of FY2023-FY2025 program purchases cited from 0001628280-26-008586 (L5)"
+
+# Capital expenditure / revenue [ratio; allowed 0.0 to 1.0]
+[assumptions.capex_pct_revenue]
+values = 0.05401239416645618
+basis = "hist_avg_3y"
+rationale = "mean of FY2023-FY2025; reviewed and kept by Guohuan (guided H5, D-059)"
+
+# Interest income rate on opening cash [ratio; allowed 0.0 to 0.5]
+[assumptions.cash_rate]
+values = 0.0
+basis = "judgment:Guohuan"
+rationale = "Guohuan's pick (guided H5, D-059): no separate interest income: the borrowing rates are implied from net interest, so it is already netted in them"
+
+# Interest rate on commercial paper, on opening balances [ratio; allowed 0.0 to 0.5]
+[assumptions.cp_rate]
+values = [0.034456484150783166, 0.05445648415078316, 0.05445648415078316, 0.05445648415078316, 0.05445648415078316]
+basis = "judgment:Claude"
+rationale = "Claude's pick under Guohuan's standing instruction ('You decide the best number ... I'm giving you the full autonomy in this', 2026-12-05; slice 4c, D-084): the base 3.45% plus 2 points (5.45%), FY2027-FY2030; near FRED's high-quality 10-year corporate yield (6.02%) for notes; the revolver, CP and bank rates move with it"
+
+# Share of commercial paper rolled over at the revolver's expiry, without its backstop (J9; the rest is repaid that day) [ratio; allowed 0.0 to 1.0]
+[assumptions.cp_rollover_after_expiry]
+values = 0.0
+basis = "judgment:Guohuan"
+source_ref = "revolver of 1,875.0 $m to 2030-10-21 (0001628280-25-045714); commercial paper of 264.3 and 269.1 $m at 2026-06-28 and 2026-09-27 (0001628280-26-050900, 0001628280-26-068136)"
+rationale = "Guohuan's pick (guided H5, D-059): no paper rolls without the revolver's backstop: repaid at its expiry (J9)"
+
+# Depreciation / opening net PP&E [ratio; allowed 0.0 to 1.0]
+[assumptions.depreciation_rate]
+values = 0.11747980363769327
+basis = "hist_avg_3y"
+rationale = "mean of FY2023-FY2025"
+
+# Inventory / cost of goods sold x 365, year-end balance [days; allowed 0.0 to 730.0]
+[assumptions.dio_days]
+values = 74.69086583051734
+basis = "hist_avg_3y"
+rationale = "mean of FY2023-FY2025"
+
+# Growth of dividends paid over the prior year [ratio; allowed -1.0 to 2.0]
+[assumptions.dividend_growth]
+values = 0.12258387848932295
+basis = "hist_avg_3y"
+rationale = "mean of FY2023-FY2025; reviewed and kept by Guohuan (guided H5, D-059)"
+
+# Payables / cost of goods sold x 365, year-end balance [days; allowed 0.0 to 730.0]
+[assumptions.dpo_days]
+values = 64.98939490423604
+basis = "hist_avg_3y"
+rationale = "mean of FY2023-FY2025"
+
+# Receivables / revenue x 365, year-end balance [days; allowed 0.0 to 365.0]
+[assumptions.dso_days]
+values = 25.25944444088149
+basis = "hist_avg_3y"
+rationale = "mean of FY2023-FY2025"
+
+# Gross profit / revenue (cost of goods sold includes its D&A) [ratio; allowed -1.0 to 1.0]
+[assumptions.gross_margin]
+values = 0.41877210475967014
+basis = "hist_avg_3y"
+rationale = "mean of FY2023-FY2025; reviewed and kept by Guohuan (guided H5, D-059)"
+
+# Goodwill impairment charge ($m, non-cash: reduces goodwill, added back in operating cash flow) [usd_m; allowed 0.0 to inf]
+[assumptions.impairment_goodwill]
+values = 0.0
+basis = "judgment:Guohuan"
+rationale = "Guohuan's pick (guided H5, D-059): none: the filings give no basis to time or size one (J7)"
+
+# Intangibles impairment charge ($m, non-cash: reduces intangibles, added back in operating cash flow) [usd_m; allowed 0.0 to inf]
+[assumptions.impairment_intangibles]
+values = 0.0
+basis = "judgment:Guohuan"
+rationale = "Guohuan's pick (guided H5, D-059): none: the filings give no basis to time or size one (J7)"
+
+# PP&E impairment charge ($m, non-cash: reduces net PP&E, added back in operating cash flow) [usd_m; allowed 0.0 to inf]
+[assumptions.impairment_ppe]
+values = 0.0
+basis = "judgment:Guohuan"
+rationale = "Guohuan's pick (guided H5, D-059): none: the filings give no basis to time or size one (J7)"
+
+# Tax benefit / pre-tax loss in a loss year, received in cash the same year (0: no benefit, the default; J7) [ratio; allowed 0.0 to 0.6]
+[assumptions.loss_tax_benefit_rate]
+values = 0.0
+basis = "judgment:Guohuan"
+rationale = "Guohuan's pick (guided H5, D-059): no tax benefit in a loss year, the conservative default (J7)"
+
+# Minimum cash balance held at each year end ($m) [usd_m; allowed 0.0 to inf]
+[assumptions.min_cash]
+values = 686.169
+basis = "hist_avg_3y"
+rationale = "mean of FY2023-FY2025"
+
+# Other non-operating income or expense ($m, signed) [usd_m; allowed -inf to inf]
+[assumptions.other_nonoperating]
+values = -177.65766666666664
+basis = "hist_avg_3y"
+rationale = "mean of FY2023-FY2025"
+
+# Other operating items between SG&A and operating income, cash in the same year ($m, signed) [usd_m; allowed -inf to inf]
+[assumptions.other_operating]
+values = 2.490415281404997e-13
+basis = "hist_avg_3y"
+rationale = "mean of FY2023-FY2025"
+
+# Prepaid expenses and other current assets / revenue [ratio; allowed 0.0 to 1.0]
+[assumptions.prepaid_pct_revenue]
+values = 0.05368114860747097
+basis = "hist_avg_3y"
+rationale = "mean of FY2023-FY2025"
+
+# Coupon on re-issued notes [ratio; allowed 0.0 to 0.5]
+[assumptions.refinance_coupon]
+values = [0.034456484150783166, 0.05445648415078316, 0.05445648415078316, 0.05445648415078316, 0.05445648415078316]
+basis = "judgment:Claude"
+rationale = "Claude's pick under Guohuan's standing instruction ('You decide the best number ... I'm giving you the full autonomy in this', 2026-12-05; slice 4c, D-084): the base 3.45% plus 2 points (5.45%), FY2027-FY2030; near FRED's high-quality 10-year corporate yield (6.02%) for notes; the revolver, CP and bank rates move with it"
+
+# Share of each maturing note re-issued at its maturity date [ratio; allowed 0.0 to 1.0]
+[assumptions.refinance_share]
+values = 1.0
+basis = "judgment:Guohuan"
+source_ref = "notes principal 5,143.6 $m at 2026-06-28 (0001628280-26-050900) and 4,643.6 at 2026-09-27 (0001628280-26-068136)"
+rationale = "Guohuan's pick (guided H5, D-059): every maturing note reissued at maturity, FY2026 included"
+
+# Tenor of re-issued notes in whole years [years; allowed 1.0 to 40.0]
+[assumptions.refinance_tenor_years]
+values = 5.0
+basis = "judgment:Guohuan"
+rationale = "Guohuan's pick (guided H5, D-059): reissued notes run 5 years; no issuance plan is disclosed"
+
+# Restructuring (business realignment) costs, paid in cash in the same year ($m, signed: a cost is negative) [usd_m; allowed -inf to inf]
+[assumptions.restructuring]
+values = -16.69
+basis = "hist_avg_3y"
+rationale = "mean of FY2023-FY2025, paid in cash in the same year (J7, D-040)"
+
+# Revenue growth over the prior year [ratio; allowed -0.9 to 2.0]
+[assumptions.revenue_growth]
+values = 0.036225420479916094
+basis = "hist_avg_3y:revenue_growth_mixed"
+rationale = "mixed-basis growth average of FY2023-FY2025 net sales (J11): FY2023 reported, no revenue perimeter change; FY2024 reported, adjusted growth unavailable: an acquisition touches it and the effect is not disclosed (L46); FY2025 excluding approximately 1 pp of disclosed net M&A (0001628280-26-008586); reviewed and kept by Guohuan (guided H5, D-059)"
+
+# Share of revolver draws refinanced as a new note at the revolver's expiry (J9; the rest is repaid that day) [ratio; allowed 0.0 to 1.0]
+[assumptions.revolver_refinance_share]
+values = 0.0
+basis = "judgment:Guohuan"
+source_ref = "revolver of 1,875.0 $m to 2030-10-21 (0001628280-25-045714); no draws at the 2026 quarter ends (0001628280-26-028682, 0001628280-26-050900, 0001628280-26-068136)"
+rationale = "Guohuan's pick (guided H5, D-059): draws repaid at the revolver's expiry (J9)"
+
+# SG&A expense / revenue, as a positive ratio [ratio; allowed 0.0 to 2.0]
+[assumptions.sga_pct_revenue]
+values = 0.21351789331841717
+basis = "hist_avg_3y"
+rationale = "mean of FY2023-FY2025; reviewed and kept by Guohuan (guided H5, D-059)"
+
+# Stock-based compensation / revenue (non-cash, in equity) [ratio; allowed 0.0 to 0.2]
+[assumptions.stock_comp_pct_revenue]
+values = 0.005606619672228959
+basis = "hist_avg_3y"
+rationale = "mean of FY2023-FY2025"
+
+# Income tax / pre-tax income, in a year with pre-tax income [ratio; allowed 0.0 to 0.6]
+[assumptions.tax_rate]
+values = 0.17249245936933744
+basis = "hist_avg_3y"
+rationale = "mean of FY2023-FY2025; reviewed and kept by Guohuan (guided H5, D-059)"
+
+# Interest rate on revolver draws, on opening balances [ratio; allowed 0.0 to 0.5]
+[assumptions.valve_rate]
+values = [0.034456484150783166, 0.05445648415078316, 0.05445648415078316, 0.05445648415078316, 0.05445648415078316]
+basis = "judgment:Claude"
+rationale = "Claude's pick under Guohuan's standing instruction ('You decide the best number ... I'm giving you the full autonomy in this', 2026-12-05; slice 4c, D-084): the base 3.45% plus 2 points (5.45%), FY2027-FY2030; near FRED's high-quality 10-year corporate yield (6.02%) for notes; the revolver, CP and bank rates move with it"

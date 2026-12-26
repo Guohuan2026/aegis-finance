@@ -1,0 +1,48 @@
+issuer_key,name,position,tier,sic_group,admitted,monitor_eligible,final_count,reference
+1013871,"NRG ENERGY, INC.",122,extension 1,"E transport, communications, utilities",true,true,true,false
+1018724,AMAZON COM INC,1,primary,F-G trade,true,true,true,false
+1039684,ONEOK INC /NEW/,115,extension 1,"E transport, communications, utilities",true,true,true,false
+104169,WALMART INC.,8,primary,F-G trade,true,true,true,false
+1045810,NVIDIA CORP,51,reserve 3,D manufacturing,true,true,true,false
+1050915,"QUANTA SERVICES, INC.",19,primary,C construction,true,true,true,false
+105634,"EMCOR GROUP, INC.",34,reserve 1,C construction,true,false,false,false
+1058290,COGNIZANT TECHNOLOGY SOLUTIONS CORP,130,extension 1,I services,true,false,false,false
+1065280,NETFLIX INC,53,reserve 3,I services,true,true,true,false
+109198,TJX COMPANIES INC /DE/,114,extension 1,F-G trade,true,false,false,false
+1108524,"SALESFORCE, INC.",67,reserve 4,I services,true,true,true,false
+1124198,FLUOR CORP,41,reserve 2,C construction,true,true,true,false
+1177394,TD SYNNEX CORP,107,extension 1,F-G trade,true,true,true,false
+1437107,"WARNER BROS. DISCOVERY, INC.",108,extension 1,"E transport, communications, utilities",true,true,true,false
+1510295,MARATHON PETROLEUM CORP,37,reserve 1,D manufacturing,true,true,true,false
+1543151,"UBER TECHNOLOGIES, INC",46,reserve 2,I services,true,true,true,false
+15615,MASTEC INC,48,reserve 2,C construction,true,false,false,false
+1633917,"PAYPAL HOLDINGS, INC.",74,extension 1,I services,true,true,true,false
+1652044,ALPHABET INC.,3,primary,I services,true,false,false,false
+1730168,BROADCOM INC.,155,extension 1,D manufacturing,true,true,true,false
+1802974,"MISSION PRODUCE, INC.",42,reserve 2,A agriculture,true,true,true,false
+200406,JOHNSON & JOHNSON,78,extension 1,D manufacturing,true,false,false,false
+27419,TARGET CORP,64,reserve 4,F-G trade,true,false,false,false
+29989,OMNICOM GROUP INC.,170,extension 1,I services,true,true,true,false
+310158,"MERCK & CO., INC.",148,extension 1,D manufacturing,true,false,false,false
+320193,APPLE INC,2,primary,D manufacturing,true,true,true,false
+354950,"HOME DEPOT, INC.",50,reserve 2,F-G trade,true,true,true,false
+47111,Hershey,,,,false,true,false,true
+52988,JACOBS SOLUTIONS INC.,55,reserve 3,C construction,true,false,false,false
+59478,ELI LILLY & CO,141,extension 1,D manufacturing,true,false,false,false
+60667,LOWES COMPANIES INC,72,extension 1,F-G trade,true,false,false,false
+67215,DYCOM INDUSTRIES INC,125,extension 1,C construction,true,false,false,false
+700923,MYR GROUP INC.,160,extension 1,C construction,true,true,true,false
+70318,TENET HEALTHCARE CORP,116,extension 1,I services,true,false,false,false
+77543,TUTOR PERINI CORP,111,extension 1,C construction,true,true,true,false
+796343,ADOBE INC.,109,extension 1,I services,true,true,true,false
+797468,OCCIDENTAL PETROLEUM CORP /DE/,40,reserve 1,B mining,true,false,false,false
+823277,CHS INC,162,extension 1,F-G trade,true,false,false,false
+858470,COTERRA ENERGY INC.,110,extension 1,B mining,true,false,false,false
+860730,"HCA HEALTHCARE, INC.",32,reserve 1,I services,true,false,false,false
+8670,AUTOMATIC DATA PROCESSING INC,137,extension 1,I services,true,false,false,false
+882184,HORTON D R INC /DE/,6,primary,C construction,true,false,false,false
+909832,COSTCO WHOLESALE CORP /NEW,36,reserve 1,F-G trade,true,false,false,false
+92380,SOUTHWEST AIRLINES CO,136,extension 1,"E transport, communications, utilities",true,true,true,false
+927653,MCKESSON CORP,22,primary,F-G trade,true,false,false,false
+93410,CHEVRON CORP,17,primary,D manufacturing,true,false,false,false
+96021,SYSCO CORP,79,extension 1,F-G trade,true,false,false,false

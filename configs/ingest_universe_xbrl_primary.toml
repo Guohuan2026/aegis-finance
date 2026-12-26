@@ -1,0 +1,338 @@
+# Universe 10-K XBRL download plan, primary (M4 slice 3d; D-131, D-136): for each issuer of this
+# release of data/curated/universe_ranked.csv, the 10-Ks of its latest three fiscal years usable by the
+# 2026-11-28 cutoff, one -xbrl.zip per filing. Written by `aegis universe xbrl-plan`. `aegis ingest` admits
+# only companies Guohuan approved in data/curated/universe_pool.csv. The SEC User-Agent is read from
+# SEC_USER_AGENT at run time and never written to disk.
+
+raw_root = "data/raw"
+manifest_root = "data/manifests"
+
+[[sec.company]]  # 1. AMAZON COM INC
+cik = 1018724
+ticker = "CIK1018724"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/1018724/000101872426000004/0001018724-26-000004-xbrl.zip",  # FY ending 2025-12-31, filed 2026-02-06
+    "Archives/edgar/data/1018724/000101872425000004/0001018724-25-000004-xbrl.zip",  # FY ending 2024-12-31, filed 2025-02-07
+    "Archives/edgar/data/1018724/000101872424000008/0001018724-24-000008-xbrl.zip",  # FY ending 2023-12-31, filed 2024-02-02
+]
+
+[[sec.company]]  # 2. APPLE INC
+cik = 320193
+ticker = "CIK320193"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-xbrl.zip",  # FY ending 2026-09-26, filed 2026-11-03
+    "Archives/edgar/data/320193/000032019325000079/0000320193-25-000079-xbrl.zip",  # FY ending 2025-09-27, filed 2025-10-31
+    "Archives/edgar/data/320193/000032019324000123/0000320193-24-000123-xbrl.zip",  # FY ending 2024-09-28, filed 2024-11-01
+]
+
+[[sec.company]]  # 3. ALPHABET INC.
+cik = 1652044
+ticker = "CIK1652044"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/1652044/000165204426000018/0001652044-26-000018-xbrl.zip",  # FY ending 2025-12-31, filed 2026-02-05
+    "Archives/edgar/data/1652044/000165204425000014/0001652044-25-000014-xbrl.zip",  # FY ending 2024-12-31, filed 2025-02-05
+    "Archives/edgar/data/1652044/000165204424000022/0001652044-24-000022-xbrl.zip",  # FY ending 2023-12-31, filed 2024-01-31
+]
+
+[[sec.company]]  # 4. VERIZON COMMUNICATIONS INC
+cik = 732712
+ticker = "CIK732712"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/732712/000073271226000007/0000732712-26-000007-xbrl.zip",  # FY ending 2025-12-31, filed 2026-02-17
+    "Archives/edgar/data/732712/000073271225000006/0000732712-25-000006-xbrl.zip",  # FY ending 2024-12-31, filed 2025-02-12
+    "Archives/edgar/data/732712/000073271224000010/0000732712-24-000010-xbrl.zip",  # FY ending 2023-12-31, filed 2024-02-09
+]
+
+[[sec.company]]  # 5. SLB LIMITED/NV
+cik = 87347
+ticker = "CIK87347"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/87347/000119312526021017/0001193125-26-021017-xbrl.zip",  # FY ending 2025-12-31, filed 2026-01-23
+    "Archives/edgar/data/87347/000095017025007638/0000950170-25-007638-xbrl.zip",  # FY ending 2024-12-31, filed 2025-01-22
+    "Archives/edgar/data/87347/000095017024006884/0000950170-24-006884-xbrl.zip",  # FY ending 2023-12-31, filed 2024-01-24
+]
+
+[[sec.company]]  # 6. HORTON D R INC /DE/
+cik = 882184
+ticker = "CIK882184"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/882184/000088218426000157/0000882184-26-000157-xbrl.zip",  # FY ending 2026-09-30, filed 2026-11-18
+    "Archives/edgar/data/882184/000088218425000081/0000882184-25-000081-xbrl.zip",  # FY ending 2025-09-30, filed 2025-11-19
+    "Archives/edgar/data/882184/000088218424000057/0000882184-24-000057-xbrl.zip",  # FY ending 2024-09-30, filed 2024-11-19
+]
+
+[[sec.company]]  # 7. CORTEVA, INC.
+cik = 1755672
+ticker = "CIK1755672"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/1755672/000175567226000004/0001755672-26-000004-xbrl.zip",  # FY ending 2025-12-31, filed 2026-02-12
+    "Archives/edgar/data/1755672/000175567225000005/0001755672-25-000005-xbrl.zip",  # FY ending 2024-12-31, filed 2025-02-14
+    "Archives/edgar/data/1755672/000175567224000004/0001755672-24-000004-xbrl.zip",  # FY ending 2023-12-31, filed 2024-02-08
+]
+
+[[sec.company]]  # 8. WALMART INC.
+cik = 104169
+ticker = "CIK104169"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/104169/000010416926000055/0000104169-26-000055-xbrl.zip",  # FY ending 2026-01-31, filed 2026-03-13
+    "Archives/edgar/data/104169/000010416925000021/0000104169-25-000021-xbrl.zip",  # FY ending 2025-01-31, filed 2025-03-14
+    "Archives/edgar/data/104169/000010416924000056/0000104169-24-000056-xbrl.zip",  # FY ending 2024-01-31, filed 2024-03-15
+]
+
+[[sec.company]]  # 9. EXXON MOBIL CORP
+cik = 34088
+ticker = "CIK34088"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/34088/000003408826000045/0000034088-26-000045-xbrl.zip",  # FY ending 2025-12-31, filed 2026-02-18
+    "Archives/edgar/data/34088/000003408825000010/0000034088-25-000010-xbrl.zip",  # FY ending 2024-12-31, filed 2025-02-19
+    "Archives/edgar/data/34088/000003408824000018/0000034088-24-000018-xbrl.zip",  # FY ending 2023-12-31, filed 2024-02-28
+]
+
+[[sec.company]]  # 10. MICROSOFT CORP
+cik = 789019
+ticker = "CIK789019"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/789019/000119312526323660/0001193125-26-323660-xbrl.zip",  # FY ending 2026-06-30, filed 2026-07-29
+    "Archives/edgar/data/789019/000095017025100235/0000950170-25-100235-xbrl.zip",  # FY ending 2025-06-30, filed 2025-07-30
+    "Archives/edgar/data/789019/000095017024087843/0000950170-24-087843-xbrl.zip",  # FY ending 2024-06-30, filed 2024-07-30
+]
+
+[[sec.company]]  # 11. AT&T INC.
+cik = 732717
+ticker = "CIK732717"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/732717/000073271726000120/0000732717-26-000120-xbrl.zip",  # FY ending 2025-12-31, filed 2026-02-09
+    "Archives/edgar/data/732717/000073271725000013/0000732717-25-000013-xbrl.zip",  # FY ending 2024-12-31, filed 2025-02-12
+    "Archives/edgar/data/732717/000073271724000009/0000732717-24-000009-xbrl.zip",  # FY ending 2023-12-31, filed 2024-02-23
+]
+
+[[sec.company]]  # 12. LENNAR CORP /NEW/
+cik = 920760
+ticker = "CIK920760"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/920760/000162828026003870/0001628280-26-003870-xbrl.zip",  # FY ending 2025-11-30, filed 2026-01-28
+    "Archives/edgar/data/920760/000162828025002404/0001628280-25-002404-xbrl.zip",  # FY ending 2024-11-30, filed 2025-01-23
+    "Archives/edgar/data/920760/000162828024002371/0001628280-24-002371-xbrl.zip",  # FY ending 2023-11-30, filed 2024-01-26
+]
+
+[[sec.company]]  # 13. FREEPORT-MCMORAN INC
+cik = 831259
+ticker = "CIK831259"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/831259/000083125926000012/0000831259-26-000012-xbrl.zip",  # FY ending 2025-12-31, filed 2026-02-13
+    "Archives/edgar/data/831259/000083125925000006/0000831259-25-000006-xbrl.zip",  # FY ending 2024-12-31, filed 2025-02-14
+    "Archives/edgar/data/831259/000083125924000011/0000831259-24-000011-xbrl.zip",  # FY ending 2023-12-31, filed 2024-02-16
+]
+
+[[sec.company]]  # 14. FRESH DEL MONTE PRODUCE INC
+cik = 1047340
+ticker = "CIK1047340"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/1047340/000104734026000015/0001047340-26-000015-xbrl.zip",  # FY ending 2025-12-26, filed 2026-02-19
+    "Archives/edgar/data/1047340/000104734025000009/0001047340-25-000009-xbrl.zip",  # FY ending 2024-12-27, filed 2025-02-24
+    "Archives/edgar/data/1047340/000104734024000017/0001047340-24-000017-xbrl.zip",  # FY ending 2023-12-29, filed 2024-02-26
+]
+
+[[sec.company]]  # 15. CVS HEALTH CORP
+cik = 64803
+ticker = "CIK64803"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/64803/000006480326000010/0000064803-26-000010-xbrl.zip",  # FY ending 2025-12-31, filed 2026-02-10
+    "Archives/edgar/data/64803/000006480325000007/0000064803-25-000007-xbrl.zip",  # FY ending 2024-12-31, filed 2025-02-12
+    "Archives/edgar/data/64803/000006480324000007/0000064803-24-000007-xbrl.zip",  # FY ending 2023-12-31, filed 2024-02-07
+]
+
+[[sec.company]]  # 16. META PLATFORMS, INC.
+cik = 1326801
+ticker = "CIK1326801"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/1326801/000162828026003942/0001628280-26-003942-xbrl.zip",  # FY ending 2025-12-31, filed 2026-01-29
+    "Archives/edgar/data/1326801/000132680125000017/0001326801-25-000017-xbrl.zip",  # FY ending 2024-12-31, filed 2025-01-30
+    "Archives/edgar/data/1326801/000132680124000012/0001326801-24-000012-xbrl.zip",  # FY ending 2023-12-31, filed 2024-02-02
+]
+
+[[sec.company]]  # 17. CHEVRON CORP
+cik = 93410
+ticker = "CIK93410"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/93410/000009341026000078/0000093410-26-000078-xbrl.zip",  # FY ending 2025-12-31, filed 2026-02-24
+    "Archives/edgar/data/93410/000009341025000009/0000093410-25-000009-xbrl.zip",  # FY ending 2024-12-31, filed 2025-02-21
+    "Archives/edgar/data/93410/000009341024000013/0000093410-24-000013-xbrl.zip",  # FY ending 2023-12-31, filed 2024-02-26
+]
+
+[[sec.company]]  # 18. COMCAST CORP
+cik = 1166691
+ticker = "CIK1166691"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/1166691/000162828026004994/0001628280-26-004994-xbrl.zip",  # FY ending 2025-12-31, filed 2026-02-03
+    "Archives/edgar/data/1166691/000116669125000011/0001166691-25-000011-xbrl.zip",  # FY ending 2024-12-31, filed 2025-01-31
+    "Archives/edgar/data/1166691/000116669124000011/0001166691-24-000011-xbrl.zip",  # FY ending 2023-12-31, filed 2024-01-31
+]
+
+[[sec.company]]  # 19. QUANTA SERVICES, INC.
+cik = 1050915
+ticker = "CIK1050915"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/1050915/000105091526000006/0001050915-26-000006-xbrl.zip",  # FY ending 2025-12-31, filed 2026-02-19
+    "Archives/edgar/data/1050915/000105091525000005/0001050915-25-000005-xbrl.zip",  # FY ending 2024-12-31, filed 2025-02-20
+    "Archives/edgar/data/1050915/000105091524000009/0001050915-24-000009-xbrl.zip",  # FY ending 2023-12-31, filed 2024-02-22
+]
+
+[[sec.company]]  # 20. NEWMONT CORP /DE/
+cik = 1164727
+ticker = "CIK1164727"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/1164727/000116472726000010/0001164727-26-000010-xbrl.zip",  # FY ending 2025-12-31, filed 2026-02-19
+    "Archives/edgar/data/1164727/000116472725000011/0001164727-25-000011-xbrl.zip",  # FY ending 2024-12-31, filed 2025-02-21
+    "Archives/edgar/data/1164727/000116472724000016/0001164727-24-000016-xbrl.zip",  # FY ending 2023-12-31, filed 2024-02-29
+]
+
+[[sec.company]]  # 21. CAL-MAINE FOODS INC
+cik = 16160
+ticker = "CIK16160"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/16160/000156276226000080/0001562762-26-000080-xbrl.zip",  # FY ending 2026-05-30, filed 2026-07-22
+    "Archives/edgar/data/16160/000156276225000170/0001562762-25-000170-xbrl.zip",  # FY ending 2025-05-31, filed 2025-07-22
+    "Archives/edgar/data/16160/000156276224000177/0001562762-24-000177-xbrl.zip",  # FY ending 2024-06-01, filed 2024-07-23
+]
+
+[[sec.company]]  # 22. MCKESSON CORP
+cik = 927653
+ticker = "CIK927653"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/927653/000092765326000069/0000927653-26-000069-xbrl.zip",  # FY ending 2026-03-31, filed 2026-05-08
+    "Archives/edgar/data/927653/000092765325000036/0000927653-25-000036-xbrl.zip",  # FY ending 2025-03-31, filed 2025-05-09
+    "Archives/edgar/data/927653/000092765324000035/0000927653-24-000035-xbrl.zip",  # FY ending 2024-03-31, filed 2024-05-08
+]
+
+[[sec.company]]  # 23. FORD MOTOR CO
+cik = 37996
+ticker = "CIK37996"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/37996/000003799626000015/0000037996-26-000015-xbrl.zip",  # FY ending 2025-12-31, filed 2026-02-11
+    "Archives/edgar/data/37996/000003799625000013/0000037996-25-000013-xbrl.zip",  # FY ending 2024-12-31, filed 2025-02-06
+    "Archives/edgar/data/37996/000003799624000009/0000037996-24-000009-xbrl.zip",  # FY ending 2023-12-31, filed 2024-02-07
+]
+
+[[sec.company]]  # 24. WALT DISNEY CO
+cik = 1744489
+ticker = "CIK1744489"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/1744489/000174448926000066/0001744489-26-000066-xbrl.zip",  # FY ending 2026-10-03, filed 2026-11-17
+    "Archives/edgar/data/1744489/000174448925000155/0001744489-25-000155-xbrl.zip",  # FY ending 2025-09-27, filed 2025-11-13
+    "Archives/edgar/data/1744489/000174448924000276/0001744489-24-000276-xbrl.zip",  # FY ending 2024-09-28, filed 2024-11-14
+]
+
+[[sec.company]]  # 25. UNITED PARCEL SERVICE INC
+cik = 1090727
+ticker = "CIK1090727"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/1090727/000162828026008432/0001628280-26-008432-xbrl.zip",  # FY ending 2025-12-31, filed 2026-02-17
+    "Archives/edgar/data/1090727/000109072725000019/0001090727-25-000019-xbrl.zip",  # FY ending 2024-12-31, filed 2025-02-18
+    "Archives/edgar/data/1090727/000109072724000008/0001090727-24-000008-xbrl.zip",  # FY ending 2023-12-31, filed 2024-02-20
+]
+
+[[sec.company]]  # 26. EOG RESOURCES INC
+cik = 821189
+ticker = "CIK821189"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/821189/000082118926000054/0000821189-26-000054-xbrl.zip",  # FY ending 2025-12-31, filed 2026-02-24
+    "Archives/edgar/data/821189/000082118925000011/0000821189-25-000011-xbrl.zip",  # FY ending 2024-12-31, filed 2025-02-27
+    "Archives/edgar/data/821189/000082118924000011/0000821189-24-000011-xbrl.zip",  # FY ending 2023-12-31, filed 2024-02-22
+]
+
+[[sec.company]]  # 27. PULTEGROUP INC/MI/
+cik = 822416
+ticker = "CIK822416"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/822416/000082241626000007/0000822416-26-000007-xbrl.zip",  # FY ending 2025-12-31, filed 2026-02-04
+    "Archives/edgar/data/822416/000082241625000007/0000822416-25-000007-xbrl.zip",  # FY ending 2024-12-31, filed 2025-02-06
+    "Archives/edgar/data/822416/000082241624000010/0000822416-24-000010-xbrl.zip",  # FY ending 2023-12-31, filed 2024-02-05
+]
+
+[[sec.company]]  # 28. BRIGHTVIEW HOLDINGS, INC.
+cik = 1734713
+ticker = "CIK1734713"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/1734713/000119312526455474/0001193125-26-455474-xbrl.zip",  # FY ending 2026-09-30, filed 2026-11-10
+    "Archives/edgar/data/1734713/000119312525288109/0001193125-25-288109-xbrl.zip",  # FY ending 2025-09-30, filed 2025-11-19
+    "Archives/edgar/data/1734713/000095017024126338/0000950170-24-126338-xbrl.zip",  # FY ending 2024-09-30, filed 2024-11-13
+]
+
+[[sec.company]]  # 29. CENCORA, INC.
+cik = 1140859
+ticker = "CIK1140859"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/1140859/000114085926000044/0001140859-26-000044-xbrl.zip",  # FY ending 2026-09-30, filed 2026-11-24
+    "Archives/edgar/data/1140859/000114085925000131/0001140859-25-000131-xbrl.zip",  # FY ending 2025-09-30, filed 2025-11-25
+    "Archives/edgar/data/1140859/000114085924000177/0001140859-24-000177-xbrl.zip",  # FY ending 2024-09-30, filed 2024-11-26
+]
+
+[[sec.company]]  # 30. GENERAL MOTORS CO
+cik = 1467858
+ticker = "CIK1467858"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/1467858/000146785826000013/0001467858-26-000013-xbrl.zip",  # FY ending 2025-12-31, filed 2026-01-27
+    "Archives/edgar/data/1467858/000146785825000032/0001467858-25-000032-xbrl.zip",  # FY ending 2024-12-31, filed 2025-01-28
+    "Archives/edgar/data/1467858/000146785824000031/0001467858-24-000031-xbrl.zip",  # FY ending 2023-12-31, filed 2024-01-30
+]

@@ -1,0 +1,36 @@
+{
+  "files": {
+    "FRB_h15_extract.zip": {
+      "bytes": 2393,
+      "cut": "only the series DGS2, DGS5, DGS10 and DFF, from 2026-10-01; every line kept is unchanged",
+      "original_sha256": "bf36784842d2273dc181726a4c51d7d55ca21dd4ffbc8f3e374e90a8c994faf2",
+      "retrieved_at": "2026-12-23T23:44:20+00:00",
+      "sha256": "916b25859c1d293513c57a638a9df90994050f7830120ae7a9504fb0e72f321b",
+      "url": "https://www.federalreserve.gov/releases/h15/data/FRB_h15_xml.zip"
+    },
+    "companyfacts_HSY_CIK0000047111.json": {
+      "bytes": 4594265,
+      "cut": "nothing: the whole file, byte for byte",
+      "original_sha256": "eda9c4b82fe8dfa45bce49e7c37d28940fd5f7496cfb8b37e3e6bb93ca61f9e3",
+      "retrieved_at": "2026-11-25T04:54:40-0500",
+      "sha256": "eda9c4b82fe8dfa45bce49e7c37d28940fd5f7496cfb8b37e3e6bb93ca61f9e3",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000047111.json"
+    },
+    "hqm_24_28.xls": {
+      "bytes": 73216,
+      "cut": "nothing: the whole file, byte for byte",
+      "original_sha256": "f7fefaab28ec2ac60c675eee748ecc9de8df7085424ee0601b1d9b72de16415a",
+      "retrieved_at": "2026-12-23T23:44:20+00:00",
+      "sha256": "f7fefaab28ec2ac60c675eee748ecc9de8df7085424ee0601b1d9b72de16415a",
+      "url": "https://home.treasury.gov/system/files/226/hqm_24_28.xls"
+    },
+    "submissions_HSY_10K_10Q.json": {
+      "bytes": 2806,
+      "cut": "only the rows of 10-K and 10-Q filings, and the five columns read; every value unchanged",
+      "original_sha256": "5e03927b4335d0f9fe43869e96b02c03fb7305d2a14660f90e74c043b05b8495",
+      "retrieved_at": "2026-11-25T04:59:03-0500",
+      "sha256": "5c77eddbf654ab0d946457f666e6a2bfea14fbcdbe46f4f179bdba13c675e649",
+      "url": "https://data.sec.gov/submissions/CIK0000047111.json"
+    }
+  }
+}

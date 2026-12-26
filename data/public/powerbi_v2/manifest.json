@@ -1,0 +1,325 @@
+{
+  "dax_verified": false,
+  "design": "v2",
+  "disclaimer": "rule-based monitor: not a rating, a recommendation or a probability of default",
+  "files": {
+    "dim_facility_type.csv": {
+      "rows": 3,
+      "sha256": "4d4769fb46cc97b4c2d1fa54f8301098f4e74ebf7045efa194eb63cc61f8201a"
+    },
+    "dim_facility_type.parquet": {
+      "rows": 3,
+      "sha256": "0105c6e2e257d266136ac8054f44784bf16c8f409ba217971e2dccf269780c25"
+    },
+    "dim_figure.csv": {
+      "rows": 75,
+      "sha256": "0a85b2ade7efa616ab558f4f732c77b72aff16bffd4f82840bd57911e00ab6c7"
+    },
+    "dim_figure.parquet": {
+      "rows": 75,
+      "sha256": "2c89b06c6df7a0201d6d2259df5e623b75a0f7b65c76e1449e607617c6af3939"
+    },
+    "dim_issuer.csv": {
+      "rows": 47,
+      "sha256": "aade0bdc383d804a7166ae135f1d202247fad0ebd1c912cee0ef4babac00d122"
+    },
+    "dim_issuer.parquet": {
+      "rows": 47,
+      "sha256": "233b006d37b4673c1a8421a939a796a5b66ee046f2ed5d2c07974c90e91dbf9a"
+    },
+    "dim_signal.csv": {
+      "rows": 7,
+      "sha256": "c74aa000e4fdffda5220b7684457f542e7e3a8f6a7a57d9f915533f64ec9ee12"
+    },
+    "dim_signal.parquet": {
+      "rows": 7,
+      "sha256": "634633dd4339544a4a7d92eb7ccf345702bbf3329e744e4741bbaaaaba8a3194"
+    },
+    "dim_watch_state.csv": {
+      "rows": 4,
+      "sha256": "c907a2a34119ac5108271ec400645bbc5092654b150a292425662845d0c7b221"
+    },
+    "dim_watch_state.parquet": {
+      "rows": 4,
+      "sha256": "6747c2e297e4944854e421222ca12e765b00bcc68832e610330fc1453e498b5e"
+    },
+    "fact_exposure.csv": {
+      "rows": 76,
+      "sha256": "97d27778e7818203e09c5e8089696748ae4dac85478c275d128ae8d3e1804918"
+    },
+    "fact_exposure.parquet": {
+      "rows": 76,
+      "sha256": "dde43dd96330b9f2df293fd90c239d2860cd2051883adcfa1e7982bec0fdb128"
+    },
+    "fact_signal.csv": {
+      "rows": 329,
+      "sha256": "68f99bfba7fe074f2dde6de1f28131b1d608d0dc68825b3bc15803d448feef92"
+    },
+    "fact_signal.parquet": {
+      "rows": 329,
+      "sha256": "95a0ccc5164b32d3daa576334a9c685feee967f4fcf99aeb78b57cfe3c11250d"
+    },
+    "fact_treasury.csv": {
+      "rows": 4096,
+      "sha256": "ce4f036a05e1218c0e528304498bfa243ca062029df337b843d23a10eac063bf"
+    },
+    "fact_treasury.parquet": {
+      "rows": 4096,
+      "sha256": "904c1370199795185f2aa8a7e0e28bbf012f71e5e58a7de670db997af958ce86"
+    },
+    "fact_watch.csv": {
+      "rows": 47,
+      "sha256": "dd71088c4796ab99d2b811dbc1d9981dfe7cfbe9034eec0c8a64e2238694945a"
+    },
+    "fact_watch.parquet": {
+      "rows": 47,
+      "sha256": "4cb7da0c5980ec23a931e50d040cde5797207d97dc7bc46f7003b7fc34122bc8"
+    }
+  },
+  "g4_note": "G4 passed under amended design v2 (D-231) after failing twice under v1 (D-164, D-217); simulated book, not a gate result",
+  "measures": {
+    "Issuers on the watchlist": "2",
+    "Monitor-eligible issuers": "23",
+    "Simulated commitment (USD)": "13202500000",
+    "Simulated funded exposure (USD)": "7440200000",
+    "Simulated undrawn commitment (USD)": "5762300000",
+    "Unavailable treasury values": "1654"
+  },
+  "relationships": [
+    {
+      "column": "issuer_key",
+      "dimension": "dim_issuer",
+      "fact": "fact_treasury",
+      "key": "issuer_key"
+    },
+    {
+      "column": "figure_key",
+      "dimension": "dim_figure",
+      "fact": "fact_treasury",
+      "key": "figure_key"
+    },
+    {
+      "column": "issuer_key",
+      "dimension": "dim_issuer",
+      "fact": "fact_signal",
+      "key": "issuer_key"
+    },
+    {
+      "column": "signal",
+      "dimension": "dim_signal",
+      "fact": "fact_signal",
+      "key": "signal"
+    },
+    {
+      "column": "issuer_key",
+      "dimension": "dim_issuer",
+      "fact": "fact_watch",
+      "key": "issuer_key"
+    },
+    {
+      "column": "watch_state",
+      "dimension": "dim_watch_state",
+      "fact": "fact_watch",
+      "key": "watch_state"
+    },
+    {
+      "column": "issuer_key",
+      "dimension": "dim_issuer",
+      "fact": "fact_exposure",
+      "key": "issuer_key"
+    },
+    {
+      "column": "facility_type",
+      "dimension": "dim_facility_type",
+      "fact": "fact_exposure",
+      "key": "facility_type"
+    },
+    {
+      "column": "watch_state",
+      "dimension": "dim_watch_state",
+      "fact": "fact_exposure",
+      "key": "watch_state"
+    }
+  ],
+  "schema": "aegis M4 star schema (D-168)",
+  "simulated_exposures": true,
+  "sources": {
+    "exposures": {
+      "as_of": "2026-11-28",
+      "command": "portfolio exposures",
+      "commit": "fca98365e35b3c0f4ed8b2bc4747264c1c35891d",
+      "entry_id": "52e16bb7fee5c464ee5055d70ed1665351d4485a20eeefe37bbcc3974cdaec2e",
+      "result_sha256": "b19d6f9b2c9a0e61c40ffb94faa52b9eba8705b87ff855203216ac037152c802"
+    },
+    "ranked": {
+      "path": "data/curated/universe_ranked_v2.csv",
+      "sha256": "04b93e1fa87e61a13b8cedd4ba9ecde87bf6193373c45d960640ce3e0ce75ebf"
+    },
+    "rules": {
+      "path": "data/curated/monitor_rules.csv",
+      "sha256": "2b9281ab31655677eeb52d5b4fcfedad3e03b2adc0a8d35a63432e2caee30100"
+    },
+    "treasury": {
+      "as_of": "2026-11-28",
+      "command": "treasury table",
+      "commit": "fca98365e35b3c0f4ed8b2bc4747264c1c35891d",
+      "entry_id": "d905f8c5d8b65c369c2fa224b37c4f772ac5aa270bee28bafdb7fe1e10abede2",
+      "result_sha256": "678a9b6a9d3787115753683aab32568e1c5e1a3ac6262c6d76026b21722352b3"
+    },
+    "watchlist": {
+      "as_of": "2026-11-28",
+      "command": "monitor watchlist",
+      "commit": "6540296fbe110c4d60b1b7981f595196fcfd0f10",
+      "entry_id": "8c6233959439245cfd583406b4dbfbd96a26de5240a4cbf44397aa89bc852dac",
+      "result_sha256": "67c6bcd87e023880be146ebb34e8a63b16bca3ea71dc03bfe0a7197ae9c939c5"
+    }
+  },
+  "tables": {
+    "dim_facility_type": {
+      "columns": {
+        "facility_type": "VARCHAR",
+        "funded_definition": "VARCHAR",
+        "label": "VARCHAR",
+        "simulated": "BOOLEAN"
+      },
+      "key": [
+        "facility_type"
+      ],
+      "kind": "dimension"
+    },
+    "dim_figure": {
+      "columns": {
+        "bucket": "VARCHAR",
+        "figure": "VARCHAR",
+        "figure_key": "VARCHAR",
+        "label": "VARCHAR",
+        "scope": "VARCHAR",
+        "stress": "VARCHAR",
+        "tool": "VARCHAR",
+        "unit": "VARCHAR"
+      },
+      "key": [
+        "figure_key"
+      ],
+      "kind": "dimension"
+    },
+    "dim_issuer": {
+      "columns": {
+        "admitted": "BOOLEAN",
+        "final_count": "BOOLEAN",
+        "issuer_key": "VARCHAR",
+        "monitor_eligible": "BOOLEAN",
+        "name": "VARCHAR",
+        "position": "BIGINT",
+        "reference": "BOOLEAN",
+        "sic_group": "VARCHAR",
+        "tier": "VARCHAR"
+      },
+      "key": [
+        "issuer_key"
+      ],
+      "kind": "dimension"
+    },
+    "dim_signal": {
+      "columns": {
+        "anchor": "VARCHAR",
+        "dimension": "VARCHAR",
+        "meaning": "VARCHAR",
+        "signal": "VARCHAR",
+        "test": "VARCHAR",
+        "threshold": "VARCHAR",
+        "unit": "VARCHAR"
+      },
+      "key": [
+        "signal"
+      ],
+      "kind": "dimension"
+    },
+    "dim_watch_state": {
+      "columns": {
+        "disclaimer": "VARCHAR",
+        "meaning": "VARCHAR",
+        "sort_order": "BIGINT",
+        "watch_state": "VARCHAR"
+      },
+      "key": [
+        "watch_state"
+      ],
+      "kind": "dimension"
+    },
+    "fact_exposure": {
+      "columns": {
+        "basis": "VARCHAR",
+        "commitment": "BIGINT",
+        "currency": "VARCHAR",
+        "disclaimer": "VARCHAR",
+        "facility_id": "VARCHAR",
+        "facility_type": "VARCHAR",
+        "funded": "BIGINT",
+        "g4_note": "VARCHAR",
+        "issuer_key": "VARCHAR",
+        "maturity_bucket": "VARCHAR",
+        "simulated": "BOOLEAN",
+        "undrawn": "BIGINT",
+        "watch_state": "VARCHAR"
+      },
+      "key": [
+        "facility_id"
+      ],
+      "kind": "fact"
+    },
+    "fact_signal": {
+      "columns": {
+        "accession": "VARCHAR",
+        "bound": "VARCHAR",
+        "disclaimer": "VARCHAR",
+        "issuer_key": "VARCHAR",
+        "prior_accession": "VARCHAR",
+        "proxy": "VARCHAR",
+        "signal": "VARCHAR",
+        "state": "VARCHAR",
+        "why": "VARCHAR"
+      },
+      "key": [
+        "issuer_key",
+        "signal"
+      ],
+      "kind": "fact"
+    },
+    "fact_treasury": {
+      "columns": {
+        "accession": "VARCHAR",
+        "available": "BOOLEAN",
+        "figure_key": "VARCHAR",
+        "fiscal_year_end": "DATE",
+        "issuer_key": "VARCHAR",
+        "overlap": "VARCHAR",
+        "proxy": "VARCHAR",
+        "source": "VARCHAR",
+        "value": "DOUBLE",
+        "value_text": "VARCHAR",
+        "why": "VARCHAR"
+      },
+      "key": [
+        "issuer_key",
+        "figure_key",
+        "fiscal_year_end"
+      ],
+      "kind": "fact"
+    },
+    "fact_watch": {
+      "columns": {
+        "disclaimer": "VARCHAR",
+        "fired_dimensions": "BIGINT",
+        "g4_note": "VARCHAR",
+        "issuer_key": "VARCHAR",
+        "watch_state": "VARCHAR",
+        "watch_why": "VARCHAR"
+      },
+      "key": [
+        "issuer_key"
+      ],
+      "kind": "fact"
+    }
+  }
+}

@@ -1,0 +1,457 @@
+{
+  "allow_dirty": false,
+  "as_of": "2026-11-28",
+  "cik": 47111,
+  "code": {
+    "commit": "d994de6e333a38177c42ee48ac20da7a5fd463d2",
+    "dirty_paths": [],
+    "state": "clean"
+  },
+  "entries": [
+    {
+      "as_of": "2026-11-28",
+      "code": "d994de6e333a38177c42ee48ac20da7a5fd463d2",
+      "command": "portfolio hold",
+      "entry_id": "7e3e1f71d31bd87c7f4c296516caed7db3c325c864b84006cc6e239f8f0f6109",
+      "result_sha256": "7413590d95a84b63d6a6fa6d13ff05f77e5329a514c490828b2d1fffb0e1be59"
+    }
+  ],
+  "figures": [
+    {
+      "as_of": "2026-11-28",
+      "code": "d994de6e333a38177c42ee48ac20da7a5fd463d2",
+      "command": "portfolio hold",
+      "digits": 1,
+      "entry_id": "7e3e1f71d31bd87c7f4c296516caed7db3c325c864b84006cc6e239f8f0f6109",
+      "key": "basis",
+      "path": [
+        "basis"
+      ],
+      "period": "the generator's settings",
+      "raw": "simulated, seed 20261216, sha256-uniform-v1, not a real position",
+      "result_sha256": "7413590d95a84b63d6a6fa6d13ff05f77e5329a514c490828b2d1fffb0e1be59",
+      "scenario": "base",
+      "shown": "simulated, seed 20261216, sha256-uniform-v1, not a real position",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "d994de6e333a38177c42ee48ac20da7a5fd463d2",
+      "command": "portfolio hold",
+      "digits": 1,
+      "entry_id": "7e3e1f71d31bd87c7f4c296516caed7db3c325c864b84006cc6e239f8f0f6109",
+      "key": "config",
+      "path": [
+        "config_sha256"
+      ],
+      "period": "the pinned configuration",
+      "raw": "45561f89a954b502ec3e5c68e7d7ab7519f263666be4d1d2548d55779cda8f28",
+      "result_sha256": "7413590d95a84b63d6a6fa6d13ff05f77e5329a514c490828b2d1fffb0e1be59",
+      "scenario": "base",
+      "shown": "45561f89a954b502ec3e5c68e7d7ab7519f263666be4d1d2548d55779cda8f28",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "d994de6e333a38177c42ee48ac20da7a5fd463d2",
+      "command": "portfolio hold",
+      "digits": 1,
+      "entry_id": "7e3e1f71d31bd87c7f4c296516caed7db3c325c864b84006cc6e239f8f0f6109",
+      "key": "g4",
+      "path": [
+        "g4_note"
+      ],
+      "period": "the M4 gate",
+      "raw": "G4 failed (D-164): fewer than 20 eligible issuers; simulated book, not a gate result",
+      "result_sha256": "7413590d95a84b63d6a6fa6d13ff05f77e5329a514c490828b2d1fffb0e1be59",
+      "scenario": "base",
+      "shown": "G4 failed (D-164): fewer than 20 eligible issuers; simulated book, not a gate result",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "d994de6e333a38177c42ee48ac20da7a5fd463d2",
+      "command": "portfolio hold",
+      "digits": 1,
+      "entry_id": "7e3e1f71d31bd87c7f4c296516caed7db3c325c864b84006cc6e239f8f0f6109",
+      "key": "tl_held",
+      "path": [
+        "facilities",
+        {
+          "facility": "term_loan"
+        },
+        "held"
+      ],
+      "period": "the hold case",
+      "raw": "False",
+      "result_sha256": "7413590d95a84b63d6a6fa6d13ff05f77e5329a514c490828b2d1fffb0e1be59",
+      "scenario": "base",
+      "shown": "no",
+      "unit": "flag"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "d994de6e333a38177c42ee48ac20da7a5fd463d2",
+      "command": "portfolio hold",
+      "digits": 1,
+      "entry_id": "7e3e1f71d31bd87c7f4c296516caed7db3c325c864b84006cc6e239f8f0f6109",
+      "key": "tl_commitment",
+      "path": [
+        "facilities",
+        {
+          "facility": "term_loan"
+        },
+        "commitment"
+      ],
+      "period": "the hold case",
+      "raw": "None",
+      "result_sha256": "7413590d95a84b63d6a6fa6d13ff05f77e5329a514c490828b2d1fffb0e1be59",
+      "scenario": "base",
+      "shown": "none",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "d994de6e333a38177c42ee48ac20da7a5fd463d2",
+      "command": "portfolio hold",
+      "digits": 1,
+      "entry_id": "7e3e1f71d31bd87c7f4c296516caed7db3c325c864b84006cc6e239f8f0f6109",
+      "key": "tl_funded",
+      "path": [
+        "facilities",
+        {
+          "facility": "term_loan"
+        },
+        "funded"
+      ],
+      "period": "the hold case",
+      "raw": "None",
+      "result_sha256": "7413590d95a84b63d6a6fa6d13ff05f77e5329a514c490828b2d1fffb0e1be59",
+      "scenario": "base",
+      "shown": "none",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "d994de6e333a38177c42ee48ac20da7a5fd463d2",
+      "command": "portfolio hold",
+      "digits": 1,
+      "entry_id": "7e3e1f71d31bd87c7f4c296516caed7db3c325c864b84006cc6e239f8f0f6109",
+      "key": "tl_undrawn",
+      "path": [
+        "facilities",
+        {
+          "facility": "term_loan"
+        },
+        "undrawn"
+      ],
+      "period": "the hold case",
+      "raw": "None",
+      "result_sha256": "7413590d95a84b63d6a6fa6d13ff05f77e5329a514c490828b2d1fffb0e1be59",
+      "scenario": "base",
+      "shown": "none",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "d994de6e333a38177c42ee48ac20da7a5fd463d2",
+      "command": "portfolio hold",
+      "digits": 1,
+      "entry_id": "7e3e1f71d31bd87c7f4c296516caed7db3c325c864b84006cc6e239f8f0f6109",
+      "key": "tl_bucket",
+      "path": [
+        "facilities",
+        {
+          "facility": "term_loan"
+        },
+        "maturity_bucket"
+      ],
+      "period": "the hold case",
+      "raw": "None",
+      "result_sha256": "7413590d95a84b63d6a6fa6d13ff05f77e5329a514c490828b2d1fffb0e1be59",
+      "scenario": "base",
+      "shown": "none",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "d994de6e333a38177c42ee48ac20da7a5fd463d2",
+      "command": "portfolio hold",
+      "digits": 1,
+      "entry_id": "7e3e1f71d31bd87c7f4c296516caed7db3c325c864b84006cc6e239f8f0f6109",
+      "key": "rv_held",
+      "path": [
+        "facilities",
+        {
+          "facility": "revolver"
+        },
+        "held"
+      ],
+      "period": "the hold case",
+      "raw": "False",
+      "result_sha256": "7413590d95a84b63d6a6fa6d13ff05f77e5329a514c490828b2d1fffb0e1be59",
+      "scenario": "base",
+      "shown": "no",
+      "unit": "flag"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "d994de6e333a38177c42ee48ac20da7a5fd463d2",
+      "command": "portfolio hold",
+      "digits": 1,
+      "entry_id": "7e3e1f71d31bd87c7f4c296516caed7db3c325c864b84006cc6e239f8f0f6109",
+      "key": "rv_commitment",
+      "path": [
+        "facilities",
+        {
+          "facility": "revolver"
+        },
+        "commitment"
+      ],
+      "period": "the hold case",
+      "raw": "None",
+      "result_sha256": "7413590d95a84b63d6a6fa6d13ff05f77e5329a514c490828b2d1fffb0e1be59",
+      "scenario": "base",
+      "shown": "none",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "d994de6e333a38177c42ee48ac20da7a5fd463d2",
+      "command": "portfolio hold",
+      "digits": 1,
+      "entry_id": "7e3e1f71d31bd87c7f4c296516caed7db3c325c864b84006cc6e239f8f0f6109",
+      "key": "rv_funded",
+      "path": [
+        "facilities",
+        {
+          "facility": "revolver"
+        },
+        "funded"
+      ],
+      "period": "the hold case",
+      "raw": "None",
+      "result_sha256": "7413590d95a84b63d6a6fa6d13ff05f77e5329a514c490828b2d1fffb0e1be59",
+      "scenario": "base",
+      "shown": "none",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "d994de6e333a38177c42ee48ac20da7a5fd463d2",
+      "command": "portfolio hold",
+      "digits": 1,
+      "entry_id": "7e3e1f71d31bd87c7f4c296516caed7db3c325c864b84006cc6e239f8f0f6109",
+      "key": "rv_undrawn",
+      "path": [
+        "facilities",
+        {
+          "facility": "revolver"
+        },
+        "undrawn"
+      ],
+      "period": "the hold case",
+      "raw": "None",
+      "result_sha256": "7413590d95a84b63d6a6fa6d13ff05f77e5329a514c490828b2d1fffb0e1be59",
+      "scenario": "base",
+      "shown": "none",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "d994de6e333a38177c42ee48ac20da7a5fd463d2",
+      "command": "portfolio hold",
+      "digits": 1,
+      "entry_id": "7e3e1f71d31bd87c7f4c296516caed7db3c325c864b84006cc6e239f8f0f6109",
+      "key": "rv_bucket",
+      "path": [
+        "facilities",
+        {
+          "facility": "revolver"
+        },
+        "maturity_bucket"
+      ],
+      "period": "the hold case",
+      "raw": "None",
+      "result_sha256": "7413590d95a84b63d6a6fa6d13ff05f77e5329a514c490828b2d1fffb0e1be59",
+      "scenario": "base",
+      "shown": "none",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "d994de6e333a38177c42ee48ac20da7a5fd463d2",
+      "command": "portfolio hold",
+      "digits": 1,
+      "entry_id": "7e3e1f71d31bd87c7f4c296516caed7db3c325c864b84006cc6e239f8f0f6109",
+      "key": "bd_held",
+      "path": [
+        "facilities",
+        {
+          "facility": "bond"
+        },
+        "held"
+      ],
+      "period": "the hold case",
+      "raw": "True",
+      "result_sha256": "7413590d95a84b63d6a6fa6d13ff05f77e5329a514c490828b2d1fffb0e1be59",
+      "scenario": "base",
+      "shown": "yes",
+      "unit": "flag"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "d994de6e333a38177c42ee48ac20da7a5fd463d2",
+      "command": "portfolio hold",
+      "digits": 1,
+      "entry_id": "7e3e1f71d31bd87c7f4c296516caed7db3c325c864b84006cc6e239f8f0f6109",
+      "key": "bd_commitment",
+      "path": [
+        "facilities",
+        {
+          "facility": "bond"
+        },
+        "commitment"
+      ],
+      "period": "the hold case",
+      "raw": "15700000",
+      "result_sha256": "7413590d95a84b63d6a6fa6d13ff05f77e5329a514c490828b2d1fffb0e1be59",
+      "scenario": "base",
+      "shown": "15.7",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "d994de6e333a38177c42ee48ac20da7a5fd463d2",
+      "command": "portfolio hold",
+      "digits": 1,
+      "entry_id": "7e3e1f71d31bd87c7f4c296516caed7db3c325c864b84006cc6e239f8f0f6109",
+      "key": "bd_funded",
+      "path": [
+        "facilities",
+        {
+          "facility": "bond"
+        },
+        "funded"
+      ],
+      "period": "the hold case",
+      "raw": "15700000",
+      "result_sha256": "7413590d95a84b63d6a6fa6d13ff05f77e5329a514c490828b2d1fffb0e1be59",
+      "scenario": "base",
+      "shown": "15.7",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "d994de6e333a38177c42ee48ac20da7a5fd463d2",
+      "command": "portfolio hold",
+      "digits": 1,
+      "entry_id": "7e3e1f71d31bd87c7f4c296516caed7db3c325c864b84006cc6e239f8f0f6109",
+      "key": "bd_undrawn",
+      "path": [
+        "facilities",
+        {
+          "facility": "bond"
+        },
+        "undrawn"
+      ],
+      "period": "the hold case",
+      "raw": "0",
+      "result_sha256": "7413590d95a84b63d6a6fa6d13ff05f77e5329a514c490828b2d1fffb0e1be59",
+      "scenario": "base",
+      "shown": "0.0",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "d994de6e333a38177c42ee48ac20da7a5fd463d2",
+      "command": "portfolio hold",
+      "digits": 1,
+      "entry_id": "7e3e1f71d31bd87c7f4c296516caed7db3c325c864b84006cc6e239f8f0f6109",
+      "key": "bd_bucket",
+      "path": [
+        "facilities",
+        {
+          "facility": "bond"
+        },
+        "maturity_bucket"
+      ],
+      "period": "the hold case",
+      "raw": "1-3y",
+      "result_sha256": "7413590d95a84b63d6a6fa6d13ff05f77e5329a514c490828b2d1fffb0e1be59",
+      "scenario": "base",
+      "shown": "1-3y",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "d994de6e333a38177c42ee48ac20da7a5fd463d2",
+      "command": "portfolio hold",
+      "digits": 1,
+      "entry_id": "7e3e1f71d31bd87c7f4c296516caed7db3c325c864b84006cc6e239f8f0f6109",
+      "key": "total_commitment",
+      "path": [
+        "totals",
+        "commitment"
+      ],
+      "period": "the hold case",
+      "raw": "15700000",
+      "result_sha256": "7413590d95a84b63d6a6fa6d13ff05f77e5329a514c490828b2d1fffb0e1be59",
+      "scenario": "base",
+      "shown": "15.7",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "d994de6e333a38177c42ee48ac20da7a5fd463d2",
+      "command": "portfolio hold",
+      "digits": 1,
+      "entry_id": "7e3e1f71d31bd87c7f4c296516caed7db3c325c864b84006cc6e239f8f0f6109",
+      "key": "total_funded",
+      "path": [
+        "totals",
+        "funded"
+      ],
+      "period": "the hold case",
+      "raw": "15700000",
+      "result_sha256": "7413590d95a84b63d6a6fa6d13ff05f77e5329a514c490828b2d1fffb0e1be59",
+      "scenario": "base",
+      "shown": "15.7",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "d994de6e333a38177c42ee48ac20da7a5fd463d2",
+      "command": "portfolio hold",
+      "digits": 1,
+      "entry_id": "7e3e1f71d31bd87c7f4c296516caed7db3c325c864b84006cc6e239f8f0f6109",
+      "key": "total_undrawn",
+      "path": [
+        "totals",
+        "undrawn"
+      ],
+      "period": "the hold case",
+      "raw": "0",
+      "result_sha256": "7413590d95a84b63d6a6fa6d13ff05f77e5329a514c490828b2d1fffb0e1be59",
+      "scenario": "base",
+      "shown": "0.0",
+      "unit": "$m from $"
+    }
+  ],
+  "file": "exposure_note.md",
+  "kind": "exposure",
+  "log": "outputs/run_log.jsonl",
+  "stamp": {
+    "as_of": "2026-11-28",
+    "basis": [
+      "simulated, no filing"
+    ],
+    "built": "2026-12-17",
+    "source_cutoffs": [
+      "2026-11-28"
+    ],
+    "version": 1
+  },
+  "template_sha256": "182e0051cf8cbaea384f5a9444f5db8a57592e520572d01dd4eb369cfdcac563",
+  "text_sha256": "6c31d896df7ed219aa5acbf81960aeda7e182c7d4fa39bc9d61bb226c21f247c"
+}

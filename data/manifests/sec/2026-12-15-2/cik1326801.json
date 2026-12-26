@@ -1,0 +1,20 @@
+{
+  "files": {
+    "submissions__CIK0001326801-submissions-001.json": {
+      "bytes": 315453,
+      "license_class": "public_filing",
+      "retrieved_at": "2026-12-15T04:30:00+00:00",
+      "sha256": "d99910a7fca617b1a5a7262aef89b44df4011bea1c13f1a8244a360c35b4fe42",
+      "source": "sec.submissions",
+      "url": "https://data.sec.gov/submissions/CIK0001326801-submissions-001.json"
+    },
+    "submissions__CIK0001326801-submissions-002.json": {
+      "bytes": 195039,
+      "license_class": "public_filing",
+      "retrieved_at": "2026-12-15T04:30:01+00:00",
+      "sha256": "d44bd42355c1f5975ee0edcbdcf8cf0e003f4da8d7d37f30cac878264f619730",
+      "source": "sec.submissions",
+      "url": "https://data.sec.gov/submissions/CIK0001326801-submissions-002.json"
+    }
+  }
+}

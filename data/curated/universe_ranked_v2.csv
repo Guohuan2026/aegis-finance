@@ -1,0 +1,175 @@
+position,tier,cik,name,sic_group,revenue,concept,year_end,accession,status
+1,primary,1018724,AMAZON COM INC,F-G trade,716924000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0001018724-26-000004,verified
+2,primary,320193,APPLE INC,D manufacturing,416161000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-09-30,0000320193-25-000079,verified
+3,primary,1652044,ALPHABET INC.,I services,402836000000,Revenues,2025-12-31,0001652044-26-000018,verified
+4,primary,732712,VERIZON COMMUNICATIONS INC,"E transport, communications, utilities",138191000000,Revenues,2025-12-31,0000732712-26-000007,verified
+5,primary,87347,SLB LIMITED/NV,B mining,35708000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0001193125-26-021017,verified
+6,primary,882184,HORTON D R INC /DE/,C construction,34250400000,Revenues,2025-09-30,0000882184-25-000081,verified
+7,primary,1755672,"CORTEVA, INC.",A agriculture,17401000000,Revenues,2025-12-31,0001755672-26-000004,verified
+8,primary,104169,WALMART INC.,F-G trade,680985000000,Revenues,2025-01-31,0000104169-26-000055,verified
+9,primary,34088,EXXON MOBIL CORP,D manufacturing,332238000000,Revenues,2025-12-31,0000034088-26-000045,verified
+10,primary,789019,MICROSOFT CORP,I services,281724000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-06-30,0001193125-26-323660,verified
+11,primary,732717,AT&T INC.,"E transport, communications, utilities",125648000000,Revenues,2025-12-31,0000732717-26-000120,verified
+12,primary,920760,LENNAR CORP /NEW/,C construction,34186934000,Revenues,2025-11-30,0001628280-26-003870,verified
+13,primary,831259,FREEPORT-MCMORAN INC,B mining,25915000000,Revenues,2025-12-31,0000831259-26-000012,verified
+14,primary,1047340,FRESH DEL MONTE PRODUCE INC,A agriculture,4322300000,Revenues,2025-12-31,0001047340-26-000015,verified
+15,primary,64803,CVS HEALTH CORP,F-G trade,402067000000,Revenues,2025-12-31,0000064803-26-000010,verified
+16,primary,1326801,"META PLATFORMS, INC.",I services,200966000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0001628280-26-003942,verified
+17,primary,93410,CHEVRON CORP,D manufacturing,189031000000,Revenues,2025-12-31,0000093410-26-000078,verified
+18,primary,1166691,COMCAST CORP,"E transport, communications, utilities",123707000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0001628280-26-004994,verified
+19,primary,1050915,"QUANTA SERVICES, INC.",C construction,28479697000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0001050915-26-000006,verified
+20,primary,1164727,NEWMONT CORP /DE/,B mining,22669000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0001164727-26-000010,verified
+21,primary,16160,CAL-MAINE FOODS INC,A agriculture,4261885000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-05-31,0001562762-26-000080,verified
+22,primary,927653,MCKESSON CORP,F-G trade,359051000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-03-31,0000927653-26-000069,verified
+23,primary,37996,FORD MOTOR CO,D manufacturing,187267000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0000037996-26-000015,verified
+24,primary,1744489,WALT DISNEY CO,I services,94425000000,Revenues,2025-09-30,0001744489-25-000155,verified
+25,primary,1090727,UNITED PARCEL SERVICE INC,"E transport, communications, utilities",88661000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0001628280-26-008432,verified
+26,primary,821189,EOG RESOURCES INC,B mining,22632000000,Revenues,2025-12-31,0000821189-26-000054,verified
+27,primary,822416,PULTEGROUP INC/MI/,C construction,17311953000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0000822416-26-000007,verified
+28,primary,1734713,"BRIGHTVIEW HOLDINGS, INC.",A agriculture,2672800000,RevenueFromContractWithCustomerIncludingAssessedTax,2025-09-30,0001193125-25-288109,verified
+29,primary,1140859,"CENCORA, INC.",F-G trade,321332819000,Revenues,2025-09-30,0001140859-25-000131,verified
+30,primary,1467858,GENERAL MOTORS CO,D manufacturing,185019000000,Revenues,2025-12-31,0001467858-26-000013,verified
+31,reserve 1,1283699,"T-MOBILE US, INC.","E transport, communications, utilities",88309000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0001283699-26-000010,verified
+32,reserve 1,860730,"HCA HEALTHCARE, INC.",I services,75600000000,Revenues,2025-12-31,0001193125-26-044769,verified
+33,reserve 1,45012,HALLIBURTON CO,B mining,22184000000,RevenueFromContractWithCustomerIncludingAssessedTax,2025-12-31,0000045012-26-000015,verified
+34,reserve 1,105634,"EMCOR GROUP, INC.",C construction,16986422000,RevenueFromContractWithCustomerIncludingAssessedTax,2025-12-31,0000105634-26-000025,verified
+35,reserve 1,277638,DAVEY TREE EXPERT CO,A agriculture,1947969000,Revenues,2025-12-31,0001628280-26-015920,verified
+36,reserve 1,909832,COSTCO WHOLESALE CORP /NEW,F-G trade,275235000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-08-31,0000909832-25-000101,verified
+37,reserve 1,1510295,MARATHON PETROLEUM CORP,D manufacturing,132699000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0001510295-26-000009,verified
+38,reserve 1,1048911,FEDEX CORP,"E transport, communications, utilities",87926000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-05-31,0001048911-26-000105,verified
+39,reserve 1,1341439,ORACLE CORP,I services,57399000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-05-31,0001193125-26-277521,verified
+40,reserve 1,797468,OCCIDENTAL PETROLEUM CORP /DE/,B mining,21593000000,Revenues,2025-12-31,0001628280-26-009059,verified
+41,reserve 2,1124198,FLUOR CORP,C construction,15503000000,Revenues,2025-12-31,0001124198-26-000007,verified
+42,reserve 2,1802974,"MISSION PRODUCE, INC.",A agriculture,1391200000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-10-31,0001802974-25-000048,verified
+43,reserve 2,721371,CARDINAL HEALTH INC,F-G trade,222578000000,Revenues,2025-06-30,0000721371-26-000038,verified
+44,reserve 2,1534701,PHILLIPS 66,D manufacturing,132376000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0001534701-26-000006,verified
+45,reserve 2,1276187,ENERGY TRANSFER LP,"E transport, communications, utilities",85536000000,Revenues,2025-12-31,0001276187-26-000013,verified
+46,reserve 2,1543151,"UBER TECHNOLOGIES, INC",I services,52017000000,Revenues,2025-12-31,0001543151-26-000015,verified
+47,reserve 2,764065,CLEVELAND-CLIFFS INC.,B mining,18610000000,Revenues,2025-12-31,0000764065-26-000025,verified
+48,reserve 2,15615,MASTEC INC,C construction,14299171000,Revenues,2025-12-31,0000015615-26-000020,verified
+49,reserve 2,1795139,GREEN THUMB INDUSTRIES INC.,A agriculture,1175295000,Revenues,2025-12-31,0001193125-26-071672,verified
+50,reserve 2,354950,"HOME DEPOT, INC.",F-G trade,159514000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-01-31,0001628280-26-019436,verified
+51,reserve 3,1045810,NVIDIA CORP,D manufacturing,130497000000,Revenues,2025-01-31,0001045810-26-000021,verified
+52,reserve 3,27904,"DELTA AIR LINES, INC.","E transport, communications, utilities",63364000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0000027904-26-000013,verified
+53,reserve 3,1065280,NETFLIX INC,I services,45183036000,Revenues,2025-12-31,0001065280-26-000034,verified
+54,reserve 3,1090012,DEVON ENERGY CORP/DE,B mining,17188000000,Revenues,2025-12-31,0001193125-26-056485,verified
+55,reserve 3,52988,JACOBS SOLUTIONS INC.,C construction,12029783000,RevenueFromContractWithCustomerIncludingAssessedTax,2025-09-30,0001628280-25-053316,verified
+56,reserve 3,1848416,VERANO HOLDINGS CORP.,A agriculture,821504000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0001628280-26-017011,verified
+57,reserve 3,56873,KROGER CO,F-G trade,147123000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-01-31,0001104659-26-037723,verified
+58,reserve 3,1035002,VALERO ENERGY CORP/TX,D manufacturing,122687000000,RevenueFromContractWithCustomerIncludingAssessedTax,2025-12-31,0001628280-26-011499,verified
+59,reserve 3,100517,"UNITED AIRLINES HOLDINGS, INC.","E transport, communications, utilities",59070000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0000100517-26-000023,verified
+60,reserve 3,1403161,VISA INC.,I services,40000000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-09-30,0001403161-25-000089,verified
+61,reserve 4,1539838,"DIAMONDBACK ENERGY, INC.",B mining,15026000000,Revenues,2025-12-31,0001539838-26-000010,verified
+62,reserve 4,794170,"TOLL BROTHERS, INC.",C construction,10966723000,RevenueFromContractWithCustomerIncludingAssessedTax,2025-10-31,0000794170-25-000112,verified
+63,reserve 4,1133470,CALAVO GROWERS INC,A agriculture,648434000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-10-31,0001104659-26-003786,verified
+64,reserve 4,27419,TARGET CORP,F-G trade,106566000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-01-31,0000027419-26-000016,verified
+65,reserve 4,1571996,DELL TECHNOLOGIES INC.,D manufacturing,95567000000,Revenues,2025-01-31,0001571996-26-000008,verified
+66,reserve 4,1091667,"CHARTER COMMUNICATIONS, INC. /MO/","E transport, communications, utilities",54774000000,Revenues,2025-12-31,0001091667-26-000017,verified
+67,reserve 4,1108524,"SALESFORCE, INC.",I services,37895000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-01-31,0001108524-26-000060,verified
+68,reserve 4,1001838,SOUTHERN COPPER CORP/,B mining,13420000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0001104659-26-021492,verified
+69,reserve 4,906163,NVR INC,C construction,10323959000,Revenues,2025-12-31,0000906163-26-000018,verified
+70,reserve 4,1584549,"VILLAGE FARMS INTERNATIONAL, INC.",A agriculture,215937000,Revenues,2025-12-31,0001193125-26-104189,verified
+71,extension 1,1318605,"TESLA, INC.",D manufacturing,94827000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0001628280-26-003952,verified
+72,extension 1,60667,LOWES COMPANIES INC,F-G trade,83674000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-01-31,0000060667-26-000029,verified
+73,extension 1,1271833,CCO HOLDINGS LLC,"E transport, communications, utilities",54774000000,Revenues,2025-12-31,0001271833-26-000005,verified
+74,extension 1,1633917,"PAYPAL HOLDINGS, INC.",I services,33172000000,Revenues,2025-12-31,0001633917-26-000024,verified
+75,extension 1,895126,EXPAND ENERGY CORP,B mining,12124000000,Revenues,2025-12-31,0000895126-26-000011,verified
+76,extension 1,1035983,COMFORT SYSTEMS USA INC,C construction,9101641000,Revenues,2025-12-31,0001104659-26-017530,verified
+77,extension 1,1342423,LIMONEIRA CO,A agriculture,159723000,Revenues,2025-10-31,0001342423-25-000039,verified
+78,extension 1,200406,JOHNSON & JOHNSON,D manufacturing,94193000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0000200406-26-000016,verified
+79,extension 1,96021,SYSCO CORP,F-G trade,81370000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-06-30,0000096021-26-000033,verified
+80,extension 1,6201,AMERICAN AIRLINES GROUP INC.,"E transport, communications, utilities",54633000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0000006201-26-000014,verified
+81,extension 1,1141391,MASTERCARD INC,I services,32791000000,Revenues,2025-12-31,0001141391-26-000013,verified
+82,extension 1,1792580,OVINTIV INC.,B mining,8908000000,Revenues,2025-12-31,0001193125-26-064309,verified
+83,extension 1,1562476,TAYLOR MORRISON HOME CORP,C construction,8121480000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0001628280-26-009030,verified
+84,extension 1,1813452,PLANET 13 HOLDINGS INC.,A agriculture,103378829,Revenues,2025-12-31,0001437749-26-009785,verified
+85,extension 1,77476,PEPSICO INC,D manufacturing,93925000000,Revenues,2025-12-31,0000077476-26-000007,verified
+86,extension 1,1646972,"ALBERTSONS COMPANIES, INC.",F-G trade,80390900000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-02-28,0001646972-26-000032,verified
+87,extension 1,1061219,ENTERPRISE PRODUCTS PARTNERS L.P.,"E transport, communications, utilities",52596000000,Revenues,2025-12-31,0001061219-26-000006,verified
+88,extension 1,1048286,MARRIOTT INTERNATIONAL INC /MD/,I services,26186000000,Revenues,2025-12-31,0001048286-26-000007,verified
+89,extension 1,33213,EQT CORP,B mining,8644211000,Revenues,2025-12-31,0000033213-26-000018,verified
+90,extension 1,1357615,"KBR, INC.",C construction,7786000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0001357615-26-000051,verified
+91,extension 1,1750155,"CHARLOTTE'S WEB HOLDINGS, INC.",A agriculture,49897000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0001750155-26-000029,verified
+92,extension 1,12927,BOEING CO,D manufacturing,89463000000,Revenues,2025-12-31,0001628280-26-004357,verified
+93,extension 1,1618673,PERFORMANCE FOOD GROUP CO,F-G trade,63298900000,RevenueFromContractWithCustomerIncludingAssessedTax,2025-06-30,0001193125-26-346886,verified
+94,extension 1,1070423,PLAINS ALL AMERICAN PIPELINE LP,"E transport, communications, utilities",44262000000,Revenues,2025-12-31,0001070423-26-000014,verified
+95,extension 1,1335258,"LIVE NATION ENTERTAINMENT, INC.",I services,25201406000,Revenues,2025-12-31,0001335258-26-000009,verified
+96,extension 1,1396009,VULCAN MATERIALS CO,B mining,7941100000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0001628280-26-009546,verified
+97,extension 1,1361538,PRIMORIS SERVICES CORP,C construction,7574900000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0001104659-26-018677,verified
+98,extension 1,1840780,LOCAL BOUNTI CORPORATION/DE,A agriculture,48365000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0001628280-26-021706,verified
+99,extension 1,101829,RTX CORP,D manufacturing,88603000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0000101829-26-000006,verified
+100,extension 1,81061,PUBLIX SUPER MARKETS INC,F-G trade,63209000000,Revenues,2025-12-31,0000081061-26-000038,verified
+101,extension 1,1581990,PLAINS GP HOLDINGS LP,"E transport, communications, utilities",44262000000,Revenues,2025-12-31,0001581990-26-000012,verified
+102,extension 1,1512673,"BLOCK, INC.",I services,24193683000,Revenues,2025-12-31,0001628280-26-012254,verified
+103,extension 1,732834,"CONTINENTAL RESOURCES, INC",B mining,7693574000,Revenues,2025-12-31,0001193125-26-064403,verified
+104,extension 1,795266,KB HOME,C construction,6236214000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-11-30,0000795266-26-000017,verified
+105,extension 1,3545,"ALICO, INC.",A agriculture,44066000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-09-30,0000003545-25-000140,verified
+106,extension 1,80424,PROCTER & GAMBLE CO,D manufacturing,84284000000,Revenues,2025-06-30,0000080424-26-000103,verified
+107,extension 1,1177394,TD SYNNEX CORP,F-G trade,62508086000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-11-30,0001628280-26-003598,verified
+108,extension 1,1437107,"WARNER BROS. DISCOVERY, INC.","E transport, communications, utilities",37296000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0001437107-26-000020,verified
+109,extension 1,796343,ADOBE INC.,I services,23769000000,Revenues,2025-11-30,0000796343-26-000003,verified
+110,extension 1,858470,COTERRA ENERGY INC.,B mining,7645000000,Revenues,2025-12-31,0000858470-26-000073,verified
+111,extension 1,77543,TUTOR PERINI CORP,C construction,5543039000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0000077543-26-000028,verified
+112,extension 1,1800637,"RYTHM, INC.",A agriculture,17283000,Revenues,2025-12-31,0001213900-26-023069,verified
+113,extension 1,7084,ARCHER-DANIELS-MIDLAND CO,D manufacturing,80269000000,Revenues,2025-12-31,0000007084-26-000011,verified
+114,extension 1,109198,TJX COMPANIES INC /DE/,F-G trade,56360000000,RevenueFromContractWithCustomerIncludingAssessedTax,2025-01-31,0000109198-26-000008,verified
+115,extension 1,1039684,ONEOK INC /NEW/,"E transport, communications, utilities",33629000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0001039684-26-000006,verified
+116,extension 1,70318,TENET HEALTHCARE CORP,I services,21310000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0000070318-26-000012,verified
+117,extension 1,821483,"PAR PACIFIC HOLDINGS, INC.",B mining,7464650000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0000821483-26-000005,verified
+118,extension 1,1633931,TOPBUILD CORP,C construction,5409086000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0001104659-26-020481,verified
+119,extension 1,1756180,"NOCERA, INC.",A agriculture,13627944,Revenues,2025-12-31,0001683168-26-003002,verified
+120,extension 1,936468,LOCKHEED MARTIN CORP,D manufacturing,75048000000,Revenues,2025-12-31,0001628280-26-004195,verified
+121,extension 1,764478,BEST BUY CO INC,F-G trade,41528000000,RevenueFromContractWithCustomerIncludingAssessedTax,2025-01-31,0000764478-26-000009,verified
+122,extension 1,1013871,"NRG ENERGY, INC.","E transport, communications, utilities",30713000000,Revenues,2025-12-31,0001013871-26-000004,verified
+123,extension 1,798354,FISERV INC,I services,21193000000,Revenues,2025-12-31,0000798354-26-000009,verified
+124,extension 1,916076,MARTIN MARIETTA MATERIALS INC,B mining,6150000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0001193125-26-059193,verified
+125,extension 1,67215,DYCOM INDUSTRIES INC,C construction,4702014000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-01-31,0000067215-26-000008,verified
+126,extension 1,1809750,EDIBLE GARDEN AG INC,A agriculture,12810000,Revenues,2025-12-31,0001477932-26-001867,verified
+127,extension 1,18230,CATERPILLAR INC,D manufacturing,67589000000,Revenues,2025-12-31,0000018230-26-000008,verified
+128,extension 1,29534,DOLLAR GENERAL CORP,F-G trade,40612308000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-01-31,0001104659-26-032325,verified
+129,extension 1,92122,SOUTHERN CO,"E transport, communications, utilities",29553000000,Revenues,2025-12-31,0000092122-26-000006,verified
+130,extension 1,1058290,COGNIZANT TECHNOLOGY SOLUTIONS CORP,I services,21108000000,Revenues,2025-12-31,0001058290-26-000008,verified
+131,extension 1,1433270,ANTERO RESOURCES CORP,B mining,5275823000,Revenues,2025-12-31,0001104659-26-013386,verified
+132,extension 1,861459,GRANITE CONSTRUCTION INC,C construction,4424379000,RevenueFromContractWithCustomerIncludingAssessedTax,2025-12-31,0000861459-26-000004,verified
+133,extension 1,1883835,ESG INC.,A agriculture,6122633,RevenueFromContractWithCustomerIncludingAssessedTax,2025-12-31,0001520138-26-000093,verified
+134,extension 1,51143,INTERNATIONAL BUSINESS MACHINES CORP,D manufacturing,67535000000,Revenues,2025-12-31,0000051143-26-000010,verified
+135,extension 1,1665918,US FOODS HOLDING CORP.,F-G trade,39424000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0001665918-26-000008,verified
+136,extension 1,92380,SOUTHWEST AIRLINES CO,"E transport, communications, utilities",28063000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0000092380-26-000004,verified
+137,extension 1,8670,AUTOMATIC DATA PROCESSING INC,I services,20560900000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-06-30,0000008670-26-000030,verified
+138,extension 1,1658566,PERMIAN RESOURCES CORP,B mining,5065211000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0001658566-26-000035,verified
+139,extension 1,799292,"M/I HOMES, INC.",C construction,4417781000,Revenues,2025-12-31,0000799292-26-000006,verified
+140,extension 1,1376793,"CAVITATION TECHNOLOGIES, INC.",A agriculture,203000,Revenues,2025-06-30,0001683168-25-007298,verified
+141,extension 1,59478,ELI LILLY & CO,D manufacturing,65179000000,Revenues,2025-12-31,0000059478-26-000013,verified
+142,extension 1,1023128,LITHIA MOTORS INC,F-G trade,37634900000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0001023128-26-000015,verified
+143,extension 1,1075531,BOOKING HOLDINGS INC.,"E transport, communications, utilities",26917000000,Revenues,2025-12-31,0001075531-26-000009,verified
+144,extension 1,896878,INTUIT INC.,I services,18831000000,Revenues,2025-07-31,0000896878-26-000037,verified
+145,extension 1,1486159,CHORD ENERGY CORP,B mining,4877126000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0001486159-26-000005,verified
+146,extension 1,1825088,"DREAM FINDERS HOMES, INC.",C construction,4322848000,Revenues,2025-12-31,0001628280-26-010837,verified
+147,extension 1,1465470,NATURALSHRIMP INC,A agriculture,202817,Revenues,2025-03-31,0001493152-26-034187,verified
+148,extension 1,310158,"MERCK & CO., INC.",D manufacturing,65011000000,Revenues,2025-12-31,0000310158-26-000063,verified
+149,extension 1,829224,STARBUCKS CORP,F-G trade,37184400000,Revenues,2025-09-30,0000829224-25-000114,verified
+150,extension 1,1915657,HF SINCLAIR CORP,"E transport, communications, utilities",26869000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0001915657-26-000016,verified
+151,extension 1,871763,MANPOWERGROUP INC.,I services,17957100000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0001193125-26-064113,verified
+152,extension 1,889900,PATTERSON UTI ENERGY INC,B mining,4826624000,Revenues,2025-12-31,0000889900-26-000013,verified
+153,extension 1,1576940,"CENTURY COMMUNITIES, INC.",C construction,4117816000,Revenues,2025-12-31,0001576940-26-000005,verified
+154,extension 1,1289237,"U. S. PREMIUM BEEF, LLC",A agriculture,0,Revenues,2025-12-31,0001683168-26-001641,verified
+155,extension 1,1730168,BROADCOM INC.,D manufacturing,63887000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-10-31,0001730168-25-000121,verified
+156,extension 1,789460,WORLD KINECT CORP,F-G trade,36916600000,Revenues,2025-12-31,0000789460-26-000015,verified
+157,extension 1,815097,CARNIVAL CORP,"E transport, communications, utilities",26622000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-11-30,0000815097-26-000007,verified
+158,extension 1,789570,MGM RESORTS INTERNATIONAL,I services,17537683000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0000789570-26-000018,verified
+159,extension 1,1710366,"CORE NATURAL RESOURCES, INC.",B mining,4164775000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0001710366-26-000007,verified
+160,extension 1,700923,MYR GROUP INC.,C construction,3657889000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0000700923-26-000007,verified
+161,extension 1,78003,PFIZER INC,D manufacturing,62579000000,Revenues,2025-12-31,0000078003-26-000026,verified
+162,extension 1,823277,CHS INC,F-G trade,35462608000,Revenues,2025-08-31,0000823277-25-000038,verified
+163,extension 1,1081316,BERKSHIRE HATHAWAY ENERGY CO,"E transport, communications, utilities",26198000000,Revenues,2025-12-31,0001081316-26-000003,verified
+164,extension 1,352915,UNIVERSAL HEALTH SERVICES INC,I services,17364829000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0001193125-26-071676,verified
+165,extension 1,1694028,LIBERTY ENERGY INC.,B mining,4006116000,Revenues,2025-12-31,0001694028-26-000006,verified
+166,extension 1,1561680,"TRI POINTE HOMES, INC.",C construction,3470704000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0001561680-26-000008,verified
+167,extension 1,1551152,ABBVIE INC.,D manufacturing,61160000000,Revenues,2025-12-31,0001551152-26-000008,verified
+168,extension 1,1834584,"COUPANG, INC.",F-G trade,34534000000,RevenueFromContractWithCustomerExcludingAssessedTax,2025-12-31,0001834584-26-000024,verified
+169,extension 1,1868275,CONSTELLATION ENERGY CORP,"E transport, communications, utilities",25533000000,RevenueFromContractWithCustomerIncludingAssessedTax,2025-12-31,0001868275-26-000032,verified
+170,extension 1,29989,OMNICOM GROUP INC.,I services,17271900000,Revenues,2025-12-31,0000029989-26-000006,verified
+,,1463000,GROWN ROGUE INTERNATIONAL INC.,A agriculture,,,,,excluded: fewer than 3 10-K fiscal years by the cutoff (1)
+,,1897762,INGRAM MICRO HOLDING CORP,F-G trade,,,,,excluded: fewer than 3 10-K fiscal years by the cutoff (2)
+,,2015845,"EVERUS CONSTRUCTION GROUP, INC.",C construction,,,,,excluded: fewer than 3 10-K fiscal years by the cutoff (2)
+,,2011641,FERGUSON ENTERPRISES INC. /DE/,F-G trade,,,,,excluded: fewer than 3 10-K fiscal years by the cutoff (2)

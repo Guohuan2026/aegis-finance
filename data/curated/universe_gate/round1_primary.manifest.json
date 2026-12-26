@@ -1,0 +1,783 @@
+{
+  "ranked": {
+    "path": "data/curated/universe_ranked.csv",
+    "sha256": "0424c252cbc32c2e0146d2f478a138fae2241f2f380c36377a0f9a89730f3127"
+  },
+  "approvals": {
+    "path": "data/curated/universe_approved.csv",
+    "sha256": "8a792455edaaadb985edfa7c893771ce862b64f0002accf6353206a06e666381"
+  },
+  "defects": {
+    "path": "data/curated/universe_defects.csv",
+    "sha256": "2d0309a740ecd91d39a21c416af86d8a52aa37d2206b2a8ad3c1866d7a5f9f71"
+  },
+  "taxonomy_manifest": {
+    "path": "data/manifests/taxonomy/MANIFEST.json",
+    "sha256": "cb02cb151336b8a46bda22c1319f480f8df70aff9f08624651beaafd3b806905"
+  },
+  "code": {
+    "state": "clean",
+    "commit": "ab503991af69532d55a44418d5ddbfa1267dcd11",
+    "dirty_paths": []
+  },
+  "outcome": {
+    "status": "download",
+    "tier": "reserve 1",
+    "judged": 30,
+    "admitted": 8,
+    "counted": 0,
+    "message": "fewer than 20 count (8 admitted): release reserve 1, write its plan (aegis universe xbrl-plan --tier reserve-1) and download it once Guohuan approves"
+  },
+  "issuers": [
+    {
+      "position": 1,
+      "cik": 1018724,
+      "verdict": "admitted",
+      "zips": [
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1018724/Archives__edgar__data__1018724__000101872426000004__0001018724-26-000004-xbrl.zip",
+          "accession": "0001018724-26-000004",
+          "sha256": "173df4d58e1a6bc1a157a47d6bcb5c5e2808eafe13e22858491f18dcb013181a",
+          "status": "pass"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1018724/Archives__edgar__data__1018724__000101872425000004__0001018724-25-000004-xbrl.zip",
+          "accession": "0001018724-25-000004",
+          "sha256": "553330753cdd21c8b48cb7486f51ef2bbec76ca2f67a7108faa5f232f1084a8c",
+          "status": "pass"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1018724/Archives__edgar__data__1018724__000101872424000008__0001018724-24-000008-xbrl.zip",
+          "accession": "0001018724-24-000008",
+          "sha256": "aa1426a516686993a859ee20fff4b0b7b6161f8be6776a298d20e1927af9bfe6",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "cik": 320193,
+      "verdict": "admitted",
+      "zips": [
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik320193/Archives__edgar__data__320193__000032019326000026__0000320193-26-000026-xbrl.zip",
+          "accession": "0000320193-26-000026",
+          "sha256": "eb6ff1af2db1ffd06268db637f6ff46538ca6b9fcf0ab4e2b485ba8eddb06a79",
+          "status": "pass"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik320193/Archives__edgar__data__320193__000032019325000079__0000320193-25-000079-xbrl.zip",
+          "accession": "0000320193-25-000079",
+          "sha256": "b866968e851df2476ac98358634e1b341265aa61e51e36632c755c30a8f91250",
+          "status": "pass"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik320193/Archives__edgar__data__320193__000032019324000123__0000320193-24-000123-xbrl.zip",
+          "accession": "0000320193-24-000123",
+          "sha256": "c19944b22ee101abbfd69b2e6fa4f30e0ec511ad276fdbb3cf3ef5dce3938fee",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "cik": 1652044,
+      "verdict": "admitted",
+      "zips": [
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1652044/Archives__edgar__data__1652044__000165204426000018__0001652044-26-000018-xbrl.zip",
+          "accession": "0001652044-26-000018",
+          "sha256": "50bd228b482b439c50fa7e9f766f3dec91858ba8f8532d5317da111e7aabf6eb",
+          "status": "pass"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1652044/Archives__edgar__data__1652044__000165204425000014__0001652044-25-000014-xbrl.zip",
+          "accession": "0001652044-25-000014",
+          "sha256": "5ad381d156ebec694885107d00ba64abca47c1248af705e4661f5c23106bd09a",
+          "status": "pass"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1652044/Archives__edgar__data__1652044__000165204424000022__0001652044-24-000022-xbrl.zip",
+          "accession": "0001652044-24-000022",
+          "sha256": "9fe48bb0fe745393555484cf3455e958e70e8d44be65d32d2fa58f9a46a3f302",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "cik": 732712,
+      "verdict": "fail",
+      "zips": [
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik732712/Archives__edgar__data__732712__000073271226000007__0000732712-26-000007-xbrl.zip",
+          "accession": "0000732712-26-000007",
+          "sha256": "5de0b849e0a7402f8f908d931479eb7405966de647026405c71b77f542940d67",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik732712/Archives__edgar__data__732712__000073271225000006__0000732712-25-000006-xbrl.zip",
+          "accession": "0000732712-25-000006",
+          "sha256": "c8bff91f530408f590b21c4b0333ed3488b31f82d01ea854f488bb915e155eb9",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik732712/Archives__edgar__data__732712__000073271224000010__0000732712-24-000010-xbrl.zip",
+          "accession": "0000732712-24-000010",
+          "sha256": "230328af569987e459abbdc03296ef709de9131daa83509ed66fec89d927e9f3",
+          "status": "blocked"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "cik": 87347,
+      "verdict": "fail",
+      "zips": [
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik87347/Archives__edgar__data__87347__000119312526021017__0001193125-26-021017-xbrl.zip",
+          "accession": "0001193125-26-021017",
+          "sha256": "ba8171340d5d07149c5dac7acf591962ec4f821bc47612293feb10da73f410a4",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik87347/Archives__edgar__data__87347__000095017025007638__0000950170-25-007638-xbrl.zip",
+          "accession": "0000950170-25-007638",
+          "sha256": "329654bb05db1c0b4764b6957e883d717976146ecef1062b3745f2d07bbc92f9",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik87347/Archives__edgar__data__87347__000095017024006884__0000950170-24-006884-xbrl.zip",
+          "accession": "0000950170-24-006884",
+          "sha256": "02bf42dec2dc01cbf228fd6cf8d031ba41320b75e49ca2be611da37a69b13dfe",
+          "status": "blocked"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "cik": 882184,
+      "verdict": "admitted",
+      "zips": [
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik882184/Archives__edgar__data__882184__000088218426000157__0000882184-26-000157-xbrl.zip",
+          "accession": "0000882184-26-000157",
+          "sha256": "64d69bc49aa91d23a02fdf902791f6dd72bfd6f9d94eaaa21f2747cd61eb63be",
+          "status": "pass"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik882184/Archives__edgar__data__882184__000088218425000081__0000882184-25-000081-xbrl.zip",
+          "accession": "0000882184-25-000081",
+          "sha256": "cbb3a91ee334379d3ea47e1dc6ddbb121194189edbcf9796db3c95dac26e27a9",
+          "status": "pass"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik882184/Archives__edgar__data__882184__000088218424000057__0000882184-24-000057-xbrl.zip",
+          "accession": "0000882184-24-000057",
+          "sha256": "35e9bb0096edcb6a1401c10e0d3299c0d772eb57b2f98d12d3fa9521738b59ac",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "cik": 1755672,
+      "verdict": "fail",
+      "zips": [
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1755672/Archives__edgar__data__1755672__000175567226000004__0001755672-26-000004-xbrl.zip",
+          "accession": "0001755672-26-000004",
+          "sha256": "1c7167a6b2dc42d207546baf8b4adaffa1f37398d12f22b632f7356536d57586",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1755672/Archives__edgar__data__1755672__000175567225000005__0001755672-25-000005-xbrl.zip",
+          "accession": "0001755672-25-000005",
+          "sha256": "7068152519340bf63e039955bfe9a9e1b874f75cea2ab20433fab1a747caab36",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1755672/Archives__edgar__data__1755672__000175567224000004__0001755672-24-000004-xbrl.zip",
+          "accession": "0001755672-24-000004",
+          "sha256": "ed9069c6d80e84d9b385f4bc59a69a53069c9a77836fddc53672562cb5a0e9f9",
+          "status": "blocked"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "cik": 104169,
+      "verdict": "admitted",
+      "zips": [
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik104169/Archives__edgar__data__104169__000010416926000055__0000104169-26-000055-xbrl.zip",
+          "accession": "0000104169-26-000055",
+          "sha256": "917027c3e16e91e02b19da8aa7262ff21c7655ce200e84593496d7e15ad188cf",
+          "status": "pass"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik104169/Archives__edgar__data__104169__000010416925000021__0000104169-25-000021-xbrl.zip",
+          "accession": "0000104169-25-000021",
+          "sha256": "2976d7e7bdde2332eb14346c9882ff3bfb5632472cace98876703d3ad918a4bb",
+          "status": "pass"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik104169/Archives__edgar__data__104169__000010416924000056__0000104169-24-000056-xbrl.zip",
+          "accession": "0000104169-24-000056",
+          "sha256": "63b4d6620f7ab815b30730622307301b16fdb70a12b6feff116461680fd77840",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "cik": 34088,
+      "verdict": "fail",
+      "zips": [
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik34088/Archives__edgar__data__34088__000003408826000045__0000034088-26-000045-xbrl.zip",
+          "accession": "0000034088-26-000045",
+          "sha256": "255d93b3aea08f2d8c805e679bec86dc0c4b26826e3db192f3d60d4bd5b11a2b",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik34088/Archives__edgar__data__34088__000003408825000010__0000034088-25-000010-xbrl.zip",
+          "accession": "0000034088-25-000010",
+          "sha256": "ba22ec614d1e4e6a29120b22193232eedda442265b32153c212e4bb610e0458c",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik34088/Archives__edgar__data__34088__000003408824000018__0000034088-24-000018-xbrl.zip",
+          "accession": "0000034088-24-000018",
+          "sha256": "4120782f48bb786d7b8f7d43d29f8de2baf34663ae706e71e60a86083a0ba49f",
+          "status": "blocked"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "cik": 789019,
+      "verdict": "fail",
+      "zips": [
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik789019/Archives__edgar__data__789019__000119312526323660__0001193125-26-323660-xbrl.zip",
+          "accession": "0001193125-26-323660",
+          "sha256": "4fa5764ea5baeb6c4cf9b57a980fabad8decf0e30847a1d7c8c4fbb7c1a4ea09",
+          "status": "pass"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik789019/Archives__edgar__data__789019__000095017025100235__0000950170-25-100235-xbrl.zip",
+          "accession": "0000950170-25-100235",
+          "sha256": "686c646c38390117a4c85515f3aa585cab888b20612222fe5e2263bbd0e4630a",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik789019/Archives__edgar__data__789019__000095017024087843__0000950170-24-087843-xbrl.zip",
+          "accession": "0000950170-24-087843",
+          "sha256": "5a7653632f53c2529c4da82d25043fc52f05bfbe536837345aa5904560d92a82",
+          "status": "blocked"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "cik": 732717,
+      "verdict": "fail",
+      "zips": [
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik732717/Archives__edgar__data__732717__000073271726000120__0000732717-26-000120-xbrl.zip",
+          "accession": "0000732717-26-000120",
+          "sha256": "45a79ecf9012085ee491d36566ce6688b7a0452488ad5d65f0a02d102eab2a4e",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik732717/Archives__edgar__data__732717__000073271725000013__0000732717-25-000013-xbrl.zip",
+          "accession": "0000732717-25-000013",
+          "sha256": "d9458c37af22ff3cc33fd6d158a98ead354b1ed6bb19ae263cb81133c693d147",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik732717/Archives__edgar__data__732717__000073271724000009__0000732717-24-000009-xbrl.zip",
+          "accession": "0000732717-24-000009",
+          "sha256": "66f76535f18597bc4d6bd71e8ee2de794a1127cb258eeb6b5582c090f0869b0c",
+          "status": "blocked"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "cik": 920760,
+      "verdict": "fail",
+      "zips": [
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik920760/Archives__edgar__data__920760__000162828026003870__0001628280-26-003870-xbrl.zip",
+          "accession": "0001628280-26-003870",
+          "sha256": "ec02bf31525e1b9d64ba0cc02961a9eebdd016797278231b1dc2c2c1b41d3d6a",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik920760/Archives__edgar__data__920760__000162828025002404__0001628280-25-002404-xbrl.zip",
+          "accession": "0001628280-25-002404",
+          "sha256": "f412e23475c526397b355ce6f1127ce275d9739a8a08e3a27efe8a620a777322",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik920760/Archives__edgar__data__920760__000162828024002371__0001628280-24-002371-xbrl.zip",
+          "accession": "0001628280-24-002371",
+          "sha256": "1b1c376d7af091fca3ba7a5aa2ba591737698e9228d50a4b753c3bfed55e8e30",
+          "status": "blocked"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "cik": 831259,
+      "verdict": "fail",
+      "zips": [
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik831259/Archives__edgar__data__831259__000083125926000012__0000831259-26-000012-xbrl.zip",
+          "accession": "0000831259-26-000012",
+          "sha256": "f9824481f5c07900a9bac28a943b3e5f27f19ab3d0117a51cc3f42d08bb28ace",
+          "status": "pass"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik831259/Archives__edgar__data__831259__000083125925000006__0000831259-25-000006-xbrl.zip",
+          "accession": "0000831259-25-000006",
+          "sha256": "6a1e8a78bd909d0254234fd51595ec224dccf7629f7fe52cd62f962cb9b9ca1a",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik831259/Archives__edgar__data__831259__000083125924000011__0000831259-24-000011-xbrl.zip",
+          "accession": "0000831259-24-000011",
+          "sha256": "fd1d71cf51b62b6ba35a6f64d1b3ab4611c58e399730160490ae84233b119424",
+          "status": "blocked"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "cik": 1047340,
+      "verdict": "fail",
+      "zips": [
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1047340/Archives__edgar__data__1047340__000104734026000015__0001047340-26-000015-xbrl.zip",
+          "accession": "0001047340-26-000015",
+          "sha256": "e6367dd8dd3929c49a42c0f49b6565bdce877b2f79ec9a2029972be2d0ee3942",
+          "status": "pass"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1047340/Archives__edgar__data__1047340__000104734025000009__0001047340-25-000009-xbrl.zip",
+          "accession": "0001047340-25-000009",
+          "sha256": "b0925a0b11fa75ab9d49a14426545bb355a4e2ba782f845ed25d6b4d91564651",
+          "status": "pass"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1047340/Archives__edgar__data__1047340__000104734024000017__0001047340-24-000017-xbrl.zip",
+          "accession": "0001047340-24-000017",
+          "sha256": "7a5a11e4bf0ad1043d07d340bfd8d5132ddc0a3bdd7d1035782cce515b21e8f2",
+          "status": "blocked"
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "cik": 64803,
+      "verdict": "fail",
+      "zips": [
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik64803/Archives__edgar__data__64803__000006480326000010__0000064803-26-000010-xbrl.zip",
+          "accession": "0000064803-26-000010",
+          "sha256": "687c987590b5723d47a5d0d1d79e22d6535a41e4372f26385cceefed288ac1d4",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik64803/Archives__edgar__data__64803__000006480325000007__0000064803-25-000007-xbrl.zip",
+          "accession": "0000064803-25-000007",
+          "sha256": "4805eb2a15f52ee01011d36f9d881c3237623b80d3adc0e9640da9d39037cb58",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik64803/Archives__edgar__data__64803__000006480324000007__0000064803-24-000007-xbrl.zip",
+          "accession": "0000064803-24-000007",
+          "sha256": "a21ab81fe5fcef44fe4d2d966df65429c269dbc30d18dec7eb4a2eab3eec09e6",
+          "status": "blocked"
+        }
+      ]
+    },
+    {
+      "position": 16,
+      "cik": 1326801,
+      "verdict": "fail",
+      "zips": [
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1326801/Archives__edgar__data__1326801__000162828026003942__0001628280-26-003942-xbrl.zip",
+          "accession": "0001628280-26-003942",
+          "sha256": "4f2593d5cb462f8c82c93d00832def61a89f3344c14f6dc56d8cd1cedaada6bc",
+          "status": "pass"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1326801/Archives__edgar__data__1326801__000132680125000017__0001326801-25-000017-xbrl.zip",
+          "accession": "0001326801-25-000017",
+          "sha256": "1e7ec70a62b10a15e617d0b778538ab700819f090c9c37697fd6d5bf14c44e80",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1326801/Archives__edgar__data__1326801__000132680124000012__0001326801-24-000012-xbrl.zip",
+          "accession": "0001326801-24-000012",
+          "sha256": "289663f48663f3d26dc32c9efd3f95fd3542b38fab886c2d3ee5b3829e73c36e",
+          "status": "blocked"
+        }
+      ]
+    },
+    {
+      "position": 17,
+      "cik": 93410,
+      "verdict": "admitted",
+      "zips": [
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik93410/Archives__edgar__data__93410__000009341026000078__0000093410-26-000078-xbrl.zip",
+          "accession": "0000093410-26-000078",
+          "sha256": "34ba3c720e723dc6ebc55c6e73215b491553f1a91f024801a5024ff53680d8d4",
+          "status": "pass"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik93410/Archives__edgar__data__93410__000009341025000009__0000093410-25-000009-xbrl.zip",
+          "accession": "0000093410-25-000009",
+          "sha256": "0d98048423fd11af901c296c37037f408e24a602da5a27c4a5a0fdd6b6b46ccd",
+          "status": "pass"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik93410/Archives__edgar__data__93410__000009341024000013__0000093410-24-000013-xbrl.zip",
+          "accession": "0000093410-24-000013",
+          "sha256": "b3660a1678e075d69716ed90bbc5675f6c53b97780f036ac21c8d96fc5618046",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "position": 18,
+      "cik": 1166691,
+      "verdict": "fail",
+      "zips": [
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1166691/Archives__edgar__data__1166691__000162828026004994__0001628280-26-004994-xbrl.zip",
+          "accession": "0001628280-26-004994",
+          "sha256": "dc3e8d483e84df9edf6369bd1210273a98af7440c76fc765081ef3642c78cfb9",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1166691/Archives__edgar__data__1166691__000116669125000011__0001166691-25-000011-xbrl.zip",
+          "accession": "0001166691-25-000011",
+          "sha256": "4aaaf7495c78ea9b762810234d42e4531a2eeff9733eb55d8e7f00a1d7fa0441",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1166691/Archives__edgar__data__1166691__000116669124000011__0001166691-24-000011-xbrl.zip",
+          "accession": "0001166691-24-000011",
+          "sha256": "af6be0f9b4ca90b5a2bc2ca18a5b634adbc33a60c42af312fbd6f21af9fcef46",
+          "status": "blocked"
+        }
+      ]
+    },
+    {
+      "position": 19,
+      "cik": 1050915,
+      "verdict": "admitted",
+      "zips": [
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1050915/Archives__edgar__data__1050915__000105091526000006__0001050915-26-000006-xbrl.zip",
+          "accession": "0001050915-26-000006",
+          "sha256": "effacfdbf0e8a64a070a4ed111d5c2b91c27dec13a6918f3c68bcadec1e035d5",
+          "status": "pass"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1050915/Archives__edgar__data__1050915__000105091525000005__0001050915-25-000005-xbrl.zip",
+          "accession": "0001050915-25-000005",
+          "sha256": "b6f280975e460a011483a9a69d4229f09329445dbb000967c23957f8a3b696cf",
+          "status": "pass"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1050915/Archives__edgar__data__1050915__000105091524000009__0001050915-24-000009-xbrl.zip",
+          "accession": "0001050915-24-000009",
+          "sha256": "59bed7ec31a51acd6f7cc9094082ef7f8c46812e9a3fb8ba8b63c979f4c82ad6",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "position": 20,
+      "cik": 1164727,
+      "verdict": "fail",
+      "zips": [
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1164727/Archives__edgar__data__1164727__000116472726000010__0001164727-26-000010-xbrl.zip",
+          "accession": "0001164727-26-000010",
+          "sha256": "88165036fcb9f351f6f52ae11b5a40de68cbb6f302852311b013dc3090582143",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1164727/Archives__edgar__data__1164727__000116472725000011__0001164727-25-000011-xbrl.zip",
+          "accession": "0001164727-25-000011",
+          "sha256": "e2ac1b48b3f247deb180b1ea81ac0577d4a86990bb50581cbd1e5b005ee8a6dc",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1164727/Archives__edgar__data__1164727__000116472724000016__0001164727-24-000016-xbrl.zip",
+          "accession": "0001164727-24-000016",
+          "sha256": "f57642c3c706fb0045063f15103fb4a99830a7809496dd89291a195d5700ee88",
+          "status": "blocked"
+        }
+      ]
+    },
+    {
+      "position": 21,
+      "cik": 16160,
+      "verdict": "fail",
+      "zips": [
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik16160/Archives__edgar__data__16160__000156276226000080__0001562762-26-000080-xbrl.zip",
+          "accession": "0001562762-26-000080",
+          "sha256": "f38eb86d5a0b04b60f019158c924458a00e93c41d9ea29491eeb840598e96df0",
+          "status": "pass"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik16160/Archives__edgar__data__16160__000156276225000170__0001562762-25-000170-xbrl.zip",
+          "accession": "0001562762-25-000170",
+          "sha256": "87039dc7dbb47db23b2d392f8b57e7c9d474fe2a631d091fddbf71d4a3f18ef5",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik16160/Archives__edgar__data__16160__000156276224000177__0001562762-24-000177-xbrl.zip",
+          "accession": "0001562762-24-000177",
+          "sha256": "d531965bb9ac2d6303f5828e8735df93961ee0debac4f993ab82b9ddbfff3da9",
+          "status": "blocked"
+        }
+      ]
+    },
+    {
+      "position": 22,
+      "cik": 927653,
+      "verdict": "admitted",
+      "zips": [
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik927653/Archives__edgar__data__927653__000092765326000069__0000927653-26-000069-xbrl.zip",
+          "accession": "0000927653-26-000069",
+          "sha256": "d4f4e673e169c34291436da1a9fca807d9bdc6713800d2546bd7ba61e3618f57",
+          "status": "pass"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik927653/Archives__edgar__data__927653__000092765325000036__0000927653-25-000036-xbrl.zip",
+          "accession": "0000927653-25-000036",
+          "sha256": "fed7fbca0815fb3d642414b08d0a36cf3f460795a1eaa24fa3190a00501a1a07",
+          "status": "pass"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik927653/Archives__edgar__data__927653__000092765324000035__0000927653-24-000035-xbrl.zip",
+          "accession": "0000927653-24-000035",
+          "sha256": "511234abd43dd839ab552d44e209c6fcb86302217c177676656493b4a306b180",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "position": 23,
+      "cik": 37996,
+      "verdict": "fail",
+      "zips": [
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik37996/Archives__edgar__data__37996__000003799626000015__0000037996-26-000015-xbrl.zip",
+          "accession": "0000037996-26-000015",
+          "sha256": "a1f1878ef13da890709814c6d0a991269c72d9162dcca0e2fa612a4098026c14",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik37996/Archives__edgar__data__37996__000003799625000013__0000037996-25-000013-xbrl.zip",
+          "accession": "0000037996-25-000013",
+          "sha256": "05b55e4efe5f853ff156e7abcfbcb0448567a3191b7e506b6b1a72585f37f696",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik37996/Archives__edgar__data__37996__000003799624000009__0000037996-24-000009-xbrl.zip",
+          "accession": "0000037996-24-000009",
+          "sha256": "e7c376f23cbff1b8b00a2aeea6231bdb4827f10c0fcc103abff41a88535e2190",
+          "status": "blocked"
+        }
+      ]
+    },
+    {
+      "position": 24,
+      "cik": 1744489,
+      "verdict": "fail",
+      "zips": [
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1744489/Archives__edgar__data__1744489__000174448926000066__0001744489-26-000066-xbrl.zip",
+          "accession": "0001744489-26-000066",
+          "sha256": "0352fd4d34c43b0deac51f14fa3ab07fc91e6db8d8d53ca3d3f138cf84c28ba6",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1744489/Archives__edgar__data__1744489__000174448925000155__0001744489-25-000155-xbrl.zip",
+          "accession": "0001744489-25-000155",
+          "sha256": "2d435c77f83a323ccb7a0b5d12d92223e652ff4593cbd357888d59210314af5c",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1744489/Archives__edgar__data__1744489__000174448924000276__0001744489-24-000276-xbrl.zip",
+          "accession": "0001744489-24-000276",
+          "sha256": "d2524bcf675170cae432b190a1596bc5dbf6e070a964e06e2f2f4cccc6b6c766",
+          "status": "blocked"
+        }
+      ]
+    },
+    {
+      "position": 25,
+      "cik": 1090727,
+      "verdict": "fail",
+      "zips": [
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1090727/Archives__edgar__data__1090727__000162828026008432__0001628280-26-008432-xbrl.zip",
+          "accession": "0001628280-26-008432",
+          "sha256": "3f78fafb6790492a85a2ac6f25754bb3edced8cfdeae7eda73dd0749dac37c3c",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1090727/Archives__edgar__data__1090727__000109072725000019__0001090727-25-000019-xbrl.zip",
+          "accession": "0001090727-25-000019",
+          "sha256": "9f334a5411304a85f55c9c0582df26f47be535fac3d53028cdd0098de3f1159f",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1090727/Archives__edgar__data__1090727__000109072724000008__0001090727-24-000008-xbrl.zip",
+          "accession": "0001090727-24-000008",
+          "sha256": "cfbf2a8eef5657ae30f71d82299126b3fc9ec1faddc80fbbe2134d3fd367cfd7",
+          "status": "blocked"
+        }
+      ]
+    },
+    {
+      "position": 26,
+      "cik": 821189,
+      "verdict": "fail",
+      "zips": [
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik821189/Archives__edgar__data__821189__000082118926000054__0000821189-26-000054-xbrl.zip",
+          "accession": "0000821189-26-000054",
+          "sha256": "8774fa64abd02874dfb9163bd856f0a9251596cab3f823b720f4e15b7d2faccf",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik821189/Archives__edgar__data__821189__000082118925000011__0000821189-25-000011-xbrl.zip",
+          "accession": "0000821189-25-000011",
+          "sha256": "bfee6efdcddbe764d9617d0a4b2213c77e72b0bdb1c431165cbf3114a3708b47",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik821189/Archives__edgar__data__821189__000082118924000011__0000821189-24-000011-xbrl.zip",
+          "accession": "0000821189-24-000011",
+          "sha256": "062488223aaaf3ed0c9e377689e50e5da814c4f79bbf2bfbd5c3ec7b6a558514",
+          "status": "blocked"
+        }
+      ]
+    },
+    {
+      "position": 27,
+      "cik": 822416,
+      "verdict": "fail",
+      "zips": [
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik822416/Archives__edgar__data__822416__000082241626000007__0000822416-26-000007-xbrl.zip",
+          "accession": "0000822416-26-000007",
+          "sha256": "6ae18f39c91cc29ffa6be8f94dc3100658a393c9f9648f860945c0ad95f534ac",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik822416/Archives__edgar__data__822416__000082241625000007__0000822416-25-000007-xbrl.zip",
+          "accession": "0000822416-25-000007",
+          "sha256": "90d064a10ccd11b08d02ee5328a1a10e434e3b0a9692709559744f95e03a2167",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik822416/Archives__edgar__data__822416__000082241624000010__0000822416-24-000010-xbrl.zip",
+          "accession": "0000822416-24-000010",
+          "sha256": "ae3602210cd355f2fcc90fe395faf16193edb8405796a4dbcd8667def8f8d5bd",
+          "status": "blocked"
+        }
+      ]
+    },
+    {
+      "position": 28,
+      "cik": 1734713,
+      "verdict": "fail",
+      "zips": [
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1734713/Archives__edgar__data__1734713__000119312526455474__0001193125-26-455474-xbrl.zip",
+          "accession": "0001193125-26-455474",
+          "sha256": "76171c53c3801641e6faafc2a66a8a3901aa90d2b83df0e69188d8e10b55a285",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1734713/Archives__edgar__data__1734713__000119312525288109__0001193125-25-288109-xbrl.zip",
+          "accession": "0001193125-25-288109",
+          "sha256": "557919e2c272bd8a10d588297e04f19b52274739948231772235353313e9d925",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1734713/Archives__edgar__data__1734713__000095017024126338__0000950170-24-126338-xbrl.zip",
+          "accession": "0000950170-24-126338",
+          "sha256": "c9e45d0a9f94bedd19c897e5acf493e91c0f9d0918a95fcb9b2b273d9600beab",
+          "status": "blocked"
+        }
+      ]
+    },
+    {
+      "position": 29,
+      "cik": 1140859,
+      "verdict": "fail",
+      "zips": [
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1140859/Archives__edgar__data__1140859__000114085926000044__0001140859-26-000044-xbrl.zip",
+          "accession": "0001140859-26-000044",
+          "sha256": "554d9e9aa295c5b7e064be67f3815d7fb0f040137a9f80762bca62ecdd50c62c",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1140859/Archives__edgar__data__1140859__000114085925000131__0001140859-25-000131-xbrl.zip",
+          "accession": "0001140859-25-000131",
+          "sha256": "e171cdd41cc2fecbc232e11b0715e406c5d8c3f62f2f43318a859b447f0ef034",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1140859/Archives__edgar__data__1140859__000114085924000177__0001140859-24-000177-xbrl.zip",
+          "accession": "0001140859-24-000177",
+          "sha256": "3d738a4070ac146520c3718e9df35b7d4a8b27339a117d6fa519bc2891fa65d0",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "position": 30,
+      "cik": 1467858,
+      "verdict": "fail",
+      "zips": [
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1467858/Archives__edgar__data__1467858__000146785826000013__0001467858-26-000013-xbrl.zip",
+          "accession": "0001467858-26-000013",
+          "sha256": "d789af645801bbf03c3a9a3c1696ccbfa7a1f1ccf5d2d86771a400c367617c70",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1467858/Archives__edgar__data__1467858__000146785825000032__0001467858-25-000032-xbrl.zip",
+          "accession": "0001467858-25-000032",
+          "sha256": "21c36e3bdecba3600d151ef69a46bf9ca0bd39ecbab618fc40512b63d1d829bf",
+          "status": "blocked"
+        },
+        {
+          "path": "data/raw/sec/2026-12-15-4/cik1467858/Archives__edgar__data__1467858__000146785824000031__0001467858-24-000031-xbrl.zip",
+          "accession": "0001467858-24-000031",
+          "sha256": "1d349fde50640aa8a374b06929412151198be306b7ca9e6301440cc8ed7a3fe6",
+          "status": "blocked"
+        }
+      ]
+    }
+  ]
+}

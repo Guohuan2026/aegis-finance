@@ -1,0 +1,11 @@
+factor_id,family,factor,score_1_low_risk,score_3,score_5_high_risk
+B1,business,commodity input costs,input costs pass through; gross margin moves under 2 points a year,a cost shock cuts gross margin 3-8 points for a year or more,a cost shock cuts gross margin over 8 points and coverage or liquidity fails
+B2,business,sales resilience,"sales grow in every year of the history, through a downturn",sales fall in some years but recover within two,sales fall repeatedly or the business is shrinking
+B3,business,scale and profitability,"large and highly profitable: gross margin above 40%, EBITDA over 10x net interest","mid-sized, or margins near the sector's","small, or margins thin and volatile"
+F1,financial,leverage,total debt / EBITDA below 2x in history and forecast,"2x-4x, or above 2x in one year","above 4x, or rising without a plan"
+F2,financial,interest coverage,EBITDA / net interest above 10x,4x-10x,below 4x
+F3,financial,liquidity and refinancing,cash and committed facilities cover every maturity in the forecast,a funding need late in the forecast that the run leaves open,a funding gap within two years
+F4,financial,covenant headroom,the covenant ratio stays above twice its threshold in the base and every single-factor stress,it passes in the base but a single-factor stress comes near the threshold,it fails in the base or a single-factor stress
+F5,financial,interest-rate exposure,mostly fixed-rate debt; 2 points dearer new borrowing costs under 5% of one year's EBITDA by the forecast's end,floating debt or refinancing makes 2 points cost a material share,floating debt dominates; rate rises threaten coverage
+F6,financial,financial policy,distributions are covered by free cash flow and liquidity grows,distributions use most free cash flow and lean on the revolver,distributions are debt-funded and liquidity falls below zero in the base
+F7,financial,cash-flow coverage,CFO / total debt above 0.4 and gross DSCR above 1.5 in the base,CFO / debt 0.2-0.4 or DSCR 1.0-1.5,CFO / debt below 0.2 or DSCR below 1.0

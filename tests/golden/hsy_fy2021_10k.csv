@@ -1,0 +1,145 @@
+statement,line_item,fiscal_year,value_thousands,label
+IS,revenue,2021,8971337,Net sales
+IS,revenue,2020,8149719,Net sales
+IS,revenue,2019,7986252,Net sales
+IS,cogs,2021,-4922739,Cost of sales
+IS,cogs,2020,-4448450,Cost of sales
+IS,cogs,2019,-4363774,Cost of sales
+IS,gross_profit,2021,4048598,Gross profit
+IS,gross_profit,2020,3701269,Gross profit
+IS,gross_profit,2019,3622478,Gross profit
+IS,sga,2021,-2001351,"Selling, marketing and administrative expense"
+IS,sga,2020,-1890925,"Selling, marketing and administrative expense"
+IS,sga,2019,-1905929,"Selling, marketing and administrative expense"
+IS,impairment_charges,2021,0,Long-lived and intangible asset impairment charges
+IS,impairment_charges,2020,-9143,Long-lived and intangible asset impairment charges
+IS,impairment_charges,2019,-112485,Long-lived and intangible asset impairment charges
+IS,restructuring_costs,2021,-3525,Business realignment costs
+IS,restructuring_costs,2020,-18503,Business realignment costs
+IS,restructuring_costs,2019,-8112,Business realignment costs
+IS,operating_income,2021,2043722,Operating profit
+IS,operating_income,2020,1782698,Operating profit
+IS,operating_income,2019,1595952,Operating profit
+IS,interest_net,2021,-127417,"Interest expense, net"
+IS,interest_net,2020,-149374,"Interest expense, net"
+IS,interest_net,2019,-144125,"Interest expense, net"
+IS,other_nonoperating,2021,-119081,"Other (income) expense, net"
+IS,other_nonoperating,2020,-138327,"Other (income) expense, net"
+IS,other_nonoperating,2019,-71043,"Other (income) expense, net"
+IS,pretax_income,2021,1797224,Income before income taxes
+IS,pretax_income,2020,1494997,Income before income taxes
+IS,pretax_income,2019,1380784,Income before income taxes
+IS,income_tax,2021,-314405,Provision for income taxes
+IS,income_tax,2020,-219584,Provision for income taxes
+IS,income_tax,2019,-234032,Provision for income taxes
+IS,nci_income,2021,-5307,Less: Net gain (loss) attributable to noncontrolling interest
+IS,nci_income,2020,3295,Less: Net gain (loss) attributable to noncontrolling interest
+IS,nci_income,2019,2940,Less: Net gain (loss) attributable to noncontrolling interest
+IS,net_income,2021,1477512,Net income attributable to The Hershey Company
+IS,net_income,2020,1278708,Net income attributable to The Hershey Company
+IS,net_income,2019,1149692,Net income attributable to The Hershey Company
+BS,cash,2021,329266,Cash and cash equivalents
+BS,cash,2020,1143987,Cash and cash equivalents
+BS,accounts_receivable,2021,671464,"Accounts receivable—trade, net"
+BS,accounts_receivable,2020,615233,"Accounts receivable—trade, net"
+BS,inventory,2021,988511,Inventories
+BS,inventory,2020,964207,Inventories
+BS,prepaid_other_current,2021,256965,Prepaid expenses and other
+BS,prepaid_other_current,2020,254478,Prepaid expenses and other
+BS,total_current_assets,2021,2246206,Total current assets
+BS,total_current_assets,2020,2977905,Total current assets
+BS,ppe_net,2021,2586187,"Property, plant and equipment, net"
+BS,ppe_net,2020,2285255,"Property, plant and equipment, net"
+BS,goodwill,2021,2633174,Goodwill
+BS,goodwill,2020,1988215,Goodwill
+BS,intangibles,2021,2037588,Other intangibles
+BS,intangibles,2020,1295214,Other intangibles
+BS,other_noncurrent_assets,2021,868203,Other non-current assets
+BS,other_noncurrent_assets,2020,555887,Other non-current assets
+BS,deferred_tax_assets,2021,40873,Deferred income taxes
+BS,deferred_tax_assets,2020,29369,Deferred income taxes
+BS,total_assets,2021,10412231,Total assets
+BS,total_assets,2020,9131845,Total assets
+BS,accounts_payable,2021,692338,Accounts payable
+BS,accounts_payable,2020,580058,Accounts payable
+BS,accrued_liabilities,2021,855638,Accrued liabilities
+BS,accrued_liabilities,2020,781766,Accrued liabilities
+BS,accrued_income_taxes,2021,3070,Accrued income taxes
+BS,accrued_income_taxes,2020,17051,Accrued income taxes
+BS,short_term_debt,2021,939423,Short-term debt
+BS,short_term_debt,2020,74041,Short-term debt
+BS,current_ltd,2021,2844,Current portion of long-term debt
+BS,current_ltd,2020,438829,Current portion of long-term debt
+BS,total_current_liabilities,2021,2493313,Total current liabilities
+BS,total_current_liabilities,2020,1891745,Total current liabilities
+BS,long_term_debt,2021,4086627,Long-term debt
+BS,long_term_debt,2020,4089755,Long-term debt
+BS,other_lt_liabilities,2021,787058,Other long-term liabilities
+BS,other_lt_liabilities,2020,683434,Other long-term liabilities
+BS,deferred_tax_liabilities,2021,288004,Deferred income taxes#2
+BS,deferred_tax_liabilities,2020,229028,Deferred income taxes#2
+BS,total_liabilities,2021,7655002,Total liabilities
+BS,total_liabilities,2020,6893962,Total liabilities
+BS,nci,2021,0,Noncontrolling interest in subsidiary
+BS,nci,2020,3531,Noncontrolling interest in subsidiary
+BS,total_equity,2021,2757229,Total stockholders’ equity
+BS,total_equity,2020,2237883,Total stockholders’ equity
+BS,total_liabilities_and_equity,2021,10412231,Total liabilities and stockholders’ equity
+BS,total_liabilities_and_equity,2020,9131845,Total liabilities and stockholders’ equity
+CF,d_and_a,2021,315002,Depreciation and amortization
+CF,d_and_a,2020,294907,Depreciation and amortization
+CF,d_and_a,2019,291544,Depreciation and amortization
+CF,stock_comp,2021,66711,Stock-based compensation expense
+CF,stock_comp,2020,57584,Stock-based compensation expense
+CF,stock_comp,2019,51899,Stock-based compensation expense
+CF,cfo,2021,2082884,Net cash provided by operating activities
+CF,cfo,2020,1699657,Net cash provided by operating activities
+CF,cfo,2019,1763873,Net cash provided by operating activities
+CF,capex,2021,-495877,Capital additions (including software)
+CF,capex,2020,-441626,Capital additions (including software)
+CF,capex,2019,-318192,Capital additions (including software)
+CF,acquisitions,2021,-1601073,"Business acquisitions, net of cash and cash equivalents acquired"
+CF,acquisitions,2020,0,"Business acquisitions, net of cash and cash equivalents acquired"
+CF,acquisitions,2019,-402160,"Business acquisitions, net of cash and cash equivalents acquired"
+CF,cfi,2021,-2222828,Net cash used in investing activities
+CF,cfi,2020,-531280,Net cash used in investing activities
+CF,cfi,2019,-780480,Net cash used in investing activities
+CF,st_debt_net,2021,869030,Net increase (decrease) in short-term debt
+CF,st_debt_net,2020,41759,Net increase (decrease) in short-term debt
+CF,st_debt_net,2019,-1168205,Net increase (decrease) in short-term debt
+CF,ltd_issued,2021,0,"Long-term borrowings, net of debt issuance costs"
+CF,ltd_issued,2020,989876,"Long-term borrowings, net of debt issuance costs"
+CF,ltd_issued,2019,989618,"Long-term borrowings, net of debt issuance costs"
+CF,ltd_repaid,2021,-439444,Repayment of long-term debt and finance leases
+CF,ltd_repaid,2020,-704467,Repayment of long-term debt and finance leases
+CF,ltd_repaid,2019,-6151,Repayment of long-term debt and finance leases
+CF,dividends,2021,-685987,Cash dividends paid
+CF,dividends,2020,-640732,Cash dividends paid
+CF,dividends,2019,-610312,Cash dividends paid
+CF,buybacks,2021,-457946,Repurchase of common stock
+CF,buybacks,2020,-211196,Repurchase of common stock
+CF,buybacks,2019,-527211,Repurchase of common stock
+CF,cff,2021,-681136,Net cash used in financing activities
+CF,cff,2020,-499228,Net cash used in financing activities
+CF,cff,2019,-1081455,Net cash used in financing activities
+CF,fx_effect,2021,-5075,Effect of exchange rate changes on cash and cash equivalents
+CF,fx_effect,2020,-6990,Effect of exchange rate changes on cash and cash equivalents
+CF,fx_effect,2019,3326,Effect of exchange rate changes on cash and cash equivalents
+CF,held_for_sale_cash_change,2021,11434,Less: Decrease (increase) in cash and cash equivalents classified as held for sale
+CF,held_for_sale_cash_change,2020,-11434,Less: Decrease (increase) in cash and cash equivalents classified as held for sale
+CF,held_for_sale_cash_change,2019,0,Less: Decrease (increase) in cash and cash equivalents classified as held for sale
+CF,net_change_cash,2021,-814721,Net (decrease) increase in cash and cash equivalents
+CF,net_change_cash,2020,650725,Net (decrease) increase in cash and cash equivalents
+CF,net_change_cash,2019,-94736,Net (decrease) increase in cash and cash equivalents
+CF,cash_cf_begin,2021,1143987,"Cash and cash equivalents, beginning of period"
+CF,cash_cf_begin,2020,493262,"Cash and cash equivalents, beginning of period"
+CF,cash_cf_begin,2019,587998,"Cash and cash equivalents, beginning of period"
+CF,cash_cf_end,2021,329266,"Cash and cash equivalents, end of period"
+CF,cash_cf_end,2020,1143987,"Cash and cash equivalents, end of period"
+CF,cash_cf_end,2019,493262,"Cash and cash equivalents, end of period"
+CF,interest_paid,2021,127726,Interest paid
+CF,interest_paid,2020,150930,Interest paid
+CF,interest_paid,2019,139504,Interest paid
+CF,taxes_paid,2021,275171,Income taxes paid
+CF,taxes_paid,2020,215491,Income taxes paid
+CF,taxes_paid,2019,238067,Income taxes paid

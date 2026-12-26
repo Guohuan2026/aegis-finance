@@ -1,0 +1,38 @@
+cik,fiscal_year,line,amount_thousands,accession,page,caption
+47111,2019,total_segment_income,2221563,0000047111-22-000017,93,Total segment income
+47111,2019,unallocated_corporate_expense,532539,0000047111-22-000017,93,Unallocated corporate expense
+47111,2019,mtm_commodity_derivatives,-28651,0000047111-22-000017,93,Unallocated mark-to-market (gains) losses on commodity derivatives
+47111,2019,asset_impairment,112485,0000047111-22-000017,93,Long-lived and intangible asset impairment charges
+47111,2019,business_realignment,9238,0000047111-22-000017,93,Costs associated with business realignment activities
+47111,2019,operating_profit,1595952,0000047111-22-000017,93,Operating profit
+47111,2020,total_segment_income,2350415,0000047111-23-000012,87,Total segment income
+47111,2020,unallocated_corporate_expense,520632,0000047111-23-000012,87,Unallocated corporate expense
+47111,2020,mtm_commodity_derivatives,6429,0000047111-23-000012,87,Unallocated mark-to-market losses (gains) on commodity derivatives
+47111,2020,asset_impairment,9143,0000047111-23-000012,87,Long-lived asset impairment charges
+47111,2020,business_realignment,31513,0000047111-23-000012,87,Costs associated with business realignment activities
+47111,2020,operating_profit,1782698,0000047111-23-000012,87,Operating profit
+47111,2021,total_segment_income,2650820,0000047111-24-000009,91,Total segment income
+47111,2021,unallocated_corporate_expense,614875,0000047111-24-000009,91,Unallocated corporate expense
+47111,2021,mtm_commodity_derivatives,-24376,0000047111-24-000009,91,Unallocated mark-to-market losses (gains) on commodity derivatives
+47111,2021,business_realignment,16599,0000047111-24-000009,91,Costs associated with business realignment activities
+47111,2021,operating_profit,2043722,0000047111-24-000009,91,Operating profit
+47111,2022,total_segment_income,3078928,0000047111-25-000014,89,Total segment income
+47111,2022,unallocated_corporate_expense,735542,0000047111-25-000014,89,Unallocated corporate expense
+47111,2022,mtm_commodity_derivatives,78182,0000047111-25-000014,89,Unallocated mark-to-market losses on commodity derivatives
+47111,2022,business_realignment,4417,0000047111-25-000014,89,Costs associated with business realignment activities
+47111,2022,operating_profit,2260787,0000047111-25-000014,89,Operating profit
+47111,2023,total_segment_income,3423636,0001628280-26-008586,92,Total segment income
+47111,2023,unallocated_corporate_expense,800390,0001628280-26-008586,92,Unallocated corporate expense
+47111,2023,mtm_commodity_derivatives,58939,0001628280-26-008586,92,Unallocated mark-to-market losses on commodity derivatives
+47111,2023,business_realignment,3440,0001628280-26-008586,92,Costs associated with business realignment activities
+47111,2023,operating_profit,2560867,0001628280-26-008586,92,Operating profit
+47111,2024,total_segment_income,3256597,0001628280-26-008586,92,Total segment income
+47111,2024,unallocated_corporate_expense,701266,0001628280-26-008586,92,Unallocated corporate expense
+47111,2024,mtm_commodity_derivatives,-460437,0001628280-26-008586,92,Unallocated mark-to-market gains on commodity derivatives
+47111,2024,business_realignment,117536,0001628280-26-008586,92,Costs associated with business realignment activities
+47111,2024,operating_profit,2898232,0001628280-26-008586,92,Operating profit
+47111,2025,total_segment_income,2738403,0001628280-26-008586,92,Total segment income
+47111,2025,unallocated_corporate_expense,814313,0001628280-26-008586,92,Unallocated corporate expense
+47111,2025,mtm_commodity_derivatives,423161,0001628280-26-008586,92,Unallocated mark-to-market losses on commodity derivatives
+47111,2025,business_realignment,59401,0001628280-26-008586,92,Costs associated with business realignment activities
+47111,2025,operating_profit,1441528,0001628280-26-008586,92,Operating profit

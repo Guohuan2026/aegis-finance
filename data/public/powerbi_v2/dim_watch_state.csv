@@ -1,0 +1,5 @@
+watch_state,sort_order,meaning,disclaimer
+indeterminate,1,"not on the watchlist, but unavailable signals could put it there","rule-based monitor: not a rating, a recommendation or a probability of default"
+not assessed,3,under two assessable dimensions or neither S2 nor S4: not eligible,"rule-based monitor: not a rating, a recommendation or a probability of default"
+off,2,"not on the watchlist, and every signal that could put it there is cleared","rule-based monitor: not a rating, a recommendation or a probability of default"
+on,0,"on the watchlist: S2 or S4 fired, or two risk dimensions fired","rule-based monitor: not a rating, a recommendation or a probability of default"

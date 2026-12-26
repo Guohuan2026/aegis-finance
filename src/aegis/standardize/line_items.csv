@@ -1,0 +1,59 @@
+line_item,statement,period,required,formula,label
+revenue,IS,duration,1,,Revenue
+cogs,IS,duration,1,,Cost of goods sold
+gross_profit,IS,duration,1,,Gross profit
+sga,IS,duration,1,,Selling general and administrative expense
+restructuring_costs,IS,duration,0,,Restructuring or business realignment costs shown as a separate line (cited supplement only)
+impairment_charges,IS,duration,0,,Impairment charges shown as a separate line (cited supplement only)
+other_operating,IS,duration,0,+operating_income -gross_profit -sga,Operating items between SG&A and operating income (derived diagnostic)
+operating_income,IS,duration,1,,Operating income
+interest_net,IS,duration,1,,Interest income (expense) net
+other_nonoperating,IS,duration,0,,Other non-operating income (expense)
+pretax_income,IS,duration,1,,Income before income taxes
+income_tax,IS,duration,1,,Income tax expense
+nci_income,IS,duration,0,,Net income attributable to non-controlling interests
+net_income,IS,duration,1,,Net income attributable to the company
+cash,BS,instant,1,,Cash and cash equivalents (balance sheet line)
+accounts_receivable,BS,instant,1,,Accounts receivable net
+inventory,BS,instant,1,,Inventories
+prepaid_other_current,BS,instant,0,,Prepaid expenses and other current assets
+total_current_assets,BS,instant,1,,Total current assets
+ppe_net,BS,instant,1,,Property plant and equipment net
+goodwill,BS,instant,0,,Goodwill
+intangibles,BS,instant,0,,Intangible assets excluding goodwill
+other_noncurrent_assets,BS,instant,0,,Other non-current assets
+deferred_tax_assets,BS,instant,0,,Deferred income tax assets
+total_assets,BS,instant,1,,Total assets
+accounts_payable,BS,instant,1,,Accounts payable
+accrued_liabilities,BS,instant,0,,Accrued liabilities
+accrued_income_taxes,BS,instant,0,,Accrued income taxes
+short_term_debt,BS,instant,0,,Short-term debt
+current_ltd,BS,instant,0,,Current portion of long-term debt
+total_current_liabilities,BS,instant,1,,Total current liabilities
+long_term_debt,BS,instant,1,,Long-term debt (non-current)
+other_lt_liabilities,BS,instant,0,,Other long-term liabilities
+deferred_tax_liabilities,BS,instant,0,,Deferred income tax liabilities
+total_liabilities,BS,instant,1,,Total liabilities
+nci,BS,instant,0,,Non-controlling interests
+total_equity,BS,instant,1,,Total equity
+total_liabilities_and_equity,BS,instant,1,,Total liabilities and equity
+total_debt,BS,instant,0,+short_term_debt +current_ltd +long_term_debt,Total debt (derived from components)
+d_and_a,CF,duration,1,,Depreciation and amortization
+stock_comp,CF,duration,0,,Stock-based compensation
+cfo,CF,duration,1,,Net cash from operating activities
+capex,CF,duration,1,,Capital expenditures
+acquisitions,CF,duration,0,,Business acquisitions net of cash acquired
+cfi,CF,duration,1,,Net cash from investing activities
+st_debt_net,CF,duration,0,,Net change in short-term debt
+ltd_issued,CF,duration,0,,Proceeds from long-term debt
+ltd_repaid,CF,duration,0,,Repayment of long-term debt
+dividends,CF,duration,0,,Dividends paid
+buybacks,CF,duration,0,,Repurchase of common stock
+cff,CF,duration,1,,Net cash from financing activities
+fx_effect,CF,duration,0,,Effect of exchange rates on cash
+held_for_sale_cash_change,CF,duration,0,,Cash reclassified to or from held for sale (cited supplement only)
+net_change_cash,CF,duration,1,,Net change in cash
+cash_cf_begin,CF,opening,1,,Cash at beginning of period (cash flow statement total)
+cash_cf_end,CF,instant,1,,Cash at end of period (cash flow statement total)
+interest_paid,CF,duration,0,,Interest paid (supplemental)
+taxes_paid,CF,duration,0,,Income taxes paid (supplemental)

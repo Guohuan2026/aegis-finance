@@ -1,0 +1,307 @@
+# Universe pool block 3: the submissions indexes of the candidates ranked 101-150 in the preliminary order.
+# Written by `aegis universe pool` (M4 increment 3; D-131, D-132). `aegis ingest` refuses it until Guohuan
+# approves these companies in data/curated/universe_pool.csv. The SEC User-Agent is read from SEC_USER_AGENT
+# at run time and never written to disk.
+
+raw_root = "data/raw"
+manifest_root = "data/manifests"
+
+[[sec.company]]
+cik = 1581990
+ticker = "CIK1581990"  # PLAINS GP HOLDINGS LP
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 1512673
+ticker = "CIK1512673"  # BLOCK, INC.
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 732834
+ticker = "CIK732834"  # CONTINENTAL RESOURCES, INC
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 795266
+ticker = "CIK795266"  # KB HOME
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 3545
+ticker = "CIK3545"  # ALICO, INC.
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 80424
+ticker = "CIK80424"  # PROCTER & GAMBLE CO
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 1177394
+ticker = "CIK1177394"  # TD SYNNEX CORP
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 1437107
+ticker = "CIK1437107"  # WARNER BROS. DISCOVERY, INC.
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 796343
+ticker = "CIK796343"  # ADOBE INC.
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 858470
+ticker = "CIK858470"  # COTERRA ENERGY INC.
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 77543
+ticker = "CIK77543"  # TUTOR PERINI CORP
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 1463000
+ticker = "CIK1463000"  # GROWN ROGUE INTERNATIONAL INC.
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 7084
+ticker = "CIK7084"  # ARCHER-DANIELS-MIDLAND CO
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 109198
+ticker = "CIK109198"  # TJX COMPANIES INC /DE/
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 1039684
+ticker = "CIK1039684"  # ONEOK INC /NEW/
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 70318
+ticker = "CIK70318"  # TENET HEALTHCARE CORP
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 821483
+ticker = "CIK821483"  # PAR PACIFIC HOLDINGS, INC.
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 1633931
+ticker = "CIK1633931"  # TOPBUILD CORP
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 1800637
+ticker = "CIK1800637"  # RYTHM, INC.
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 936468
+ticker = "CIK936468"  # LOCKHEED MARTIN CORP
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 1897762
+ticker = "CIK1897762"  # INGRAM MICRO HOLDING CORP
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 1013871
+ticker = "CIK1013871"  # NRG ENERGY, INC.
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 798354
+ticker = "CIK798354"  # FISERV INC
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 916076
+ticker = "CIK916076"  # MARTIN MARIETTA MATERIALS INC
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 67215
+ticker = "CIK67215"  # DYCOM INDUSTRIES INC
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 1756180
+ticker = "CIK1756180"  # NOCERA, INC.
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 18230
+ticker = "CIK18230"  # CATERPILLAR INC
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 764478
+ticker = "CIK764478"  # BEST BUY CO INC
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 92122
+ticker = "CIK92122"  # SOUTHERN CO
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 1058290
+ticker = "CIK1058290"  # COGNIZANT TECHNOLOGY SOLUTIONS CORP
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 1433270
+ticker = "CIK1433270"  # ANTERO RESOURCES CORP
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 861459
+ticker = "CIK861459"  # GRANITE CONSTRUCTION INC
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 1809750
+ticker = "CIK1809750"  # EDIBLE GARDEN AG INC
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 51143
+ticker = "CIK51143"  # INTERNATIONAL BUSINESS MACHINES CORP
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 29534
+ticker = "CIK29534"  # DOLLAR GENERAL CORP
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 92380
+ticker = "CIK92380"  # SOUTHWEST AIRLINES CO
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 8670
+ticker = "CIK8670"  # AUTOMATIC DATA PROCESSING INC
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 1658566
+ticker = "CIK1658566"  # PERMIAN RESOURCES CORP
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 799292
+ticker = "CIK799292"  # M/I HOMES, INC.
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 1883835
+ticker = "CIK1883835"  # ESG INC.
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 59478
+ticker = "CIK59478"  # ELI LILLY & CO
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 1665918
+ticker = "CIK1665918"  # US FOODS HOLDING CORP.
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 1075531
+ticker = "CIK1075531"  # BOOKING HOLDINGS INC.
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 896878
+ticker = "CIK896878"  # INTUIT INC.
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 1486159
+ticker = "CIK1486159"  # CHORD ENERGY CORP
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 1825088
+ticker = "CIK1825088"  # DREAM FINDERS HOMES, INC.
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 1376793
+ticker = "CIK1376793"  # CAVITATION TECHNOLOGIES, INC.
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 310158
+ticker = "CIK310158"  # MERCK & CO., INC.
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 1023128
+ticker = "CIK1023128"  # LITHIA MOTORS INC
+companyfacts = false
+submissions = true
+
+[[sec.company]]
+cik = 1915657
+ticker = "CIK1915657"  # HF SINCLAIR CORP
+companyfacts = false
+submissions = true

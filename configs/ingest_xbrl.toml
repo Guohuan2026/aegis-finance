@@ -1,0 +1,108 @@
+# Download plan for M4 slice 1b (D-128): each issuer's 10-K XBRL package for its latest three fiscal years whose
+# 10-K was filed by the 2026-11-28 cutoff. One zip per filing (instance, schema and linkbases), from the filing's
+# own folder; nothing else. Run `aegis ingest --config configs/ingest_xbrl.toml --dry-run` to see every URL.
+#
+# Hershey and the eight peers Guohuan approved (D-104); the ingest guard refuses any other company. The SEC
+# User-Agent is read from SEC_USER_AGENT at run time and never written to disk.
+
+raw_root = "data/raw"
+manifest_root = "data/manifests"
+
+[[sec.company]]
+cik = 47111
+ticker = "HSY"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/47111/000162828026008586/0001628280-26-008586-xbrl.zip",  # FY ending 2025-12-31, filed 2026-02-17
+    "Archives/edgar/data/47111/000004711125000014/0000047111-25-000014-xbrl.zip",  # FY ending 2024-12-31, filed 2025-02-18
+    "Archives/edgar/data/47111/000004711124000009/0000047111-24-000009-xbrl.zip",  # FY ending 2023-12-31, filed 2024-02-20
+]
+
+[[sec.company]]
+cik = 1103982
+ticker = "MDLZ"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/1103982/000162828026005345/0001628280-26-005345-xbrl.zip",  # FY ending 2025-12-31, filed 2026-02-04
+    "Archives/edgar/data/1103982/000110398225000030/0001103982-25-000030-xbrl.zip",  # FY ending 2024-12-31, filed 2025-02-05
+    "Archives/edgar/data/1103982/000110398224000019/0001103982-24-000019-xbrl.zip",  # FY ending 2023-12-31, filed 2024-02-02
+]
+
+[[sec.company]]
+cik = 40704
+ticker = "GIS"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/40704/000162828026046466/0001628280-26-046466-xbrl.zip",  # FY ending 2026-05-31, filed 2026-07-01
+    "Archives/edgar/data/40704/000119312525147079/0001193125-25-147079-xbrl.zip",  # FY ending 2025-05-25, filed 2025-06-26
+    "Archives/edgar/data/40704/000119312524168943/0001193125-24-168943-xbrl.zip",  # FY ending 2024-05-26, filed 2024-06-26
+]
+
+[[sec.company]]
+cik = 1637459
+ticker = "KHC"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/1637459/000163745926000009/0001637459-26-000009-xbrl.zip",  # FY ending 2025-12-27, filed 2026-02-12
+    "Archives/edgar/data/1637459/000163745925000011/0001637459-25-000011-xbrl.zip",  # FY ending 2024-12-28, filed 2025-02-13
+    "Archives/edgar/data/1637459/000163745924000018/0001637459-24-000018-xbrl.zip",  # FY ending 2023-12-30, filed 2024-02-15
+]
+
+[[sec.company]]
+cik = 91419
+ticker = "SJM"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/91419/000009141926000050/0000091419-26-000050-xbrl.zip",  # FY ending 2026-04-30, filed 2026-06-09
+    "Archives/edgar/data/91419/000009141925000056/0000091419-25-000056-xbrl.zip",  # FY ending 2025-04-30, filed 2025-06-18
+    "Archives/edgar/data/91419/000009141924000054/0000091419-24-000054-xbrl.zip",  # FY ending 2024-04-30, filed 2024-06-18
+]
+
+[[sec.company]]
+cik = 16732
+ticker = "CPB"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/16732/000001673226000026/0000016732-26-000026-xbrl.zip",  # FY ending 2026-08-02, filed 2026-09-24
+    "Archives/edgar/data/16732/000001673225000112/0000016732-25-000112-xbrl.zip",  # FY ending 2025-08-03, filed 2025-09-18
+    "Archives/edgar/data/16732/000001673224000130/0000016732-24-000130-xbrl.zip",  # FY ending 2024-07-28, filed 2024-09-19
+]
+
+[[sec.company]]
+cik = 23217
+ticker = "CAG"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/23217/000110465926083905/0001104659-26-083905-xbrl.zip",  # FY ending 2026-05-31, filed 2026-07-15
+    "Archives/edgar/data/23217/000155837025009180/0001558370-25-009180-xbrl.zip",  # FY ending 2025-05-25, filed 2025-07-10
+    "Archives/edgar/data/23217/000155837024009764/0001558370-24-009764-xbrl.zip",  # FY ending 2024-05-26, filed 2024-07-11
+]
+
+[[sec.company]]
+cik = 63754
+ticker = "MKC"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/63754/000006375426000037/0000063754-26-000037-xbrl.zip",  # FY ending 2025-11-30, filed 2026-01-22
+    "Archives/edgar/data/63754/000006375425000005/0000063754-25-000005-xbrl.zip",  # FY ending 2024-11-30, filed 2025-01-23
+    "Archives/edgar/data/63754/000006375424000027/0000063754-24-000027-xbrl.zip",  # FY ending 2023-11-30, filed 2024-01-25
+]
+
+[[sec.company]]
+cik = 48465
+ticker = "HRL"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/48465/000004846525000059/0000048465-25-000059-xbrl.zip",  # FY ending 2025-10-26, filed 2025-12-05
+    "Archives/edgar/data/48465/000004846524000051/0000048465-24-000051-xbrl.zip",  # FY ending 2024-10-27, filed 2024-12-05
+    "Archives/edgar/data/48465/000004846523000083/0000048465-23-000083-xbrl.zip",  # FY ending 2023-10-29, filed 2023-12-06
+]

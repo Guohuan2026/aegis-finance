@@ -1,0 +1,25 @@
+# Environments and secrets (SEC_USER_AGENT lives in the environment, never in git)
+.venv
+.env
+.env.*
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+
+# Build metadata from the editable install
+*.egg-info/
+build/
+dist/
+
+# Data: raw snapshots are immutable but not committed (their hash manifests are, under data/manifests/)
+data/raw/
+data/local/
+*.duckdb
+*.duckdb.wal
+
+# Generated outputs (release snapshots are added explicitly)
+outputs/
+logs/
+.DS_Store

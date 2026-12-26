@@ -1,0 +1,2091 @@
+{
+  "allow_dirty": false,
+  "as_of": "2026-11-28",
+  "cik": 320193,
+  "code": {
+    "commit": "1a906fbdcb52a581633aa58a87eaf9db193bc710",
+    "dirty_paths": [],
+    "state": "clean"
+  },
+  "decision_entry": "d3cfa5899b25e6c017687dc5685194b25d8751bf2fac8752f26890b917f1c680",
+  "draft": "docs/deliverables/aapl/2026-11-28/case_study",
+  "draft_manifest_sha256": "c53a7564b5b549727b7ad42c9779794e0c7c430f16005956782cea4871bb4e95",
+  "entries": [
+    {
+      "as_of": "2026-11-28",
+      "code": "1a906fbdcb52a581633aa58a87eaf9db193bc710",
+      "command": "committee decision",
+      "entry_id": "d3cfa5899b25e6c017687dc5685194b25d8751bf2fac8752f26890b917f1c680",
+      "result_sha256": "202d2e4e45142838b93eb388ff0b80197600af67921ecc98034cf3730a2031d2"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "aab4153ff4c055c0c25fbc052169fc4d00997994",
+      "command": "portfolio exposures",
+      "entry_id": "af6e1196fb3056bafc1f8837dc6cd933219f7ceb92a849a951afe1fd65c670be",
+      "result_sha256": "08804a389e33c82f2591c33d1441a19c3d11cb9e4dfa1ce41e958592e9340a5d"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b"
+    }
+  ],
+  "figures": [
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "digits": 1,
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "key": "name",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "signal": "S1"
+        },
+        "name"
+      ],
+      "period": "the issuer",
+      "raw": "APPLE INC",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866",
+      "scenario": "base",
+      "shown": "APPLE INC",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "digits": 1,
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "key": "watch",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "signal": "S1"
+        },
+        "watch"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "off",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866",
+      "scenario": "base",
+      "shown": "off",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "digits": 1,
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "key": "watch_why",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "signal": "S1"
+        },
+        "watch_why"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866",
+      "scenario": "base",
+      "shown": "none recorded",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "digits": 1,
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "key": "gate_status",
+      "path": [
+        "count",
+        "status"
+      ],
+      "period": "the M4 gate",
+      "raw": "release",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866",
+      "scenario": "base",
+      "shown": "release",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "digits": 1,
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "key": "gate_message",
+      "path": [
+        "count",
+        "message"
+      ],
+      "period": "the M4 gate",
+      "raw": "fewer than 20 count after the monitor's input QA (11 eligible admitted): release reserve 4; its download is Guohuan's call",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866",
+      "scenario": "base",
+      "shown": "fewer than 20 count after the monitor's input QA (11 eligible admitted): release reserve 4; its download is Guohuan's call",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 1,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "fye",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "ratio",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "leverage"
+        },
+        "fiscal_year_end"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "2026-09-26",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "2026-09-26",
+      "unit": "date"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "digits": 1,
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "key": "accession",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "signal": "S1"
+        },
+        "accession"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "0000320193-26-000026",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866",
+      "scenario": "base",
+      "shown": "0000320193-26-000026",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "digits": 1,
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "key": "s1_code",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "signal": "S1"
+        },
+        "signal"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "S1",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866",
+      "scenario": "base",
+      "shown": "S1",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "digits": 1,
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "key": "s1_dim",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "signal": "S1"
+        },
+        "dimension"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "leverage",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866",
+      "scenario": "base",
+      "shown": "leverage",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "digits": 1,
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "key": "s1_state",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "signal": "S1"
+        },
+        "state"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "cleared",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866",
+      "scenario": "base",
+      "shown": "cleared",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "digits": 1,
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "key": "s1_why",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "signal": "S1"
+        },
+        "why"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866",
+      "scenario": "base",
+      "shown": "none recorded",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "digits": 1,
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "key": "s2_code",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "signal": "S2"
+        },
+        "signal"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "S2",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866",
+      "scenario": "base",
+      "shown": "S2",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "digits": 1,
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "key": "s2_dim",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "signal": "S2"
+        },
+        "dimension"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "profitability",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866",
+      "scenario": "base",
+      "shown": "profitability",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "digits": 1,
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "key": "s2_state",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "signal": "S2"
+        },
+        "state"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "cleared",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866",
+      "scenario": "base",
+      "shown": "cleared",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "digits": 1,
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "key": "s2_why",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "signal": "S2"
+        },
+        "why"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866",
+      "scenario": "base",
+      "shown": "none recorded",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "digits": 1,
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "key": "s3_code",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "signal": "S3"
+        },
+        "signal"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "S3",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866",
+      "scenario": "base",
+      "shown": "S3",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "digits": 1,
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "key": "s3_dim",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "signal": "S3"
+        },
+        "dimension"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "debt_service",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866",
+      "scenario": "base",
+      "shown": "debt_service",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "digits": 1,
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "key": "s3_state",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "signal": "S3"
+        },
+        "state"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "unavailable",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866",
+      "scenario": "base",
+      "shown": "unavailable",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "digits": 1,
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "key": "s3_why",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "signal": "S3"
+        },
+        "why"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "rates cover_base (latest): interest_expense: absent (the statement presents no line of this kind); rates cover_+300bp (latest): interest_expense: absent (the statement presents no line of this kind)",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866",
+      "scenario": "base",
+      "shown": "rates cover_base (latest): interest_expense: absent (the statement presents no line of this kind); rates cover_+300bp (latest): interest_expense: absent (the statement presents no line of this kind)",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "digits": 1,
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "key": "s4_code",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "signal": "S4"
+        },
+        "signal"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "S4",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866",
+      "scenario": "base",
+      "shown": "S4",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "digits": 1,
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "key": "s4_dim",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "signal": "S4"
+        },
+        "dimension"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "funding",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866",
+      "scenario": "base",
+      "shown": "funding",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "digits": 1,
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "key": "s4_state",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "signal": "S4"
+        },
+        "state"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "cleared",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866",
+      "scenario": "base",
+      "shown": "cleared",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "digits": 1,
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "key": "s4_why",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "signal": "S4"
+        },
+        "why"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "self-funded: no need after dividends",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866",
+      "scenario": "base",
+      "shown": "self-funded: no need after dividends",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "digits": 1,
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "key": "s5_code",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "signal": "S5"
+        },
+        "signal"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "S5",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866",
+      "scenario": "base",
+      "shown": "S5",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "digits": 1,
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "key": "s5_dim",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "signal": "S5"
+        },
+        "dimension"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "funding",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866",
+      "scenario": "base",
+      "shown": "funding",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "digits": 1,
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "key": "s5_state",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "signal": "S5"
+        },
+        "state"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "cleared",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866",
+      "scenario": "base",
+      "shown": "cleared",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "digits": 1,
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "key": "s5_why",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "signal": "S5"
+        },
+        "why"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866",
+      "scenario": "base",
+      "shown": "none recorded",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "digits": 1,
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "key": "s6_code",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "signal": "S6"
+        },
+        "signal"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "S6",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866",
+      "scenario": "base",
+      "shown": "S6",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "digits": 1,
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "key": "s6_dim",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "signal": "S6"
+        },
+        "dimension"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "working_capital",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866",
+      "scenario": "base",
+      "shown": "working_capital",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "digits": 1,
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "key": "s6_state",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "signal": "S6"
+        },
+        "state"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "cleared",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866",
+      "scenario": "base",
+      "shown": "cleared",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "digits": 1,
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "key": "s6_why",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "signal": "S6"
+        },
+        "why"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866",
+      "scenario": "base",
+      "shown": "none recorded",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "digits": 1,
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "key": "s7_code",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "signal": "S7"
+        },
+        "signal"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "S7",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866",
+      "scenario": "base",
+      "shown": "S7",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "digits": 1,
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "key": "s7_dim",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "signal": "S7"
+        },
+        "dimension"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "profitability",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866",
+      "scenario": "base",
+      "shown": "profitability",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "digits": 1,
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "key": "s7_state",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "signal": "S7"
+        },
+        "state"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "cleared",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866",
+      "scenario": "base",
+      "shown": "cleared",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "digits": 1,
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "key": "s7_why",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "signal": "S7"
+        },
+        "why"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866",
+      "scenario": "base",
+      "shown": "none recorded",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 1,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "ratio_tool",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "ratio",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "leverage"
+        },
+        "tool"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "leverage",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "leverage",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 1,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "ratio_fig",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "ratio",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "leverage"
+        },
+        "figure"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "ratio",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "ratio",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 2,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "ratio_value",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "ratio",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "leverage"
+        },
+        "value"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "0.1364",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "0.14x",
+      "unit": "x"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 1,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "ratio_avail",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "ratio",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "leverage"
+        },
+        "available"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "yes",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "yes",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 1,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "ratio_why",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "ratio",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "leverage"
+        },
+        "why"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "none recorded",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 1,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "ebitda_tool",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "ebitda",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "leverage"
+        },
+        "tool"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "leverage",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "leverage",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 1,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "ebitda_fig",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "ebitda",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "leverage"
+        },
+        "figure"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "ebitda",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "ebitda",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 1,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "ebitda_value",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "ebitda",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "leverage"
+        },
+        "value"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "171486000000",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "171,486.0",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 1,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "ebitda_avail",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "ebitda",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "leverage"
+        },
+        "available"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "yes",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "yes",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 1,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "ebitda_why",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "ebitda",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "leverage"
+        },
+        "why"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "none recorded",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 1,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "cover_tool",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "cover_base",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "rates"
+        },
+        "tool"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "rates",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "rates",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 1,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "cover_fig",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "cover_base",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "rates"
+        },
+        "figure"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "cover_base",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "cover_base",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 2,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "cover_value",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "cover_base",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "rates"
+        },
+        "value"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "not available",
+      "unit": "x"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 1,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "cover_avail",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "cover_base",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "rates"
+        },
+        "available"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "no",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "no",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 1,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "cover_why",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "cover_base",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "rates"
+        },
+        "why"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "interest_expense: absent (the statement presents no line of this kind)",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "interest_expense: absent (the statement presents no line of this kind)",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 1,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "cover_hi_tool",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "cover_+300bp",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "rates"
+        },
+        "tool"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "rates",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "rates",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 1,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "cover_hi_fig",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "cover_+300bp",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "rates"
+        },
+        "figure"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "cover_+300bp",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "cover_+300bp",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 2,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "cover_hi_value",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "cover_+300bp",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "rates"
+        },
+        "value"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "not available",
+      "unit": "x"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 1,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "cover_hi_avail",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "cover_+300bp",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "rates"
+        },
+        "available"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "no",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "no",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 1,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "cover_hi_why",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "cover_+300bp",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "rates"
+        },
+        "why"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "interest_expense: absent (the statement presents no line of this kind)",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "interest_expense: absent (the statement presents no line of this kind)",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 1,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "cash_tool",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "usable_cash",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "funding"
+        },
+        "tool"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "funding",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "funding",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 1,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "cash_fig",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "usable_cash",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "funding"
+        },
+        "figure"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "usable_cash",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "usable_cash",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 1,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "cash_value",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "usable_cash",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "funding"
+        },
+        "value"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "56722000000",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "56,722.0",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 1,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "cash_avail",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "usable_cash",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "funding"
+        },
+        "available"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "yes",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "yes",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 1,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "cash_why",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "usable_cash",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "funding"
+        },
+        "why"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "none recorded",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 1,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "need_tool",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "need_after_dividends",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "funding"
+        },
+        "tool"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "funding",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "funding",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 1,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "need_fig",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "need_after_dividends",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "funding"
+        },
+        "figure"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "need_after_dividends",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "need_after_dividends",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 1,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "need_value",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "need_after_dividends",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "funding"
+        },
+        "value"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "-108347000000",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "-108,347.0",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 1,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "need_avail",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "need_after_dividends",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "funding"
+        },
+        "available"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "yes",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "yes",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 1,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "need_why",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "need_after_dividends",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "funding"
+        },
+        "why"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "none recorded",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 1,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "revenue_tool",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "revenue",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "fx"
+        },
+        "tool"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "fx",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "fx",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 1,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "revenue_fig",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "revenue",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "fx"
+        },
+        "figure"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "revenue",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "revenue",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 1,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "revenue_value",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "revenue",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "fx"
+        },
+        "value"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "478834000000",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "478,834.0",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 1,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "revenue_avail",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "revenue",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "fx"
+        },
+        "available"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "yes",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "yes",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "4e82e9484c489b0efb96e536ab897b8df5cce23b",
+      "command": "treasury table",
+      "digits": 1,
+      "entry_id": "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+      "key": "revenue_why",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "figure": "revenue",
+          "fiscal_year_end": "2026-09-26",
+          "tool": "fx"
+        },
+        "why"
+      ],
+      "period": "fiscal year ending 2026-09-26",
+      "raw": "",
+      "result_sha256": "2e9645ae2535aead1dc52d51212f23d4618b34248903c4ccbe768bc2a591e69b",
+      "scenario": "base",
+      "shown": "none recorded",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "dde9bfc0bfd2863f76014dcf6773faeda4970451",
+      "command": "monitor watchlist",
+      "digits": 1,
+      "entry_id": "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+      "key": "revenue_prior",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "signal": "S7"
+        },
+        "values",
+        {
+          "$part": 1
+        }
+      ],
+      "period": "the prior fiscal year",
+      "raw": "416161000000",
+      "result_sha256": "2a651da9f22dec8cb57b98b1e57f8ceff2cfc8ec1af934e2562339fe01631866",
+      "scenario": "base",
+      "shown": "416,161.0",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "aab4153ff4c055c0c25fbc052169fc4d00997994",
+      "command": "portfolio exposures",
+      "digits": 1,
+      "entry_id": "af6e1196fb3056bafc1f8837dc6cd933219f7ceb92a849a951afe1fd65c670be",
+      "key": "basis",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "facility": "revolver"
+        },
+        "basis"
+      ],
+      "period": "the generator's settings",
+      "raw": "simulated, seed 20261216, sha256-uniform-v1, not a real position",
+      "result_sha256": "08804a389e33c82f2591c33d1441a19c3d11cb9e4dfa1ce41e958592e9340a5d",
+      "scenario": "simulated",
+      "shown": "simulated, seed 20261216, sha256-uniform-v1, not a real position",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "aab4153ff4c055c0c25fbc052169fc4d00997994",
+      "command": "portfolio exposures",
+      "digits": 1,
+      "entry_id": "af6e1196fb3056bafc1f8837dc6cd933219f7ceb92a849a951afe1fd65c670be",
+      "key": "config",
+      "path": [
+        "config_sha256"
+      ],
+      "period": "the pinned configuration",
+      "raw": "45561f89a954b502ec3e5c68e7d7ab7519f263666be4d1d2548d55779cda8f28",
+      "result_sha256": "08804a389e33c82f2591c33d1441a19c3d11cb9e4dfa1ce41e958592e9340a5d",
+      "scenario": "simulated",
+      "shown": "45561f89a954b502ec3e5c68e7d7ab7519f263666be4d1d2548d55779cda8f28",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "aab4153ff4c055c0c25fbc052169fc4d00997994",
+      "command": "portfolio exposures",
+      "digits": 1,
+      "entry_id": "af6e1196fb3056bafc1f8837dc6cd933219f7ceb92a849a951afe1fd65c670be",
+      "key": "g4",
+      "path": [
+        "g4_note"
+      ],
+      "period": "the M4 gate",
+      "raw": "G4 failed (D-164): fewer than 20 eligible issuers; simulated book, not a gate result",
+      "result_sha256": "08804a389e33c82f2591c33d1441a19c3d11cb9e4dfa1ce41e958592e9340a5d",
+      "scenario": "simulated",
+      "shown": "G4 failed (D-164): fewer than 20 eligible issuers; simulated book, not a gate result",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "aab4153ff4c055c0c25fbc052169fc4d00997994",
+      "command": "portfolio exposures",
+      "digits": 1,
+      "entry_id": "af6e1196fb3056bafc1f8837dc6cd933219f7ceb92a849a951afe1fd65c670be",
+      "key": "rv_commitment",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "facility": "revolver"
+        },
+        "commitment"
+      ],
+      "period": "simulated",
+      "raw": "216300000",
+      "result_sha256": "08804a389e33c82f2591c33d1441a19c3d11cb9e4dfa1ce41e958592e9340a5d",
+      "scenario": "simulated",
+      "shown": "216.3",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "aab4153ff4c055c0c25fbc052169fc4d00997994",
+      "command": "portfolio exposures",
+      "digits": 1,
+      "entry_id": "af6e1196fb3056bafc1f8837dc6cd933219f7ceb92a849a951afe1fd65c670be",
+      "key": "rv_funded",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "facility": "revolver"
+        },
+        "funded"
+      ],
+      "period": "simulated",
+      "raw": "85200000",
+      "result_sha256": "08804a389e33c82f2591c33d1441a19c3d11cb9e4dfa1ce41e958592e9340a5d",
+      "scenario": "simulated",
+      "shown": "85.2",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "aab4153ff4c055c0c25fbc052169fc4d00997994",
+      "command": "portfolio exposures",
+      "digits": 1,
+      "entry_id": "af6e1196fb3056bafc1f8837dc6cd933219f7ceb92a849a951afe1fd65c670be",
+      "key": "rv_undrawn",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "facility": "revolver"
+        },
+        "undrawn"
+      ],
+      "period": "simulated",
+      "raw": "131100000",
+      "result_sha256": "08804a389e33c82f2591c33d1441a19c3d11cb9e4dfa1ce41e958592e9340a5d",
+      "scenario": "simulated",
+      "shown": "131.1",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "aab4153ff4c055c0c25fbc052169fc4d00997994",
+      "command": "portfolio exposures",
+      "digits": 1,
+      "entry_id": "af6e1196fb3056bafc1f8837dc6cd933219f7ceb92a849a951afe1fd65c670be",
+      "key": "rv_bucket",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "facility": "revolver"
+        },
+        "maturity_bucket"
+      ],
+      "period": "simulated",
+      "raw": "5-10y",
+      "result_sha256": "08804a389e33c82f2591c33d1441a19c3d11cb9e4dfa1ce41e958592e9340a5d",
+      "scenario": "simulated",
+      "shown": "5-10y",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "aab4153ff4c055c0c25fbc052169fc4d00997994",
+      "command": "portfolio exposures",
+      "digits": 1,
+      "entry_id": "af6e1196fb3056bafc1f8837dc6cd933219f7ceb92a849a951afe1fd65c670be",
+      "key": "total_commitment",
+      "path": [
+        "rows",
+        {
+          "$sum": "commitment",
+          "where": {
+            "cik": 320193
+          }
+        }
+      ],
+      "period": "simulated",
+      "raw": "216300000",
+      "result_sha256": "08804a389e33c82f2591c33d1441a19c3d11cb9e4dfa1ce41e958592e9340a5d",
+      "scenario": "simulated",
+      "shown": "216.3",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "aab4153ff4c055c0c25fbc052169fc4d00997994",
+      "command": "portfolio exposures",
+      "digits": 1,
+      "entry_id": "af6e1196fb3056bafc1f8837dc6cd933219f7ceb92a849a951afe1fd65c670be",
+      "key": "total_funded",
+      "path": [
+        "rows",
+        {
+          "$sum": "funded",
+          "where": {
+            "cik": 320193
+          }
+        }
+      ],
+      "period": "simulated",
+      "raw": "85200000",
+      "result_sha256": "08804a389e33c82f2591c33d1441a19c3d11cb9e4dfa1ce41e958592e9340a5d",
+      "scenario": "simulated",
+      "shown": "85.2",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "aab4153ff4c055c0c25fbc052169fc4d00997994",
+      "command": "portfolio exposures",
+      "digits": 1,
+      "entry_id": "af6e1196fb3056bafc1f8837dc6cd933219f7ceb92a849a951afe1fd65c670be",
+      "key": "total_undrawn",
+      "path": [
+        "rows",
+        {
+          "$sum": "undrawn",
+          "where": {
+            "cik": 320193
+          }
+        }
+      ],
+      "period": "simulated",
+      "raw": "131100000",
+      "result_sha256": "08804a389e33c82f2591c33d1441a19c3d11cb9e4dfa1ce41e958592e9340a5d",
+      "scenario": "simulated",
+      "shown": "131.1",
+      "unit": "$m from $"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "1a906fbdcb52a581633aa58a87eaf9db193bc710",
+      "command": "committee decision",
+      "digits": 1,
+      "entry_id": "d3cfa5899b25e6c017687dc5685194b25d8751bf2fac8752f26890b917f1c680",
+      "key": "decision_outcome",
+      "path": [
+        "outcome"
+      ],
+      "period": "the committee's decision",
+      "raw": "approve_with_conditions",
+      "result_sha256": "202d2e4e45142838b93eb388ff0b80197600af67921ecc98034cf3730a2031d2",
+      "scenario": "base",
+      "shown": "approve_with_conditions",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "1a906fbdcb52a581633aa58a87eaf9db193bc710",
+      "command": "committee decision",
+      "digits": 1,
+      "entry_id": "d3cfa5899b25e6c017687dc5685194b25d8751bf2fac8752f26890b917f1c680",
+      "key": "decision_by",
+      "path": [
+        "approved_by"
+      ],
+      "period": "the sign-off",
+      "raw": "Guohuan",
+      "result_sha256": "202d2e4e45142838b93eb388ff0b80197600af67921ecc98034cf3730a2031d2",
+      "scenario": "base",
+      "shown": "Guohuan",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "1a906fbdcb52a581633aa58a87eaf9db193bc710",
+      "command": "committee decision",
+      "digits": 1,
+      "entry_id": "d3cfa5899b25e6c017687dc5685194b25d8751bf2fac8752f26890b917f1c680",
+      "key": "decision_pack",
+      "path": [
+        "pack_sha256"
+      ],
+      "period": "the signed pack",
+      "raw": "93e617eefa28ae2675a86d1399adb65573f35cdfb8c1bfd0c1ce5dad581bef1f",
+      "result_sha256": "202d2e4e45142838b93eb388ff0b80197600af67921ecc98034cf3730a2031d2",
+      "scenario": "base",
+      "shown": "93e617eefa28ae2675a86d1399adb65573f35cdfb8c1bfd0c1ce5dad581bef1f",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "1a906fbdcb52a581633aa58a87eaf9db193bc710",
+      "command": "committee decision",
+      "digits": 1,
+      "entry_id": "d3cfa5899b25e6c017687dc5685194b25d8751bf2fac8752f26890b917f1c680",
+      "key": "decision_on",
+      "path": [
+        "approved_on"
+      ],
+      "period": "the sign-off",
+      "raw": "2026-12-17",
+      "result_sha256": "202d2e4e45142838b93eb388ff0b80197600af67921ecc98034cf3730a2031d2",
+      "scenario": "base",
+      "shown": "2026-12-17",
+      "unit": "date"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "1a906fbdcb52a581633aa58a87eaf9db193bc710",
+      "command": "committee decision",
+      "digits": 1,
+      "entry_id": "d3cfa5899b25e6c017687dc5685194b25d8751bf2fac8752f26890b917f1c680",
+      "key": "stance_credit_officer",
+      "path": [
+        "stances",
+        "credit_officer"
+      ],
+      "period": "the committee's decision",
+      "raw": "support_with_conditions",
+      "result_sha256": "202d2e4e45142838b93eb388ff0b80197600af67921ecc98034cf3730a2031d2",
+      "scenario": "base",
+      "shown": "support_with_conditions",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "1a906fbdcb52a581633aa58a87eaf9db193bc710",
+      "command": "committee decision",
+      "digits": 1,
+      "entry_id": "d3cfa5899b25e6c017687dc5685194b25d8751bf2fac8752f26890b917f1c680",
+      "key": "stance_equity_analyst",
+      "path": [
+        "stances",
+        "equity_analyst"
+      ],
+      "period": "the committee's decision",
+      "raw": "support",
+      "result_sha256": "202d2e4e45142838b93eb388ff0b80197600af67921ecc98034cf3730a2031d2",
+      "scenario": "base",
+      "shown": "support",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "1a906fbdcb52a581633aa58a87eaf9db193bc710",
+      "command": "committee decision",
+      "digits": 1,
+      "entry_id": "d3cfa5899b25e6c017687dc5685194b25d8751bf2fac8752f26890b917f1c680",
+      "key": "stance_treasury",
+      "path": [
+        "stances",
+        "treasury"
+      ],
+      "period": "the committee's decision",
+      "raw": "support",
+      "result_sha256": "202d2e4e45142838b93eb388ff0b80197600af67921ecc98034cf3730a2031d2",
+      "scenario": "base",
+      "shown": "support",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "1a906fbdcb52a581633aa58a87eaf9db193bc710",
+      "command": "committee decision",
+      "digits": 1,
+      "entry_id": "d3cfa5899b25e6c017687dc5685194b25d8751bf2fac8752f26890b917f1c680",
+      "key": "stance_validator",
+      "path": [
+        "stances",
+        "validator"
+      ],
+      "period": "the committee's decision",
+      "raw": "support_with_conditions",
+      "result_sha256": "202d2e4e45142838b93eb388ff0b80197600af67921ecc98034cf3730a2031d2",
+      "scenario": "base",
+      "shown": "support_with_conditions",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "aab4153ff4c055c0c25fbc052169fc4d00997994",
+      "command": "portfolio exposures",
+      "digits": 1,
+      "entry_id": "af6e1196fb3056bafc1f8837dc6cd933219f7ceb92a849a951afe1fd65c670be",
+      "key": "quote_case_rv_bucket",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "facility": "revolver"
+        },
+        "maturity_bucket"
+      ],
+      "period": "simulated",
+      "raw": "5-10y",
+      "result_sha256": "08804a389e33c82f2591c33d1441a19c3d11cb9e4dfa1ce41e958592e9340a5d",
+      "scenario": "simulated",
+      "shown": "5-10y",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "aab4153ff4c055c0c25fbc052169fc4d00997994",
+      "command": "portfolio exposures",
+      "digits": 1,
+      "entry_id": "af6e1196fb3056bafc1f8837dc6cd933219f7ceb92a849a951afe1fd65c670be",
+      "key": "quote_case_rv_commitment",
+      "path": [
+        "rows",
+        {
+          "cik": 320193,
+          "facility": "revolver"
+        },
+        "commitment"
+      ],
+      "period": "simulated",
+      "raw": "216300000",
+      "result_sha256": "08804a389e33c82f2591c33d1441a19c3d11cb9e4dfa1ce41e958592e9340a5d",
+      "scenario": "simulated",
+      "shown": "216.3",
+      "unit": "$m from $"
+    }
+  ],
+  "file": "final_case_study.md",
+  "kind": "final-case-study",
+  "log": "outputs/run_log.jsonl",
+  "pack": "docs/committee/aapl/2026-11-28",
+  "pack_sha256": "93e617eefa28ae2675a86d1399adb65573f35cdfb8c1bfd0c1ce5dad581bef1f",
+  "stamp": {
+    "as_of": "2026-11-28",
+    "basis": [
+      "committee record, no filing",
+      "own-year 10-K as filed",
+      "simulated, no filing"
+    ],
+    "built": "2026-12-17",
+    "source_cutoffs": [
+      "2026-11-28"
+    ],
+    "version": 1
+  },
+  "template_sha256": "3ab38b85a873537f90c207495fe0bbb875995dd50f87a81c40d1a6d8c69fc3bf",
+  "text_sha256": "e8460c79438e521a97d25f793dee56a03740a0e12175dcd299529773ed3e9c71"
+}

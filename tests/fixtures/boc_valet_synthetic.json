@@ -1,0 +1,69 @@
+{
+    "_synthetic": "Invented values in the shape of a Bank of Canada Valet observations response, for offline tests. Not Bank of Canada data.",
+    "terms": {
+        "url": "https://www.bankofcanada.ca/terms/"
+    },
+    "seriesDetail": {
+        "V39079": {
+            "label": "Target for the overnight rate (business daily)",
+            "description": "Synthetic test series.",
+            "dimension": {
+                "key": "d",
+                "name": "Date"
+            },
+            "dateFormat": "daily",
+            "metadata": {
+                "unit": "Percent",
+                "frequency": "Business daily"
+            }
+        },
+        "FXUSDCAD": {
+            "label": "USD/CAD",
+            "description": "Synthetic test series.",
+            "dimension": {
+                "key": "d",
+                "name": "Date"
+            },
+            "dateFormat": "daily",
+            "metadata": {
+                "unit": "Canadian dollars per US dollar",
+                "frequency": "Business daily"
+            }
+        }
+    },
+    "observations": [
+        {
+            "d": "2025-12-31",
+            "V39079": {
+                "v": "9.25"
+            },
+            "FXUSDCAD": {
+                "v": "9.2222"
+            }
+        },
+        {
+            "d": "2025-12-30",
+            "V39079": {
+                "v": "9.25"
+            },
+            "FXUSDCAD": {
+                "v": "9.1111"
+            }
+        },
+        {
+            "d": "2026-01-02",
+            "V39079": {
+                "v": "9.50"
+            }
+        },
+        {
+            "d": "2026-01-05",
+            "V39079": {
+                "v": "9.50"
+            },
+            "FXUSDCAD": {
+                "v": "9.3333"
+            }
+        }
+    ]
+}

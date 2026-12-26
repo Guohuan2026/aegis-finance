@@ -1,0 +1,10 @@
+input,priority,concept,caption,source
+op_lease_current,1,OperatingLeaseLiabilityCurrent,"Operating lease liabilities, current (in accrued liabilities)","Lease note, supplemental balance sheet table (FY2025 10-K page 74, 0001628280-26-008586); Codex HH2 (D-069)"
+op_lease_noncurrent,1,OperatingLeaseLiabilityNoncurrent,"Operating lease liabilities, non-current (in other long-term liabilities)","Lease note, supplemental balance sheet table (FY2025 10-K page 74); Codex HH2 (D-069)"
+op_lease_total,1,OperatingLeaseLiability,Total operating lease liabilities (tie-out only),"Lease note, maturity table (FY2025 10-K page 75); Codex HH5 (D-069)"
+op_lease_cost,1,OperatingLeaseCost,Operating lease cost (in cost of sales or SM&A),"Lease note, components of lease expense (FY2025 10-K page 73): excludes short-term, variable and sublease amounts, stated to be immaterial; Codex HH2 (D-069)"
+fin_lease_current,1,FinanceLeaseLiabilityCurrent,"Finance lease liabilities, current (in current portion of long-term debt)","Lease note, supplemental balance sheet table (FY2025 10-K page 74); Codex HH1 (D-069)"
+fin_lease_noncurrent,1,FinanceLeaseLiabilityNoncurrent,"Finance lease liabilities, non-current (in long-term debt)","Lease note, supplemental balance sheet table (FY2025 10-K page 74); Codex HH1 (D-069)"
+fin_lease_total,1,FinanceLeaseLiability,Finance lease obligations (a line of the debt note's long-term debt table),"Debt note, long-term debt table (FY2025 10-K page 68; the line's inline tag is this fact); Codex HH1 (D-069)"
+debt_note_total,1,DebtAndCapitalLeaseObligations,Total long-term debt including finance lease obligations (debt note),"Debt note, long-term debt table (FY2025 10-K page 68); Codex HH1 (D-069)"
+debt_note_total,2,LongTermDebt,Total long-term debt (debt note; the tag of the FY2020 10-K),"Debt note, long-term debt table (FY2020 10-K, 0000047111-21-000007); Codex HH1 (D-069)"

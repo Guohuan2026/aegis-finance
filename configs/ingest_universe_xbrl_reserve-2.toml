@@ -1,0 +1,118 @@
+# Universe 10-K XBRL download plan, reserve 2 (M4 slice 3d; D-131, D-136): for each issuer of this
+# release of data/curated/universe_ranked.csv, the 10-Ks of its latest three fiscal years usable by the
+# 2026-11-28 cutoff, one -xbrl.zip per filing. Written by `aegis universe xbrl-plan`. `aegis ingest` admits
+# only companies Guohuan approved in data/curated/universe_pool.csv. The SEC User-Agent is read from
+# SEC_USER_AGENT at run time and never written to disk.
+
+raw_root = "data/raw"
+manifest_root = "data/manifests"
+
+[[sec.company]]  # 41. FLUOR CORP
+cik = 1124198
+ticker = "CIK1124198"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/1124198/000112419826000007/0001124198-26-000007-xbrl.zip",  # FY ending 2025-12-31, filed 2026-02-17
+    "Archives/edgar/data/1124198/000162828025005924/0001628280-25-005924-xbrl.zip",  # FY ending 2024-12-31, filed 2025-02-18
+    "Archives/edgar/data/1124198/000162828024005451/0001628280-24-005451-xbrl.zip",  # FY ending 2023-12-31, filed 2024-02-20
+]
+
+[[sec.company]]  # 42. MISSION PRODUCE, INC.
+cik = 1802974
+ticker = "CIK1802974"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/1802974/000180297425000048/0001802974-25-000048-xbrl.zip",  # FY ending 2025-10-31, filed 2025-12-18
+    "Archives/edgar/data/1802974/000180297424000053/0001802974-24-000053-xbrl.zip",  # FY ending 2024-10-31, filed 2024-12-19
+    "Archives/edgar/data/1802974/000180297423000037/0001802974-23-000037-xbrl.zip",  # FY ending 2023-10-31, filed 2023-12-21
+]
+
+[[sec.company]]  # 43. CARDINAL HEALTH INC
+cik = 721371
+ticker = "CIK721371"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/721371/000072137126000038/0000721371-26-000038-xbrl.zip",  # FY ending 2026-06-30, filed 2026-08-11
+    "Archives/edgar/data/721371/000072137125000079/0000721371-25-000079-xbrl.zip",  # FY ending 2025-06-30, filed 2025-08-12
+    "Archives/edgar/data/721371/000072137124000056/0000721371-24-000056-xbrl.zip",  # FY ending 2024-06-30, filed 2024-08-14
+]
+
+[[sec.company]]  # 44. PHILLIPS 66
+cik = 1534701
+ticker = "CIK1534701"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/1534701/000153470126000006/0001534701-26-000006-xbrl.zip",  # FY ending 2025-12-31, filed 2026-02-20
+    "Archives/edgar/data/1534701/000153470125000074/0001534701-25-000074-xbrl.zip",  # FY ending 2024-12-31, filed 2025-02-21
+    "Archives/edgar/data/1534701/000153470124000078/0001534701-24-000078-xbrl.zip",  # FY ending 2023-12-31, filed 2024-02-21
+]
+
+[[sec.company]]  # 45. ENERGY TRANSFER LP
+cik = 1276187
+ticker = "CIK1276187"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/1276187/000127618726000013/0001276187-26-000013-xbrl.zip",  # FY ending 2025-12-31, filed 2026-02-19
+    "Archives/edgar/data/1276187/000127618725000018/0001276187-25-000018-xbrl.zip",  # FY ending 2024-12-31, filed 2025-02-14
+    "Archives/edgar/data/1276187/000127618724000024/0001276187-24-000024-xbrl.zip",  # FY ending 2023-12-31, filed 2024-02-16
+]
+
+[[sec.company]]  # 46. UBER TECHNOLOGIES, INC
+cik = 1543151
+ticker = "CIK1543151"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/1543151/000154315126000015/0001543151-26-000015-xbrl.zip",  # FY ending 2025-12-31, filed 2026-02-13
+    "Archives/edgar/data/1543151/000154315125000008/0001543151-25-000008-xbrl.zip",  # FY ending 2024-12-31, filed 2025-02-14
+    "Archives/edgar/data/1543151/000154315124000012/0001543151-24-000012-xbrl.zip",  # FY ending 2023-12-31, filed 2024-02-15
+]
+
+[[sec.company]]  # 47. CLEVELAND-CLIFFS INC.
+cik = 764065
+ticker = "CIK764065"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/764065/000076406526000025/0000764065-26-000025-xbrl.zip",  # FY ending 2025-12-31, filed 2026-02-09
+    "Archives/edgar/data/764065/000076406525000058/0000764065-25-000058-xbrl.zip",  # FY ending 2024-12-31, filed 2025-02-25
+    "Archives/edgar/data/764065/000076406524000038/0000764065-24-000038-xbrl.zip",  # FY ending 2023-12-31, filed 2024-02-08
+]
+
+[[sec.company]]  # 48. MASTEC INC
+cik = 15615
+ticker = "CIK15615"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/15615/000001561526000020/0000015615-26-000020-xbrl.zip",  # FY ending 2025-12-31, filed 2026-02-26
+    "Archives/edgar/data/15615/000001561525000021/0000015615-25-000021-xbrl.zip",  # FY ending 2024-12-31, filed 2025-02-28
+    "Archives/edgar/data/15615/000001561524000021/0000015615-24-000021-xbrl.zip",  # FY ending 2023-12-31, filed 2024-03-01
+]
+
+[[sec.company]]  # 49. GREEN THUMB INDUSTRIES INC.
+cik = 1795139
+ticker = "CIK1795139"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/1795139/000119312526071672/0001193125-26-071672-xbrl.zip",  # FY ending 2025-12-31, filed 2026-02-25
+    "Archives/edgar/data/1795139/000095017025028273/0000950170-25-028273-xbrl.zip",  # FY ending 2024-12-31, filed 2025-02-27
+    "Archives/edgar/data/1795139/000095017024022653/0000950170-24-022653-xbrl.zip",  # FY ending 2023-12-31, filed 2024-02-29
+]
+
+[[sec.company]]  # 50. HOME DEPOT, INC.
+cik = 354950
+ticker = "CIK354950"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/354950/000162828026019436/0001628280-26-019436-xbrl.zip",  # FY ending 2026-02-01, filed 2026-03-18
+    "Archives/edgar/data/354950/000035495025000085/0000354950-25-000085-xbrl.zip",  # FY ending 2025-02-02, filed 2025-03-21
+    "Archives/edgar/data/354950/000035495024000062/0000354950-24-000062-xbrl.zip",  # FY ending 2024-01-28, filed 2024-03-13
+]

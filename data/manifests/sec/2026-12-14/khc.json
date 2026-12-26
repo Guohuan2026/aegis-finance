@@ -1,0 +1,20 @@
+{
+  "files": {
+    "api__xbrl__companyfacts__CIK0001637459.json": {
+      "bytes": 3477866,
+      "license_class": "public_filing",
+      "retrieved_at": "2026-12-14T05:23:38+00:00",
+      "sha256": "0f08734d95cc07e9bd0c1869a2307448ed8c0bdd1a74f53e6e4267607231b4de",
+      "source": "sec.companyfacts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001637459.json"
+    },
+    "submissions__CIK0001637459.json": {
+      "bytes": 144994,
+      "license_class": "public_filing",
+      "retrieved_at": "2026-12-14T05:23:39+00:00",
+      "sha256": "897cb4a3c4b20596e81eecd798bd23680db8cabaa760a81a0f4c78e0e82b7ce0",
+      "source": "sec.submissions",
+      "url": "https://data.sec.gov/submissions/CIK0001637459.json"
+    }
+  }
+}

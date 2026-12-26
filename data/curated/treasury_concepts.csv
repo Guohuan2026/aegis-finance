@@ -1,0 +1,52 @@
+measure,rank,concept,statement,period,sign,family,definition
+cash,1,us-gaap:CashAndCashEquivalentsAtCarryingValue,balance_sheet,instant,positive,^Cash,Cash and cash equivalents
+cash,2,us-gaap:Cash,balance_sheet,instant,positive,^Cash,Cash and cash equivalents
+cash_including_restricted,1,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,balance_sheet,instant,positive,^Cash,"Aggregate: cash and cash equivalents including restricted cash"
+cash_and_short_term_investments,1,us-gaap:CashCashEquivalentsAndShortTermInvestments,balance_sheet,instant,positive,^Cash,"Aggregate: cash, cash equivalents and short-term investments"
+short_term_investments,1,us-gaap:ShortTermInvestments,balance_sheet,instant,positive,ShortTermInvestments|MarketableSecuritiesCurrent|AvailableForSale\w*Current,Short-term investments
+short_term_investments,2,us-gaap:MarketableSecuritiesCurrent,balance_sheet,instant,positive,ShortTermInvestments|MarketableSecuritiesCurrent|AvailableForSale\w*Current,Short-term investments
+short_term_investments,3,us-gaap:AvailableForSaleSecuritiesDebtSecuritiesCurrent,balance_sheet,instant,positive,ShortTermInvestments|MarketableSecuritiesCurrent|AvailableForSale\w*Current,Short-term investments
+receivables,1,us-gaap:AccountsReceivableNetCurrent,balance_sheet,instant,positive,Receivable\w*Current,Accounts receivable (trade) net of allowances
+receivables_broad,1,us-gaap:ReceivablesNetCurrent,balance_sheet,instant,positive,Receivable\w*Current,"Aggregate: receivables including non-trade receivables"
+receivables_broad,2,us-gaap:AccountsNotesAndLoansReceivableNetCurrent,balance_sheet,instant,positive,Receivable\w*Current,"Aggregate: receivables including non-trade receivables"
+inventory,1,us-gaap:InventoryNet,balance_sheet,instant,positive,Inventor,Inventories net
+inventory,2,us-gaap:RetailRelatedInventoryMerchandise,balance_sheet,instant,positive,Inventor,Inventories net
+inventory,3,us-gaap:InventoryNetOfAllowancesCustomerAdvancesAndProgressBillings,balance_sheet,instant,positive,Inventor,Inventories net
+payables,1,us-gaap:AccountsPayableCurrent,balance_sheet,instant,positive,AccountsPayable,Accounts payable (trade)
+payables,2,us-gaap:AccountsPayableTradeCurrent,balance_sheet,instant,positive,AccountsPayable,Accounts payable (trade)
+payables_and_accrued,1,us-gaap:AccountsPayableAndAccruedLiabilitiesCurrent,balance_sheet,instant,positive,AccountsPayable,"Aggregate: accounts payable and accrued liabilities, not trade payables"
+short_term_borrowings,1,us-gaap:ShortTermBorrowings,balance_sheet,instant,positive,ShortTermBorrowings|CommercialPaper|ShortTermDebt|LineOfCredit|BankOverdraft,Short-term borrowings
+commercial_paper,1,us-gaap:CommercialPaper,balance_sheet,instant,positive,ShortTermBorrowings|CommercialPaper|ShortTermDebt|LineOfCredit|BankOverdraft,"Commercial paper, when shown apart from short-term borrowings"
+current_long_term_debt,1,us-gaap:LongTermDebtCurrent,balance_sheet,instant,positive,^(?!.*Receivable).*(Debt|Notes|Borrowings|Obligations)\w*Current$,Current maturities of long-term debt
+current_long_term_debt_and_leases,1,us-gaap:LongTermDebtAndCapitalLeaseObligationsCurrent,balance_sheet,instant,positive,^(?!.*Receivable).*(Debt|Notes|Borrowings|Obligations)\w*Current$,"Aggregate: current maturities of long-term debt and finance leases"
+debt_current,1,us-gaap:DebtCurrent,balance_sheet,instant,positive,^(?!.*Receivable).*(Debt|Notes|Borrowings|Obligations)\w*Current$,"Aggregate: all current debt, which can include short-term borrowings"
+long_term_debt_noncurrent,1,us-gaap:LongTermDebtNoncurrent,balance_sheet,instant,positive,^(?!.*Current$)(LongTermDebt|SeniorNotes|NotesPayable|LongTermNotes|ConvertibleNotes|LongTermBorrowings|LongTermLineOfCredit),Long-term debt excluding current maturities
+long_term_debt_and_leases_noncurrent,1,us-gaap:LongTermDebtAndCapitalLeaseObligations,balance_sheet,instant,positive,^(?!.*Current$)(LongTermDebt|SeniorNotes|NotesPayable|LongTermNotes|ConvertibleNotes|LongTermBorrowings|LongTermLineOfCredit),"Aggregate: long-term debt and finance leases excluding current maturities"
+revenue,1,us-gaap:Revenues,income_statement,duration,positive,Revenue|^Sales,Total revenue
+revenue,2,us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax,income_statement,duration,positive,Revenue|^Sales,Total revenue
+revenue,3,us-gaap:SalesRevenueNet,income_statement,duration,positive,Revenue|^Sales,Total revenue
+revenue_including_assessed_tax,1,us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax,income_statement,duration,positive,Revenue|^Sales,"Aggregate: revenue including taxes collected from customers"
+cost_of_sales,1,us-gaap:CostOfGoodsAndServicesSold,income_statement,duration,positive,^CostOf,Cost of sales
+cost_of_sales,2,us-gaap:CostOfRevenue,income_statement,duration,positive,^CostOf,Cost of sales
+cost_of_sales,3,us-gaap:CostOfGoodsSold,income_statement,duration,positive,^CostOf,Cost of sales
+cost_of_sales_excluding_da,1,us-gaap:CostOfGoodsAndServiceExcludingDepreciationDepletionAndAmortization,income_statement,duration,positive,^CostOf,"Narrower: cost of sales excluding depreciation, depletion and amortization"
+operating_income,1,us-gaap:OperatingIncomeLoss,income_statement,duration,any,OperatingIncome|OperatingProfit|OperatingLoss,Operating income or loss
+interest_expense,1,us-gaap:InterestExpense,income_statement,duration,positive,^Interest|InterestExpense,Interest expense
+interest_expense,2,us-gaap:InterestExpenseNonoperating,income_statement,duration,positive,^Interest|InterestExpense,Interest expense
+interest_expense_debt,1,us-gaap:InterestExpenseDebt,income_statement,duration,positive,^Interest|InterestExpense,"Narrower: interest expense on debt only"
+interest_expense_net,1,us-gaap:InterestIncomeExpenseNonoperatingNet,income_statement,duration,any,^Interest|InterestExpense,"Aggregate: interest income less interest expense (an expense is negative)"
+depreciation_and_amortization,1,us-gaap:DepreciationDepletionAndAmortization,cash_flow,duration,positive,Depreciation|Amortization|Depletion,"Depreciation and amortization, including depletion where the filer reports it"
+depreciation_and_amortization,2,us-gaap:DepreciationAndAmortization,cash_flow,duration,positive,Depreciation|Amortization|Depletion,"Depreciation and amortization, including depletion where the filer reports it"
+cfo,1,us-gaap:NetCashProvidedByUsedInOperatingActivities,cash_flow,duration,any,OperatingActivities,Net cash from operating activities
+capex,1,us-gaap:PaymentsToAcquirePropertyPlantAndEquipment,cash_flow,duration,positive,PaymentsToAcquire(Other)?(PropertyPlantAndEquipment|ProductiveAssets)|CapitalExpenditure|PaymentsForCapitalImprovements,Payments for property plant and equipment
+productive_asset_payments,1,us-gaap:PaymentsToAcquireProductiveAssets,cash_flow,duration,positive,PaymentsToAcquire(Other)?(PropertyPlantAndEquipment|ProductiveAssets)|CapitalExpenditure|PaymentsForCapitalImprovements,"Aggregate: payments for property plant and equipment and other productive assets"
+dividends,1,us-gaap:PaymentsOfDividends,cash_flow,duration,positive,Dividend,Dividends paid (all classes)
+dividends_common,1,us-gaap:PaymentsOfDividendsCommonStock,cash_flow,duration,positive,Dividend,"Narrower: dividends paid on common stock"
+buybacks,1,us-gaap:PaymentsForRepurchaseOfCommonStock,cash_flow,duration,positive,PaymentsForRepurchase,Repurchases of common stock
+buybacks_equity,1,us-gaap:PaymentsForRepurchaseOfEquity,cash_flow,duration,positive,PaymentsForRepurchase,"Aggregate: repurchases of equity, all classes"
+maturity_year_1,1,us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths,note,instant,positive,,Long-term debt principal due within 12 months of the fiscal year end
+maturity_year_2,1,us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearTwo,note,instant,positive,,Long-term debt principal due in year two
+maturity_year_3,1,us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearThree,note,instant,positive,,Long-term debt principal due in year three
+maturity_year_4,1,us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearFour,note,instant,positive,,Long-term debt principal due in year four
+maturity_year_5,1,us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearFive,note,instant,positive,,Long-term debt principal due in year five
+maturity_after_year_5,1,us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalAfterYearFive,note,instant,positive,,Long-term debt principal due after year five

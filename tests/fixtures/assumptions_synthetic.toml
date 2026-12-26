@@ -1,0 +1,151 @@
+# Synthetic assumption set for tests. All numbers are made up and describe no real company.
+[set]
+cik = 999
+scenario = "base"
+as_of = 2025-03-03
+horizon_years = 3
+status = "draft"
+label = "synthetic test set"
+
+[assumptions.revenue_growth]
+values = [0.05, 0.04, 0.03]
+basis = "judgment:test"
+rationale = "fades towards long-run growth"
+
+[assumptions.gross_margin]
+values = 0.4
+basis = "hist_avg_3y"
+
+[assumptions.sga_pct_revenue]
+values = 0.2
+basis = "judgment:test"
+
+[assumptions.restructuring]
+values = 0.0
+basis = "judgment:test"
+
+[assumptions.impairment_goodwill]
+values = 0.0
+basis = "judgment:test"
+
+[assumptions.impairment_intangibles]
+values = 0.0
+basis = "judgment:test"
+
+[assumptions.impairment_ppe]
+values = 0.0
+basis = "judgment:test"
+
+[assumptions.other_operating]
+values = 0.0
+basis = "judgment:test"
+
+[assumptions.other_nonoperating]
+values = 0.0
+basis = "judgment:test"
+
+[assumptions.tax_rate]
+values = 0.25
+basis = "guidance:0000000999-25-000001"
+source_ref = "MD&A outlook, effective tax rate"
+
+[assumptions.loss_tax_benefit_rate]
+values = 0.0
+basis = "judgment:test"
+
+[assumptions.dso_days]
+values = 30.0
+basis = "judgment:test"
+
+[assumptions.dio_days]
+values = 60.0
+basis = "judgment:test"
+
+[assumptions.dpo_days]
+values = 45.0
+basis = "judgment:test"
+
+[assumptions.prepaid_pct_revenue]
+values = 0.02
+basis = "judgment:test"
+
+[assumptions.accrued_pct_revenue]
+values = 0.04
+basis = "judgment:test"
+
+[assumptions.capex_pct_revenue]
+values = 0.05
+basis = "judgment:test"
+
+[assumptions.depreciation_rate]
+values = 0.1
+basis = "judgment:test"
+
+[assumptions.amortization]
+values = [5.0, 5.0, 4.0]
+basis = "judgment:test"
+
+[assumptions.stock_comp_pct_revenue]
+values = 0.01
+basis = "judgment:test"
+
+[assumptions.dividend_growth]
+values = 0.05
+basis = "judgment:test"
+
+[assumptions.buybacks_program]
+values = 0.0
+basis = "judgment:test"
+
+[assumptions.buybacks_offset]
+values = 0.0
+basis = "judgment:test"
+
+[assumptions.buyback_new_authorization]
+values = 0.0
+basis = "judgment:test"
+
+[assumptions.min_cash]
+values = 80.0
+basis = "judgment:test"
+
+[assumptions.valve_rate]
+values = 0.05
+basis = "macro_link:DFF"
+source_ref = "effective federal funds rate plus a spread"
+
+[assumptions.cp_rate]
+values = 0.04
+basis = "judgment:test"
+
+[assumptions.bank_rate]
+values = 0.06
+basis = "judgment:test"
+
+[assumptions.cash_rate]
+values = 0.02
+basis = "judgment:test"
+
+[assumptions.refinance_share]
+values = 1.0
+basis = "judgment:pending"
+
+[assumptions.refinance_coupon]
+values = 0.06
+basis = "judgment:test"
+
+[assumptions.refinance_tenor_years]
+values = 10
+basis = "judgment:test"
+
+[assumptions.revolver_refinance_share]
+values = 0.0
+basis = "judgment:test"
+
+[assumptions.cp_rollover_after_expiry]
+values = 0.0
+basis = "judgment:test"
+
+[assumptions.bank_rollover_share]
+values = 0.0
+basis = "judgment:test"

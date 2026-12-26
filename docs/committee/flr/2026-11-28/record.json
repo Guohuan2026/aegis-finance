@@ -1,0 +1,93 @@
+{
+  "cik": 1124198,
+  "issuer": "FLUOR CORP",
+  "cutoff": "2026-11-28",
+  "decision": {
+    "outcome": "decline",
+    "conditions": [],
+    "text": "Decline to hold the simulated facilities the pinned generator gives Fluor in the M4 book: the validator opposes, which forces a decline (D-181). Simulated, not a real position, a rating or advice."
+  },
+  "sources": [
+    {
+      "name": "case",
+      "folder": "docs/deliverables/flr/2026-11-28/case_study",
+      "manifest_sha256": "922667d041b170313d858d986d818bd465d3de65765c775d4c61159751ef3506"
+    }
+  ],
+  "roles": [
+    {
+      "role": "credit_officer",
+      "author": "Claude",
+      "stance": "support_with_conditions",
+      "conditions": [
+        {
+          "id": "co-retest",
+          "text": "Hold no more than the commitment the case shows, re-run the case study once the issuer's next annual report is in the store, and send the hold back to the committee if either fired signal still fires or usable cash falls below the funded total, {{case.total_funded}} $m.",
+          "met": false
+        }
+      ],
+      "sha256": "871d6c7d9707285c9814e25ef7e1a7f06866a841ac33fcca0eb456b70758c462"
+    },
+    {
+      "role": "equity_analyst",
+      "author": "Claude",
+      "stance": "withhold",
+      "conditions": [],
+      "sha256": "b3495e9dff8709030c91eb0cf683a62f2b478881d51b49a4ef83ac351eb09bb7"
+    },
+    {
+      "role": "treasury",
+      "author": "Claude",
+      "stance": "support",
+      "conditions": [],
+      "sha256": "c549243c77fd4b6546f70761de78e55c40516ffe8c91839b2acaa1ab27f07067"
+    },
+    {
+      "role": "validator",
+      "author": "Codex",
+      "stance": "oppose",
+      "conditions": [],
+      "reservations": [
+        {
+          "id": "debt-service",
+          "text": "I oppose retaining the funded exposure because operating earnings did not cover interest and the case provides no evidence of a recovery in debt service capacity."
+        },
+        {
+          "id": "draw-risk",
+          "text": "I oppose retaining the undrawn revolver commitment because the case does not establish that Fluor could service a full draw alongside its other obligations."
+        }
+      ],
+      "sha256": "2290a4db910d82b228c9242b1738ed4aed6db17f69f20ccf67508e31d4fc70dc"
+    }
+  ],
+  "dissent": [
+    {
+      "role": "credit_officer",
+      "reason": "Would hold within the commitment the case shows, re-tested at the issuer's next annual report, since usable cash, {{case.cash_value}} $m, is several times the funded total."
+    },
+    {
+      "role": "equity_analyst",
+      "reason": "Withholds: the case has no valuation and no market price, so it cannot show the equity beneath the debt in a year of negative EBITDA (D-194)."
+    },
+    {
+      "role": "treasury",
+      "reason": "Would hold, planning for the undrawn {{case.total_undrawn}} $m to be drawn in full, since the issuer's cash covers it."
+    },
+    {
+      "role": "validator",
+      "reason": "Opposes: operating earnings did not cover interest, and the case does not show that Fluor could service a full draw on the revolver."
+    }
+  ],
+  "stamp": {
+    "version": 1,
+    "built": "2026-12-17",
+    "basis": [
+      "own-year 10-K as filed",
+      "simulated, no filing"
+    ],
+    "as_of": "2026-11-28",
+    "source_cutoffs": [
+      "2026-11-28"
+    ]
+  }
+}

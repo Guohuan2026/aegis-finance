@@ -1,0 +1,527 @@
+# Which files may be published (M6 increment 1, D-233). Checked by `aegis release check` and by the tests.
+#
+# decision  ship     may be published
+#           hold     not published until the reason given is settled
+#           private  never published
+# An exact path decides for its file; otherwise exactly one pattern must match (`*` also crosses folders). A new
+# document needs a rule of its own on purpose: documents are where private details appear.
+# The terms behind each source are in docs/RELEASE_SOURCES.md.
+
+# The local price input (data/local/price_input.csv, never committed) that `--final` must read: seven typed closes.
+prices_sha256 = "7e06d0c92a5488ffec4aefab4fa6c69c70901bb91804f1b57c9a1ea7110be0bc"
+
+# ---- code, tests and configuration
+
+[[file]]
+path = "src/aegis/*"
+decision = "ship"
+source = "this project"
+why = "the code"
+
+[[file]]
+path = "tests/*"
+decision = "ship"
+source = "this project; synthetic data, facts from SEC filings, and US rates the Federal Reserve Board and the US Treasury publish"
+why = "the tests, their fixtures and the golden statements"
+
+[[file]]
+path = "tests/fixtures/hqm_synthetic.xls"
+decision = "ship"
+source = "this project; invented rates in the layout of Treasury's file"
+why = "the test input for the corporate yield curve (D-236)"
+sha256 = "f335ecc82dc5af0114cd8b35332c510a68b5a0aff56f774c533ffeab6747d88e"
+
+[[file]]
+path = "scripts/*"
+decision = "ship"
+source = "this project"
+why = "how the committed fixtures were made"
+
+[[file]]
+path = "configs/*"
+decision = "ship"
+source = "this project; SEC filing URLs and figures; US rates the Federal Reserve Board and the US Treasury publish"
+why = "download plans, assumptions and this file"
+
+[[file]]
+path = "README.md"
+decision = "ship"
+source = "this project"
+why = "the entry page, for a first-time reader (D-242)"
+
+[[file]]
+path = "LICENSE"
+decision = "ship"
+source = "this project"
+why = "the MIT licence, chosen by Guohuan (D-233)"
+
+[[file]]
+path = "pyproject.toml"
+decision = "ship"
+source = "this project"
+why = "the package definition"
+
+[[file]]
+path = "requirements-lock.txt"
+decision = "ship"
+source = "this project; package names and versions from PyPI"
+why = "the pinned environment; no package is bundled"
+
+[[file]]
+path = ".gitignore"
+decision = "ship"
+source = "this project"
+why = "keeps raw data, outputs and secrets out of git"
+
+[[file]]
+path = ".github/workflows/ci.yml"
+decision = "ship"
+source = "this project"
+why = "the checks that run on GitHub"
+
+[[file]]
+path = ".streamlit/config.toml"
+decision = "ship"
+source = "this project"
+why = "the app page's settings"
+
+# ---- data
+
+[[file]]
+path = "data/curated/*"
+decision = "ship"
+source = "SEC filings (facts, and quotations under 15 words with their accession numbers); this project's judgments"
+why = "the reviewed inputs"
+
+[[file]]
+path = "data/curated/valuation_inputs.csv"
+decision = "ship"
+source = "Damodaran's public data pages (four figures, each cited)"
+why = "the cited valuation inputs (D-094)"
+
+[[file]]
+path = "data/manifests/sec/*"
+decision = "ship"
+source = "this project; SEC URLs"
+why = "hashes, sizes, times and URLs of the downloads, never their content"
+
+[[file]]
+path = "data/manifests/boc/*"
+decision = "ship"
+source = "this project; Bank of Canada URLs"
+why = "hashes, sizes, times and URLs of the downloads, never their content"
+
+[[file]]
+path = "data/manifests/frb/*"
+decision = "ship"
+source = "this project; Federal Reserve Board URLs"
+why = "hashes, sizes, times and URLs of the downloads, never their content"
+
+[[file]]
+path = "data/manifests/ust/*"
+decision = "ship"
+source = "this project; US Treasury URLs"
+why = "hashes, sizes, times and URLs of the downloads, never their content"
+
+[[file]]
+path = "data/manifests/taxonomy/*"
+decision = "ship"
+source = "this project; taxonomy URLs"
+why = "hashes and sizes of the taxonomy files, never their content"
+
+# the public files of `aegis reproduce` (D-239), one rule each
+
+[[file]]
+path = "data/public/README.md"
+decision = "ship"
+source = "this project; the notice the New York Fed asks for with its rate"
+why = "what the public files are, and where each comes from"
+
+[[file]]
+path = "data/public/CHECKSUMS.json"
+decision = "ship"
+source = "this project"
+why = "what `aegis reproduce` must rebuild, and which reports it can check"
+
+[[file]]
+path = "data/public/run_log_extract.jsonl"
+decision = "ship"
+source = "this project; facts from SEC filings; rates of the Federal Reserve Board and US Treasury"
+why = "the approved results behind the shipped reports, without the three that hold a typed close"
+
+[[file]]
+path = "data/public/excel_check.json"
+decision = "ship"
+source = "this project; written by `aegis excel check` (D-243)"
+why = "what Excel stored in the workbook, compared cell by cell; no name of a person, no folder"
+
+[[file]]
+path = "data/public/hsy/MANIFEST.json"
+decision = "ship"
+source = "this project"
+why = "address, time, size and hash of each public input, and what was cut from it"
+
+[[file]]
+path = "data/public/hsy/companyfacts_HSY_CIK0000047111.json"
+decision = "ship"
+source = "SEC EDGAR, company facts of Hershey (public information, SEC website policy)"
+why = "the reported facts Hershey's case is built from, the whole file"
+sha256 = "eda9c4b82fe8dfa45bce49e7c37d28940fd5f7496cfb8b37e3e6bb93ca61f9e3"
+equal_numbers = "every number in it was reported by Hershey to the SEC; no typed close is in it"
+
+[[file]]
+path = "data/public/hsy/submissions_HSY_10K_10Q.json"
+decision = "ship"
+source = "SEC EDGAR, list of Hershey's filings, cut to its 10-K and 10-Q rows"
+why = "when each filing was accepted, which decides what was known on a day"
+
+[[file]]
+path = "data/public/hsy/FRB_h15_extract.zip"
+decision = "ship"
+source = "Board of Governors of the Federal Reserve System, H.15, cut to four series; the New York Fed's rate with its notice"
+why = "the rates of the case; reviewed line by line, no series of a third party is in it"
+sha256 = "916b25859c1d293513c57a638a9df90994050f7830120ae7a9504fb0e72f321b"
+
+[[file]]
+path = "data/public/hsy/hqm_24_28.xls"
+decision = "ship"
+source = "US Department of the Treasury, HQM corporate bond yield curve, monthly average spot rates"
+why = "the 10-year corporate rate of the case, the whole file"
+sha256 = "f7fefaab28ec2ac60c675eee748ecc9de8df7085424ee0601b1d9b72de16415a"
+
+# the public files of the app page (D-240, D-241); nobody reads a parquet file by eye, so each is named by its bytes
+
+[[file]]
+path = "data/public/forecasts/*.csv"
+decision = "ship"
+source = "this project; facts from SEC filings"
+why = "the six approved forecasts of Hershey's case, as the approved runs wrote them"
+
+[[file]]
+path = "data/public/powerbi_v2_log.jsonl"
+decision = "ship"
+source = "this project"
+why = "the run log's own line of the monitor's export"
+
+[[file]]
+path = "data/public/powerbi_v2/manifest.json"
+decision = "ship"
+source = "this project"
+why = "the hash of each file of the monitor's export, and its sources"
+
+[[file]]
+path = "data/public/powerbi_v2/*.csv"
+decision = "ship"
+source = "this project; facts from SEC filings; SIMULATED exposures"
+why = "the monitor's export as it was logged"
+
+[[file]]
+path = "data/public/powerbi_v2/fact_treasury.csv"
+decision = "ship"
+source = "this project; facts from SEC filings"
+why = "the treasury figures of the monitor's export; two shares of a revenue change (lines 2608 and 2609) have 32 decimals, which look like a key"
+sha256 = "ce4f036a05e1218c0e528304498bfa243ca062029df337b843d23a10eac063bf"
+long_decimals = "value_text"
+
+[[file]]
+path = "data/public/powerbi_v2/dim_facility_type.parquet"
+decision = "ship"
+source = "this project; the same table as its CSV file"
+why = "the monitor's export as it was logged"
+sha256 = "0105c6e2e257d266136ac8054f44784bf16c8f409ba217971e2dccf269780c25"
+
+[[file]]
+path = "data/public/powerbi_v2/dim_figure.parquet"
+decision = "ship"
+source = "this project; the same table as its CSV file"
+why = "the monitor's export as it was logged"
+sha256 = "2c89b06c6df7a0201d6d2259df5e623b75a0f7b65c76e1449e607617c6af3939"
+
+[[file]]
+path = "data/public/powerbi_v2/dim_issuer.parquet"
+decision = "ship"
+source = "this project; the same table as its CSV file"
+why = "the monitor's export as it was logged"
+sha256 = "233b006d37b4673c1a8421a939a796a5b66ee046f2ed5d2c07974c90e91dbf9a"
+
+[[file]]
+path = "data/public/powerbi_v2/dim_signal.parquet"
+decision = "ship"
+source = "this project; the same table as its CSV file"
+why = "the monitor's export as it was logged"
+sha256 = "634633dd4339544a4a7d92eb7ccf345702bbf3329e744e4741bbaaaaba8a3194"
+
+[[file]]
+path = "data/public/powerbi_v2/dim_watch_state.parquet"
+decision = "ship"
+source = "this project; the same table as its CSV file"
+why = "the monitor's export as it was logged"
+sha256 = "6747c2e297e4944854e421222ca12e765b00bcc68832e610330fc1453e498b5e"
+
+[[file]]
+path = "data/public/powerbi_v2/fact_exposure.parquet"
+decision = "ship"
+source = "this project; the same table as its CSV file"
+why = "the monitor's export as it was logged"
+sha256 = "dde43dd96330b9f2df293fd90c239d2860cd2051883adcfa1e7982bec0fdb128"
+
+[[file]]
+path = "data/public/powerbi_v2/fact_signal.parquet"
+decision = "ship"
+source = "this project; the same table as its CSV file"
+why = "the monitor's export as it was logged"
+sha256 = "95a0ccc5164b32d3daa576334a9c685feee967f4fcf99aeb78b57cfe3c11250d"
+
+[[file]]
+path = "data/public/powerbi_v2/fact_treasury.parquet"
+decision = "ship"
+source = "this project; the same table as its CSV file"
+why = "the monitor's export as it was logged"
+sha256 = "904c1370199795185f2aa8a7e0e28bbf012f71e5e58a7de670db997af958ce86"
+
+[[file]]
+path = "data/public/powerbi_v2/fact_watch.parquet"
+decision = "ship"
+source = "this project; the same table as its CSV file"
+why = "the monitor's export as it was logged"
+sha256 = "4cb7da0c5980ec23a931e50d040cde5797207d97dc7bc46f7003b7fc34122bc8"
+
+# ---- documents, one rule each
+
+[[file]]
+path = "docs/ARCHITECTURE.md"
+decision = "ship"
+source = "this project"
+why = "the first design; docs/TECHNICAL.md says what was built"
+
+[[file]]
+path = "docs/COMMANDS.md"
+decision = "ship"
+source = "this project"
+why = "every command, by what it needs"
+
+[[file]]
+path = "docs/DATA_SCHEMA.md"
+decision = "ship"
+source = "this project"
+why = "the tables and their fields"
+
+[[file]]
+path = "docs/DECISIONS.md"
+decision = "ship"
+source = "this project"
+why = "every decision, who made it and why; the code and the documents cite its numbers; what rests on a typed close is replaced by words in square brackets (D-245)"
+
+[[file]]
+path = "docs/DEMO.md"
+decision = "ship"
+source = "this project"
+why = "a five-minute tour of the page, with every figure checked"
+
+[[file]]
+path = "docs/ERRORS.md"
+decision = "ship"
+source = "this project"
+why = "errors found in filings and how they are treated"
+
+[[file]]
+path = "docs/G1_EXPLAIN_SAMPLE.md"
+decision = "ship"
+source = "this project; facts from SEC filings"
+why = "the traces reviewed at gate G1"
+
+[[file]]
+path = "docs/GATES.md"
+decision = "ship"
+source = "this project"
+why = "the gate verdicts and their evidence"
+
+[[file]]
+path = "docs/INSTALL.md"
+decision = "ship"
+source = "this project"
+why = "how to install the project and run it for the first time"
+
+[[file]]
+path = "docs/LIMITATIONS.md"
+decision = "ship"
+source = "this project"
+why = "what the platform does not do or show"
+
+[[file]]
+path = "docs/METHODOLOGY.md"
+decision = "ship"
+source = "this project; facts from SEC filings and cited market inputs"
+why = "the methods; no number in it rests on a typed close (D-245)"
+
+[[file]]
+path = "docs/PILOT_SELECTION.md"
+decision = "ship"
+source = "this project; facts from SEC filings"
+why = "why Hershey is the pilot"
+
+[[file]]
+path = "docs/POWERBI.md"
+decision = "ship"
+source = "this project"
+why = "the data dictionary of the Power BI files"
+
+[[file]]
+path = "docs/RELEASE_SOURCES.md"
+decision = "ship"
+source = "this project"
+why = "where the shipped material comes from and on what terms"
+
+[[file]]
+path = "docs/REPRODUCIBILITY.md"
+decision = "ship"
+source = "this project"
+why = "what a rebuild from the public files must give, and what was run"
+
+[[file]]
+path = "docs/RESEARCH.md"
+decision = "ship"
+source = "this project; public web pages, cited"
+why = "the first survey of sources and tools"
+
+[[file]]
+path = "docs/RISKS.md"
+decision = "ship"
+source = "this project"
+why = "the risk register"
+
+[[file]]
+path = "docs/ROADMAP.md"
+decision = "ship"
+source = "this project"
+why = "the milestones"
+
+[[file]]
+path = "docs/TECHNICAL.md"
+decision = "ship"
+source = "this project"
+why = "how the platform is built today"
+
+[[file]]
+path = "docs/VALIDATION.md"
+decision = "ship"
+source = "this project"
+why = "the evidence levels and the gate criteria"
+
+# ---- packages, reports and logs
+
+[[file]]
+path = "docs/REVIEW.md"
+decision = "private"
+source = "this project"
+why = "the raw questions to Codex and its answers; DECISIONS holds each outcome"
+
+[[file]]
+path = "RUN_SUMMARY.md"
+decision = "private"
+source = "this project"
+why = "the working log of each session"
+
+[[file]]
+path = "docs/PRIVATE_TEXTS.md"
+decision = "private"
+source = "this project"
+why = "Guohuan's own texts, not about the results (D-246)"
+
+[[file]]
+path = "tests/test_private_texts.py"
+decision = "private"
+source = "this project"
+why = "it checks the private texts"
+
+[[file]]
+path = "tests/test_derived_prices.py"
+decision = "private"
+source = "this project"
+why = "it looks for numbers worked out from a typed close, and names places where another number equals one by chance (D-245)"
+
+[[file]]
+path = "docs/reviews/*"
+decision = "ship"
+source = "this project; facts and short quotations from SEC filings"
+why = "review packages and frozen terms"
+
+[[file]]
+path = "docs/committee/*"
+decision = "ship"
+source = "this project; facts from SEC filings"
+why = "the committee packs"
+
+[[file]]
+path = "docs/deliverables/*"
+decision = "ship"
+source = "this project; facts from SEC filings"
+why = "the approved reports and their manifests"
+
+[[file]]
+path = "docs/committee/hsy/2026-11-28/equity_analyst.md"
+decision = "private"
+source = "this project; a commercial price source"
+why = "shows Hershey's closing price, typed from a commercial site; Guohuan decided to leave it out (H3, D-245)"
+
+[[file]]
+path = "docs/committee/hsy/2026-11-28/equity_analyst.src.md"
+decision = "private"
+source = "this project"
+why = "the draft of the file above: it holds no price, but compares it with the value in words (H3, D-245)"
+
+[[file]]
+path = "docs/deliverables/hsy/2026-11-28/valuation_report/valuation_report.md"
+decision = "private"
+source = "this project; a commercial price source"
+why = "shows Hershey's closing price, typed from a commercial site; Guohuan decided to leave it out (H3, D-245)"
+
+[[file]]
+path = "docs/deliverables/hsy/2026-11-28/valuation_report/manifest.json"
+decision = "private"
+source = "this project; a commercial price source"
+why = "shows Hershey's closing price, typed from a commercial site; Guohuan decided to leave it out (H3, D-245)"
+
+[[file]]
+path = "docs/deliverables/hsy/2026-11-28/final_valuation_report/final_valuation_report.md"
+decision = "private"
+source = "this project; a commercial price source"
+why = "shows Hershey's closing price, typed from a commercial site; Guohuan decided to leave it out (H3, D-245)"
+
+[[file]]
+path = "docs/deliverables/hsy/2026-11-28/final_valuation_report/manifest.json"
+decision = "private"
+source = "this project; a commercial price source"
+why = "shows Hershey's closing price, typed from a commercial site; Guohuan decided to leave it out (H3, D-245)"
+
+[[file]]
+path = "docs/deliverables/m5/2026-11-28/presentation/presentation.md"
+decision = "private"
+source = "this project; a commercial price source"
+why = "shows Hershey's closing price, typed from a commercial site; Guohuan decided to leave it out (H3, D-245)"
+
+[[file]]
+path = "docs/deliverables/m5/2026-11-28/presentation/manifest.json"
+decision = "private"
+source = "this project; a commercial price source"
+why = "shows Hershey's closing price, typed from a commercial site; Guohuan decided to leave it out (H3, D-245)"
+
+[[file]]
+path = "docs/images/app_page_case.png"
+decision = "ship"
+source = "this project; a picture of the app page"
+why = "the Hershey case (D-240), looked at: modelled values and SEC filing data only, no share price"
+sha256 = "d47b6fa609b92121c0f3574397859594105b5507d6de31562c00cacb7c849f2c"
+
+[[file]]
+path = "docs/images/app_page_watchlist.png"
+decision = "ship"
+source = "this project; a picture of the app page"
+why = "design v2's watchlist (D-241), looked at: SEC filing data and simulated exposures, no price"
+sha256 = "01faf77620a2f3d77d380b97302b0c5e24c251f50373bab92ab5c61325ce8dfa"
+
+[[file]]
+path = "data/manifests/fred/2026-11-28/series.json"
+decision = "private"
+source = "FRED, Federal Reserve Bank of St. Louis"
+why = "addresses, times and hashes of the capture the approved runs read, deleted since (D-235); no rate is in it, and nobody else needs it"

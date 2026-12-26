@@ -1,0 +1,85 @@
+# Phase 0 research: landscape, data sources, licensing, accounting edge cases
+
+Status: Phase 0 (specification). Researched 2026-11-25. Every claim below says how it was checked.
+"Verified" means the primary page was read this session. "Search summary" means only search-engine
+snippets were seen, so the claim needs re-checking before we rely on it (for example, before adding
+a dependency).
+
+## 1. Closest existing open-source projects
+
+| Project | What it does | License (how checked) | Gap Aegis fills |
+|---|---|---|---|
+| [EdgarTools](https://github.com/dgunning/edgartools) | EDGAR filing retrieval, XBRL parsing, standardised statements, multi-period "stitching" | MIT (search summary of README/PyPI) | Data access only. No linked forecast, credit or valuation, no restatement vintages, no reconciliation gates. **Candidate dependency** for parsing XBRL instance documents (needed for dimensional data, see §3). |
+| [OpenBB](https://github.com/OpenBB-finance/OpenBB) (Open Data Platform) | Data aggregation layer over many vendor APIs | V5: Apache-2.0; V4 and earlier: AGPL-3.0 ([docs](https://docs.openbb.co/odp/python/faqs/license), search summary) | Aggregates vendor data whose terms differ by provider. No integrated three-statement model, no balancing proof, no credit underwriting. |
+| [FinanceToolkit](https://github.com/JerBouma/FinanceToolkit) | 150+ historical ratios and models | MIT (search summary); data from Financial Modeling Prep with Yahoo Finance fallback | Ratios on vendor-normalised data whose redistribution terms are the vendor's. No forecast statements, no lineage to filings. |
+| [Finverse](https://finverseweb.github.io/finverseweb/) | DCF, LBO and three-statement modules | MIT (project page, search summary) | Data source and validation approach not documented in what we saw. |
+| [waccy](https://github.com/DecisionNerd/waccy) | DCF and a three-sheet model class | not checked | No SEC ingestion seen. |
+| [sec-edgar-toolkit](https://github.com/stefanoamorelli/sec-edgar-toolkit), [edgar_analytics](https://github.com/zoharbabin/edgar_analytics) | EDGAR retrieval and metric computation | sec-edgar-toolkit: AGPL-3.0 (search summary) | No modelling. AGPL rules it out as a dependency for an MIT project. |
+| [DebtStack.ai SDK](https://glama.ai/mcp/servers/@debtstack-ai/debtstack-python/tree/5e3aed9b627699f276d7d7b621ab131ef36c72bb) | Credit data access for AI agents, covenant-text search | MIT (search summary) | A data-access layer, not a debt-capacity or covenant-headroom engine. |
+| [issuer-credit-analysis](https://awesome.ecosyste.ms/projects/github.com%2Freggiechan74%2Fissuer-credit-analysis) | Multi-phase Claude-agent credit analysis | not checked | REIT-specific; agent output, not reconciled calculations. |
+| [ADAM credit_sentinel](https://adamvangrover.github.io/adam/core/credit_sentinel) | Ratio calculator plus ML distress classifier | not checked | Distress classification, not underwriting; no covenant modelling seen. |
+| [Arelle](https://github.com/Arelle/Arelle) | Full XBRL processor (CLI, Python API) | Apache-2.0 ([docs](https://arelle.readthedocs.io/), search summary) | Infrastructure, not analysis. **Candidate dependency** or validation reference for instance parsing. |
+
+No project we found combines filing-level provenance, a provably balancing linked forecast, an
+Excel model reconciled to an independent engine, and lender-style underwriting. A search for a
+general open-source covenant-headroom or debt-capacity engine found none
+([search](https://www.wallstreetprep.com/knowledge/credit-risk-analysis-debt-covenants-credit-metrics/) results were
+tutorials and commercial products).
+
+### Differentiation (what a reviewer should be able to check)
+
+1. **One fact store feeds every module.** Credit, valuation, treasury and portfolio numbers all
+   come from the same versioned, filing-level facts; no module pulls its own data.
+2. **Every number traces back to its source.** A memo figure resolves to a metric row, then model
+   lines, then XBRL facts, then accession number, filed date and the SHA-256 of the raw snapshot.
+3. **The forecast balances by construction and is tested.** Property-based tests check every
+   accounting identity and roll-forward over thousands of random assumption sets.
+4. **Excel is checked, not trusted.** The workbook contains live formulas, is recalculated headlessly
+   in CI, and must agree with the independent Python engine within stated tolerances.
+5. **Lender-style credit work:** CFADS, maturity ladder against liquidity sources, covenant
+   definitions taken from the actual credit agreement filed on EDGAR, headroom under stress.
+   Not a ratio dump and not an uncalibrated "probability of default".
+6. **As-reported and restated vintages kept apart.** Most libraries keep only the latest value.
+7. **Licensing-aware data policy.** The public repo ships only data it may redistribute.
+
+## 2. Data sources and licensing
+
+| Source | Use in Aegis | Access | Terms (checked 2026-11-25) | Repo policy |
+|---|---|---|---|---|
+| **SEC EDGAR** `data.sec.gov` (companyfacts, submissions), filing archives (XBRL instance, exhibits), Financial Statement Data Sets | All fundamentals, debt notes, credit-agreement exhibits | Free, no key | Verified ([Accessing EDGAR Data](https://www.sec.gov/os/accessing-edgar-data)): max 10 requests/s; asks automated tools to declare a User-Agent naming a company and an admin contact email; free to access and download. **Observed this session:** a request without a contact email got HTTP 403. Dissemination terms page not read. | Rate-limit to ≤5 req/s. User-Agent read from the `SEC_USER_AGENT` environment variable, never committed. Raw JSON snapshots hashed in a manifest; small derived tables may be committed. |
+| **FRED API** | US macro series (GDP, CPI, unemployment, policy rate) | Free API key | Verified ([API terms](https://fred.stlouisfed.org/docs/api/terms_of_use.html)): an app must show the notice "This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis" and link to the terms. Third-party series flagged "Copyright" in their notes need the owner's permission for anything beyond personal use. The API errors page (read 2026-11-26) allows 120 requests a minute. The API terms say nothing explicit about caching data. **Corrected 2026-12-23 (D-234):** FRED's [legal page](https://fred.stlouisfed.org/legal/), which the API terms include and which was not read then, bars storing the data and using the API to develop software. | **Allowlist of public-domain series only** (D-030). An automated check requires FRED's tag "public domain: citation requested", no other rights tag, and no "copyright" in the notes, before any observation request and again on load. A notes-only check is not enough: SOFR's notes have no copyright line, but its tag says copyrighted. ICE BofA spreads are excluded too. Snapshots stay local and git-ignored; their hash manifest is committed. Treasury yields are taken from primary government sources where possible. **Since D-236:** FRED is no longer used; the rates come from the Federal Reserve Board and the US Treasury. |
+| **Bank of Canada Valet API** | CAD policy rate, Government of Canada yields, USD/CAD | Free, no key | Verified ([terms](https://www.bankofcanada.ca/terms/)): free to use, copy and distribute, with attribution and a note of any changes, without implying endorsement. Request limits must not be circumvented, and Valet is named. Exchange rates are indicative, sourced from LSEG, and not for executing trades. | Attribution "Source: Bank of Canada" plus a note of any transformation. Cache daily series. Built in D-029: five series, local snapshots, values stored as published; series names and the observations format confirmed 2026-11-26. |
+| **Federal Reserve H.15, U.S. Treasury HQM corporate curve** | Risk-free rate, federal funds rate and corporate rate for the WACC and rate stress | Free, no key | Read 2026-12-23 (D-236). The Board: public domain unless marked otherwise, with a citation. Treasury states no reuse terms on the curve's page or in its site policy; the rates are a work of the US government (17 U.S.C. 105). See `docs/RELEASE_SOURCES.md`. | Local snapshots with committed hashes; the few rates quoted in documents and tests name their publisher. |
+| **Company reports** (10-K/10-Q HTML, earnings releases, credit agreements as EDGAR exhibits) | Golden values for reconciliation, non-GAAP bridges, covenant definitions, debt terms | Free on EDGAR | Public filings | Cite accession number plus section or page. |
+| **Market prices, shares, beta** | Market cap, reverse DCF, comps | No licensed feed | Yahoo-type sources prohibit redistribution (general knowledge, not re-verified). | **No vendor price data in the repo.** Prices enter as analyst-supplied, dated, source-cited inputs in a git-ignored local file (decision D-003). Beta is built bottom-up from published industry unlevered betas and relevered at a documented peer target debt-to-equity ratio. |
+| **Industry betas, equity risk premium** (e.g., Damodaran Online datasets) | WACC | Free download | Terms not verified this session | Cite dataset name and update date; verify reuse terms in M3. |
+| **Credit agency ratings** | Not used as data | Licensed | Agency content is proprietary | Not stored. Any implied rating band is labelled as a heuristic mapping, never an official rating. |
+
+## 3. Accounting and data edge cases, and how Aegis handles them
+
+| # | Edge case | Why it matters | Handling |
+|---|---|---|---|
+| A1 | **Restatements and recasts.** The same period is re-reported with different values (error correction, discontinued operations, segment recast, accounting change) | Silently mixing vintages breaks the time series and point-in-time honesty | Store every vintage keyed by accession number and filed date. Provide "as first reported", "latest" and "as of date D" views. The probe counts recasts per company. |
+| A2 | **Fiscal calendars**: 52/53-week years, quarter ends not on month ends | Period misalignment across statements and macro data | Use actual period start and end dates, never labels. Q4 = FY − 9-month YTD. The pilot gate tests period mapping, not the month of fiscal year-end (Codex, D-002). |
+| A3 | **10-Q cash flows are year-to-date** | Naive quarterly sums double-count | De-cumulate, with a test that the quarters sum to the 10-K annual figure. |
+| A4 | **Sign conventions.** XBRL values carry a debit/credit balance; e.g. `PaymentsToAcquirePropertyPlantAndEquipment` is positive for an outflow | Sign errors flip cash flows | Explicit sign field in the concept map; tests on known lines. |
+| A5 | **Tag switching and company extensions.** E.g. `Revenues` changed to `RevenueFromContractWithCustomerExcludingAssessedTax` after ASC 606; company-specific elements for items like restructuring | Coverage gaps and false zeros | Versioned concept map with priority order, validity years and per-company overrides. A missing value stays missing; never imputed as zero. |
+| A6 | **Dimensional facts are absent from companyfacts.** Segments, individual debt instruments, share classes and maturities by instrument are tagged on axes; the companyfacts API holds only entity-level facts. **Observed on HSY, 2026-11-25:** the FY2025 10-K has no entity-level facts for diluted shares, EPS, cover-page shares outstanding, pension obligation or revolver capacity, consistent with per-class (Common and Class B) and per-plan tagging. To confirm from the instance document in M1 (Codex: verify before treating as dimensional) | Debt schedules and segment analysis need these | Parse the XBRL instance documents (EdgarTools or Arelle, chosen in M1). Fallback for the pilot: manual extraction with citations recorded in an `override`/`debt_instrument` table. |
+| A7 | **Total liabilities often not tagged** | Balance-sheet identity can't be checked directly | Derive as L&E − total equity (incl. NCI) − temporary equity, flagged `derived`, for modelling only. For QA, the derived total must tie to the sum of the individual liability lines; using it to "check" the identity it came from would be circular (Codex review). The probe reports such years as "not checkable". |
+| A8 | **Noncontrolling and redeemable (mezzanine) interests** | Equity bridge and leverage definitions | Separate line items; equity bridge deducts NCI. |
+| A9 | **Leases (ASC 842, from 2019)** | Lease-adjusted leverage; EBITDA vs EBITDAR consistency | Report both reported-debt and lease-adjusted metrics with matching numerators and denominators. |
+| A10 | **Pensions and OPEB**; non-service cost below operating income since ASU 2017-07 | Debt-like items; EBITDA comparability | Unfunded status shown as a debt-like item in the credit and EV bridges (policy documented). |
+| A11 | **Stock-based compensation and non-GAAP adjustments** | Management "adjusted EBITDA" differs from GAAP and from credit-agreement EBITDA | Explicit EBITDA bridge from GAAP, with each adjustment sourced to a filing; covenant EBITDA follows the agreement's definition. |
+| A12 | **Commodity-derivative mark-to-market** (relevant to food producers such as the provisional pilot) | GAAP margins swing with unrealised gains and losses | Show GAAP and "MTM-excluded" margins separately, sourced to the company's own reconciliation. |
+| A13 | **Restricted cash in the cash-flow statement** (ASU 2016-18) | Cash roll-forward fails if the wrong cash line is used | Roll forward total cash including restricted cash. |
+| A14 | **Debt carrying value vs principal** (issuance costs netted per ASU 2015-03; fair-value hedge adjustments) | Maturity ladder and refinancing need principal | Maturities and the ladder use principal. Carrying value is reconciled to principal. |
+| A15 | **Interest expense presentation** (net of capitalised interest and interest income) | Coverage ratios | Record which concept was used; prefer gross interest expense for coverage. |
+| A16 | **Acquisitions and divestitures** | Growth and margin comparability | Flag the periods; organic-growth assumptions documented separately. |
+| A17 | **Share counts**: cover-page shares are dated differently from the balance sheet; dual share classes | Per-share value | Diluted weighted shares for EPS; treasury-stock method for valuation; per-class handling when classes have different economics. |
+| A18 | **Units and scale.** XBRL values are in units (not thousands); occasional scaling errors (×1000) | Silent magnitude errors | Unit field kept; check for jumps of 1000×; golden-value reconciliation. |
+| A19 | **Amended filings (10-K/A)** | Vintage choice | Amendments are vintages; filed date decides. |
+| A20 | **Canadian issuers**: 40-F filers report in US GAAP or IFRS (`ifrs-full` taxonomy), often in CAD; quarterly results on 6-K usually lack XBRL | Coverage and comparability | Canadian case studies only where annual XBRL is complete; currency stored per fact; no FX conversion of history without stating the rate source. |
+| A21 | **Company extension elements are absent from companyfacts.** Observed on HSY: the FY2020 and FY2021 cash-flow statements carry a "cash classified as held for sale" line ((11,434) and +11,434 thousand) under a company tag, so a companyfacts-only roll-forward shows ±11.4m residuals | Reconciliations built only on standard tags can fail, or be "fixed" with a false plug | Split residuals into statement-internal and balance-sheet parts (the probe does this). Recover the missing line from the instance document, or record it as a cited override. The M1 QA check must include this line and test both years (D-012). |
+| A22 | **Narrative numbers in filings can be wrong.** Observed: the HSY FY2025 10-K says "$1.875 million of available capacity" for a $1.875 billion facility | Text extraction can import a 1,000× error | Never take a figure from narrative text without a cross-check against the statements, notes or exhibits. Log contradictions in `docs/ERRORS.md` (E-001). |
+| A23 | **Tag switches can change definitions.** Observed: HSY's current debt switches between `LongTermDebtCurrent` and `ShortTermBorrowings`, long-term debt between `LongTermDebtNoncurrent` and `LongTermDebtAndCapitalLeaseObligations` (which includes finance leases); FX-effect tags switch among three variants in HSY, CHD and RSG data | "First available tag" mapping silently changes what a line means | Concept map entries state what each tag includes. Debt is built from components (current maturities + short-term borrowings + commercial paper + long-term portion, finance leases separate). Tags are resolved per filing, never fixed across years. |
+| A24 | **Financial covenant summaries differ from contract definitions.** Observed: the HSY 8-K summarises its covenant as pre-tax income to interest, but the agreement's numerator adds back net interest, income tax and non-recurring non-cash charges | Headroom computed from the summary is wrong | Covenants are reconstructed only from the executed agreement's definitions (G3). |

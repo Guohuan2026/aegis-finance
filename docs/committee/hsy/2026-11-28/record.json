@@ -1,0 +1,119 @@
+{
+  "cik": 47111,
+  "issuer": "The Hershey Company",
+  "cutoff": "2026-11-28",
+  "decision": {
+    "outcome": "approve_with_conditions",
+    "text": "Hold the simulated bond exposure the pinned generator gives Hershey, as a standalone hold case outside the M4 book, on the three conditions below. Simulated, not a real position, a rating or advice.",
+    "conditions": [
+      {
+        "text": "The approval covers only the simulated bond holding the pinned note shows: no larger funded face, no undrawn commitment and no maturity extension without a new committee decision.",
+        "test": "`aegis portfolio hold --cik 47111 --as-of 2026-11-28`",
+        "pass": "The bond holding shows funded {{exposure.bd_funded}} $m, undrawn {{exposure.bd_undrawn}} $m and the {{exposure.bd_bucket}} bucket, and no term loan or revolver is held.",
+        "answers": [
+          "hold-limit"
+        ]
+      },
+      {
+        "text": "Re-run the covenant test and the liquidity ladder once the first annual report after the cutoff is in the store and its quarter end approved; if either falls short, the hold goes back to the committee.",
+        "test": "`aegis credit ltm --cik 47111 --as-of 2027-03-31` and `aegis credit ladder --cik 47111 --as-of 2027-03-31`, on a store that holds that report",
+        "pass": "The covenant ratio is at least the base case's tightest window, {{memo.c_ratio}}, and the undrawn revolver at least the principal due in {{memo.bucket2_label}}, {{memo.bucket2}} $m.",
+        "answers": [
+          "co-retest"
+        ]
+      },
+      {
+        "text": "While the bond is outstanding, the committee reviews the hold before the downside's first funding gap, {{memo.down_gap_at}}; the hold continues only if a refreshed liquidity schedule shows no uncovered payment through the end of the holding's maturity bucket, from documented funding sources.",
+        "test": "`aegis liquidity quarterly --cik 47111 --as-of 2028-01-31`, on a store and a verified base run refreshed to that date",
+        "pass": "The refreshed schedule shows no funding gap through the end of the {{exposure.bd_bucket}} bucket, every payment met from cash, the undrawn revolver or other documented funding.",
+        "answers": [
+          "liquidity-review"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "memo",
+      "folder": "docs/deliverables/hsy/2026-11-28/credit_memo",
+      "manifest_sha256": "38fc718fcd4c611f054e9ed13b90c8c37309cf315ac4ce9041c3c199ee2d7c9e"
+    },
+    {
+      "name": "valuation",
+      "folder": "docs/deliverables/hsy/2026-11-28/valuation_report",
+      "manifest_sha256": "4c42aa9fb5030aba6d79543c92ff9cf62f73b9da7cf22a007ecb5e0fe844699b"
+    },
+    {
+      "name": "stress",
+      "folder": "docs/deliverables/hsy/2026-11-28/stress_demo",
+      "manifest_sha256": "22ce410af28c73f9da6448d5f242e4d4a4b74c81f87a8bc055d6cb0cc2399f96"
+    },
+    {
+      "name": "exposure",
+      "folder": "docs/deliverables/hsy/2026-11-28/exposure_note",
+      "manifest_sha256": "6097999b2a9958d4c1a9ba14c46300093235665ea4ad6c13c264214fc45c2182"
+    }
+  ],
+  "roles": [
+    {
+      "role": "credit_officer",
+      "author": "Claude",
+      "stance": "support_with_conditions",
+      "conditions": [
+        {
+          "id": "co-retest",
+          "text": "Re-test the covenant and the liquidity ladder at the first annual report after the cutoff; the hold goes back to the committee if the covenant ratio is below the base case's tightest window, {{memo.c_ratio}}, or the undrawn revolver below the principal due in {{memo.bucket2_label}}, {{memo.bucket2}} $m.",
+          "met": true
+        }
+      ],
+      "sha256": "0790651a858a6f19280cd9157dfa6491277de59b81d136a6896782da8638e77a"
+    },
+    {
+      "role": "equity_analyst",
+      "author": "Claude",
+      "stance": "support",
+      "conditions": [],
+      "sha256": "9e7065284ca0eeeb18a39b0f7a770928a331b9033ec6d88cdc29831c7dc72bce"
+    },
+    {
+      "role": "treasury",
+      "author": "Claude",
+      "stance": "support",
+      "conditions": [],
+      "sha256": "0f643633b750037b98fb723d117bae2f4795ef5f991f97bbcd8dfe9d303cd87f"
+    },
+    {
+      "role": "validator",
+      "author": "Codex",
+      "stance": "support_with_conditions",
+      "conditions": [
+        {
+          "id": "hold-limit",
+          "text": "Limit the simulated position to the existing bond with funded face capped at USD {{exposure.bd_funded}} million, no undrawn commitment and no maturity extension.",
+          "met": true
+        },
+        {
+          "id": "liquidity-review",
+          "text": "If the bond remains outstanding, require committee review before the first downside gap in the memo and permit continuation only if a refreshed schedule shows no uncovered payment through the end of the maturity bucket using documented funding sources.",
+          "met": true
+        }
+      ],
+      "sha256": "293976661f531e12f142f4af303aee29280367d3f77ee96832e0eab308cfdcf8"
+    }
+  ],
+  "dissent": [],
+  "stamp": {
+    "version": 1,
+    "built": "2026-12-17",
+    "basis": [
+      "as_of:2026-11-27",
+      "as_of:2026-11-28",
+      "simulated, no filing"
+    ],
+    "as_of": "2026-11-28",
+    "source_cutoffs": [
+      "2026-11-27",
+      "2026-11-28"
+    ]
+  }
+}

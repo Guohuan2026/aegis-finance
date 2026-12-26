@@ -1,0 +1,12 @@
+{
+  "files": {
+    "hqm_24_28.xls": {
+      "bytes": 73216,
+      "license_class": "us_government_work",
+      "retrieved_at": "2026-12-23T23:44:20+00:00",
+      "sha256": "f7fefaab28ec2ac60c675eee748ecc9de8df7085424ee0601b1d9b72de16415a",
+      "source": "ust.hqm",
+      "url": "https://home.treasury.gov/system/files/226/hqm_24_28.xls"
+    }
+  }
+}

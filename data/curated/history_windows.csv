@@ -1,0 +1,2 @@
+cik,first_fiscal_year,last_fiscal_year,approved_in,source_ref
+47111,2019,2025,"G1, passed 2026-11-28 (D-031)","docs/GATES.md, G1: 84/84 accounting checks pass for FY2019-FY2025 on as_first_reported and on latest (aegis build --from-year 2019), and the golden files cover FY2021-FY2025"

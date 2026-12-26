@@ -1,0 +1,17 @@
+# Universe pool block 1: older submissions pages needed before a candidate may be excluded.
+# Written by `aegis universe pool` (M4 increment 3; D-131, D-132). `aegis ingest` refuses it until Guohuan
+# approves these companies in data/curated/universe_pool.csv. The SEC User-Agent is read from SEC_USER_AGENT
+# at run time and never written to disk.
+
+raw_root = "data/raw"
+manifest_root = "data/manifests"
+
+[[sec.company]]
+cik = 732712
+ticker = "CIK732712"  # VERIZON COMMUNICATIONS INC
+submission_pages = ["CIK0000732712-submissions-001.json", "CIK0000732712-submissions-002.json", "CIK0000732712-submissions-003.json", "CIK0000732712-submissions-004.json", "CIK0000732712-submissions-005.json"]
+
+[[sec.company]]
+cik = 1326801
+ticker = "CIK1326801"  # META PLATFORMS, INC.
+submission_pages = ["CIK0001326801-submissions-001.json", "CIK0001326801-submissions-002.json"]

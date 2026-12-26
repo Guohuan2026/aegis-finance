@@ -1,0 +1,18 @@
+candidate,cik,accessions,measure,concepts,use,reason
+C1,1050915,0001050915-26-000006 0001050915-25-000005,depreciation_and_amortization,us-gaap:Depreciation + us-gaap:AmortizationOfIntangibleAssets,direct,"Quanta: the only two D&A lines in operating cash flow, no total (summed)"
+C3,104169,0000104169-26-000055 0000104169-25-000021,depreciation_and_amortization,us-gaap:DepreciationAmortizationAndAccretionNet,direct,Walmart: the line is captioned depreciation and amortization
+C4,1652044,0001652044-26-000018 0001652044-25-000014,depreciation_and_amortization,us-gaap:Depreciation,descriptive,"Alphabet: depreciation only, narrower than D&A"
+C5,105634,0000105634-26-000025 0000105634-25-000015,capex,us-gaap:PaymentsToAcquireProductiveAssets,direct,"EMCOR: the line is captioned purchases of property, plant and equipment"
+C5,93410,0000093410-26-000078 0000093410-25-000009,capex,us-gaap:PaymentsToAcquireProductiveAssets,descriptive,"Chevron: productive assets, broader than PP&E"
+C5,15615,0000015615-26-000020 0000015615-25-000021,capex,us-gaap:PaymentsToAcquireProductiveAssets,descriptive,"MasTec: productive assets, broader than PP&E"
+C6,927653,0000927653-26-000069 0000927653-25-000036,receivables,us-gaap:ReceivablesNetCurrent,descriptive,"McKesson: receivables including non-trade, broader"
+C6,909832,0000909832-26-000093 0000909832-25-000101,receivables,us-gaap:ReceivablesNetCurrent,descriptive,"Costco: receivables including non-trade, broader"
+C6,104169,0000104169-26-000055 0000104169-25-000021,receivables,us-gaap:ReceivablesNetCurrent,descriptive,"Walmart: receivables including non-trade, broader"
+C6,52988,0001628280-26-075495 0001628280-25-053316,receivables,us-gaap:ReceivablesNetCurrent,descriptive,"Jacobs: receivables and contract assets, broader"
+C7,52988,0001628280-26-075495 0001628280-25-053316,revenue,us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax,direct,Jacobs: the line is captioned revenues
+C8,105634,0000105634-26-000025 0000105634-25-000015,inventory,us-gaap:InventoryWorkInProcessAndRawMaterialsNetOfReserves,direct,EMCOR: the balance sheet's inventories line
+C9,882184,0000882184-26-000157 0000882184-25-000081,inventory,us-gaap:InventoryRealEstate,direct,D.R. Horton: the homebuilder's inventory total
+C10,797468,0001628280-26-009059 0000797468-25-000029,dividends,us-gaap:PaymentsOfOrdinaryDividends,direct,Occidental: cash dividends paid on common and preferred stock (all classes)
+C11,93410,0000093410-26-000078 0000093410-25-000009,cash,cvx:CashAndCashEquivalentsExcludingTimeDeposits,direct,Chevron: the balance sheet's cash and cash equivalents line
+C14,882184,0000882184-26-000157 0000882184-25-000081,long_term_debt_noncurrent,us-gaap:NotesPayable,descriptive,"D.R. Horton: total notes payable on an unclassified balance sheet, includes current"
+C14,93410,0000093410-26-000078 0000093410-25-000009,long_term_debt_noncurrent,us-gaap:LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities,descriptive,Chevron: long-term debt including current maturities

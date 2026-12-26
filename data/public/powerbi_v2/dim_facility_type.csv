@@ -1,0 +1,4 @@
+facility_type,funded_definition,simulated,label
+bond,funded = face held; no undrawn amount,true,"SIMULATED exposures: not real positions, not a loss estimate"
+revolver,funded = drawn; undrawn = commitment - drawn,true,"SIMULATED exposures: not real positions, not a loss estimate"
+term_loan,funded = principal; no undrawn amount,true,"SIMULATED exposures: not real positions, not a loss estimate"

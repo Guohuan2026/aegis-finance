@@ -1,0 +1,12 @@
+{
+  "files": {
+    "FRB_h15_xml.zip": {
+      "bytes": 4256359,
+      "license_class": "public_domain",
+      "retrieved_at": "2026-12-23T23:44:20+00:00",
+      "sha256": "bf36784842d2273dc181726a4c51d7d55ca21dd4ffbc8f3e374e90a8c994faf2",
+      "source": "frb.h15",
+      "url": "https://www.federalreserve.gov/releases/h15/data/FRB_h15_xml.zip"
+    }
+  }
+}

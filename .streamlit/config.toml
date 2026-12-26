@@ -1,0 +1,19 @@
+# The Aegis app page (D-173): read-only and local. No usage statistics leave this Mac, the server listens on this
+# Mac only, it never opens a browser by itself, and the toolbar offers no Deploy button.
+[browser]
+gatherUsageStats = false
+
+[server]
+headless = true
+address = "localhost"
+
+[client]
+toolbarMode = "minimal"
+
+# The chart colours, in the order in which a chart names its lines: told apart by readers who do not see red and
+# green alike, and chosen for each background (D-240).
+[theme.light]
+chartCategoricalColors = ["#257de0", "#f47230"]
+
+[theme.dark]
+chartCategoricalColors = ["#338ced", "#e76624"]

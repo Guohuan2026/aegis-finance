@@ -1,0 +1,30 @@
+# Simulated credit exposures (M4 increment 6; D-165, Codex YYY). SIMULATED: not real positions.
+# Amounts are drawn independently of any filing (YYY2 B). Pinned by SHA-256 in aegis.portfolio.exposures:
+# any edit is refused until a new decision approves it.
+
+[generator]
+algorithm = "sha256-uniform-v1"  # u = first 8 bytes of SHA-256("algorithm|seed|cik|facility|field") / 2**64
+seed = 20261216
+currency = "USD"
+rounding = 100000                # amounts rounded down to USD 0.1m
+fallback = "revolver"            # an issuer with no facility drawn gets this one, so every issuer has exposure
+
+[facilities.term_loan]
+probability = 0.6
+amount_min = 25000000
+amount_max = 250000000
+
+[facilities.revolver]
+probability = 0.7
+amount_min = 50000000            # the commitment
+amount_max = 400000000
+utilization_min = 0.0            # drawn = commitment x utilization, so 0 <= drawn <= commitment
+utilization_max = 0.6
+
+[facilities.bond]
+probability = 0.5
+amount_min = 10000000            # face held
+amount_max = 150000000
+
+[maturity]
+buckets = ["0-1y", "1-3y", "3-5y", "5-10y"]

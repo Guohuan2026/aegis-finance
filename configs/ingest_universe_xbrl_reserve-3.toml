@@ -1,0 +1,118 @@
+# Universe 10-K XBRL download plan, reserve 3 (M4 slice 3d; D-131, D-136): for each issuer of this
+# release of data/curated/universe_ranked.csv, the 10-Ks of its latest three fiscal years usable by the
+# 2026-11-28 cutoff, one -xbrl.zip per filing. Written by `aegis universe xbrl-plan`. `aegis ingest` admits
+# only companies Guohuan approved in data/curated/universe_pool.csv. The SEC User-Agent is read from
+# SEC_USER_AGENT at run time and never written to disk.
+
+raw_root = "data/raw"
+manifest_root = "data/manifests"
+
+[[sec.company]]  # 51. NVIDIA CORP
+cik = 1045810
+ticker = "CIK1045810"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-xbrl.zip",  # FY ending 2026-01-25, filed 2026-02-25
+    "Archives/edgar/data/1045810/000104581025000023/0001045810-25-000023-xbrl.zip",  # FY ending 2025-01-26, filed 2025-02-26
+    "Archives/edgar/data/1045810/000104581024000029/0001045810-24-000029-xbrl.zip",  # FY ending 2024-01-28, filed 2024-02-21
+]
+
+[[sec.company]]  # 52. DELTA AIR LINES, INC.
+cik = 27904
+ticker = "CIK27904"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/27904/000002790426000013/0000027904-26-000013-xbrl.zip",  # FY ending 2025-12-31, filed 2026-02-11
+    "Archives/edgar/data/27904/000002790425000004/0000027904-25-000004-xbrl.zip",  # FY ending 2024-12-31, filed 2025-02-11
+    "Archives/edgar/data/27904/000002790424000003/0000027904-24-000003-xbrl.zip",  # FY ending 2023-12-31, filed 2024-02-12
+]
+
+[[sec.company]]  # 53. NETFLIX INC
+cik = 1065280
+ticker = "CIK1065280"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/1065280/000106528026000034/0001065280-26-000034-xbrl.zip",  # FY ending 2025-12-31, filed 2026-01-23
+    "Archives/edgar/data/1065280/000106528025000044/0001065280-25-000044-xbrl.zip",  # FY ending 2024-12-31, filed 2025-01-27
+    "Archives/edgar/data/1065280/000106528024000030/0001065280-24-000030-xbrl.zip",  # FY ending 2023-12-31, filed 2024-01-26
+]
+
+[[sec.company]]  # 54. DEVON ENERGY CORP/DE
+cik = 1090012
+ticker = "CIK1090012"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/1090012/000119312526056485/0001193125-26-056485-xbrl.zip",  # FY ending 2025-12-31, filed 2026-02-18
+    "Archives/edgar/data/1090012/000095017025022844/0000950170-25-022844-xbrl.zip",  # FY ending 2024-12-31, filed 2025-02-19
+    "Archives/edgar/data/1090012/000095017024021781/0000950170-24-021781-xbrl.zip",  # FY ending 2023-12-31, filed 2024-02-28
+]
+
+[[sec.company]]  # 55. JACOBS SOLUTIONS INC.
+cik = 52988
+ticker = "CIK52988"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/52988/000162828026075495/0001628280-26-075495-xbrl.zip",  # FY ending 2026-10-02, filed 2026-11-23
+    "Archives/edgar/data/52988/000162828025053316/0001628280-25-053316-xbrl.zip",  # FY ending 2025-09-26, filed 2025-11-20
+    "Archives/edgar/data/52988/000005298824000065/0000052988-24-000065-xbrl.zip",  # FY ending 2024-09-27, filed 2024-11-25
+]
+
+[[sec.company]]  # 56. VERANO HOLDINGS CORP.
+cik = 1848416
+ticker = "CIK1848416"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/1848416/000162828026017011/0001628280-26-017011-xbrl.zip",  # FY ending 2025-12-31, filed 2026-03-12
+    "Archives/edgar/data/1848416/000162828025008390/0001628280-25-008390-xbrl.zip",  # FY ending 2024-12-31, filed 2025-02-27
+    "Archives/edgar/data/1848416/000162828024011506/0001628280-24-011506-xbrl.zip",  # FY ending 2023-12-31, filed 2024-03-15
+]
+
+[[sec.company]]  # 57. KROGER CO
+cik = 56873
+ticker = "CIK56873"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/56873/000110465926037723/0001104659-26-037723-xbrl.zip",  # FY ending 2026-01-31, filed 2026-03-31
+    "Archives/edgar/data/56873/000155837025004267/0001558370-25-004267-xbrl.zip",  # FY ending 2025-02-01, filed 2025-04-01
+    "Archives/edgar/data/56873/000155837024004603/0001558370-24-004603-xbrl.zip",  # FY ending 2024-02-03, filed 2024-04-02
+]
+
+[[sec.company]]  # 58. VALERO ENERGY CORP/TX
+cik = 1035002
+ticker = "CIK1035002"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/1035002/000162828026011499/0001628280-26-011499-xbrl.zip",  # FY ending 2025-12-31, filed 2026-02-25
+    "Archives/edgar/data/1035002/000103500225000005/0001035002-25-000005-xbrl.zip",  # FY ending 2024-12-31, filed 2025-02-26
+    "Archives/edgar/data/1035002/000103500224000007/0001035002-24-000007-xbrl.zip",  # FY ending 2023-12-31, filed 2024-02-22
+]
+
+[[sec.company]]  # 59. UNITED AIRLINES HOLDINGS, INC.
+cik = 100517
+ticker = "CIK100517"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/100517/000010051726000023/0000100517-26-000023-xbrl.zip",  # FY ending 2025-12-31, filed 2026-02-12
+    "Archives/edgar/data/100517/000010051725000046/0000100517-25-000046-xbrl.zip",  # FY ending 2024-12-31, filed 2025-02-27
+    "Archives/edgar/data/100517/000010051724000027/0000100517-24-000027-xbrl.zip",  # FY ending 2023-12-31, filed 2024-02-29
+]
+
+[[sec.company]]  # 60. VISA INC.
+cik = 1403161
+ticker = "CIK1403161"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/1403161/000140316126000134/0001403161-26-000134-xbrl.zip",  # FY ending 2026-09-30, filed 2026-11-05
+    "Archives/edgar/data/1403161/000140316125000089/0001403161-25-000089-xbrl.zip",  # FY ending 2025-09-30, filed 2025-11-06
+    "Archives/edgar/data/1403161/000140316124000058/0001403161-24-000058-xbrl.zip",  # FY ending 2024-09-30, filed 2024-11-13
+]

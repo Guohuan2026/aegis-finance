@@ -1,0 +1,131 @@
+# Download plan for `aegis ingest` (DECISIONS D-029). Run `aegis ingest --config configs/ingest.toml --dry-run`
+# to see every URL and target folder without making a request.
+#
+# No secrets or contact details belong here: the SEC User-Agent is read from the SEC_USER_AGENT
+# environment variable at run time and never written to disk. The other sources need no key, and their
+# requests send a generic User-Agent with no personal data.
+
+raw_root = "data/raw"            # immutable snapshots, git-ignored
+manifest_root = "data/manifests" # committed copies of each snapshot's MANIFEST.json (hashes, URLs, times)
+
+# ---- SEC EDGAR -------------------------------------------------------------------------------
+# One group (folder) per company: companyfacts, submissions and the filing documents read by the
+# curated tables (golden statements, debt, share counts, perimeter quotes). Paths are under
+# https://www.sec.gov/.
+
+[[sec.company]]
+cik = 47111
+ticker = "HSY"
+companyfacts = true
+submissions = true
+documents = [
+    "Archives/edgar/data/47111/000004711120000007/FilingSummary.xml",
+    "Archives/edgar/data/47111/000004711120000007/R2.htm",
+    "Archives/edgar/data/47111/000004711121000007/FilingSummary.xml",
+    "Archives/edgar/data/47111/000004711121000007/R2.htm",
+    "Archives/edgar/data/47111/000004711121000007/R6.htm",
+    "Archives/edgar/data/47111/000004711121000007/hsy-20201231.htm",
+    "Archives/edgar/data/47111/000004711121000007/index.json",
+    "Archives/edgar/data/47111/000004711122000017/FilingSummary.xml",
+    "Archives/edgar/data/47111/000004711122000017/R3.htm",
+    "Archives/edgar/data/47111/000004711122000017/R7.htm",
+    "Archives/edgar/data/47111/000004711122000017/hsy-20211231.htm",
+    "Archives/edgar/data/47111/000004711123000012/FilingSummary.xml",
+    "Archives/edgar/data/47111/000004711123000012/R3.htm",
+    "Archives/edgar/data/47111/000004711123000012/R7.htm",
+    "Archives/edgar/data/47111/000004711123000012/hsy-20221231.htm",
+    "Archives/edgar/data/47111/000004711124000009/FilingSummary.xml",
+    "Archives/edgar/data/47111/000004711124000009/R3.htm",
+    "Archives/edgar/data/47111/000004711124000009/R7.htm",
+    "Archives/edgar/data/47111/000004711124000009/hsy-20231231.htm",
+    "Archives/edgar/data/47111/000004711125000014/FilingSummary.xml",
+    "Archives/edgar/data/47111/000004711125000014/R3.htm",
+    "Archives/edgar/data/47111/000004711125000014/hsy-20241231.htm",
+    "Archives/edgar/data/47111/000004711125000119/hsy-20250818.htm",
+    "Archives/edgar/data/47111/000162828025045714/exhibit101-creditagreement.htm",
+    "Archives/edgar/data/47111/000162828025045714/hsy-20251021.htm",
+    "Archives/edgar/data/47111/000162828025045714/index.json",
+    "Archives/edgar/data/47111/000162828026008586/hsy-20251231.htm",
+    "Archives/edgar/data/47111/000162828026008586/index.json",
+    "Archives/edgar/data/47111/000162828026028682/hsy-20260329.htm",
+    "Archives/edgar/data/47111/000162828026028682/index.json",
+    "Archives/edgar/data/47111/000162828026050900/hsy-20260628.htm",
+    "Archives/edgar/data/47111/000162828026050900/index.json",
+    "Archives/edgar/data/47111/000162828026068136/hsy-20260927.htm",
+    "Archives/edgar/data/47111/000162828026068136/hsy_20260927exhibit101.htm",
+    "Archives/edgar/data/47111/000162828026068136/index.json",
+]
+
+# ---- Bank of Canada Valet API (no key) ---------------------------------------------------------
+# Terms: https://www.bankofcanada.ca/terms/ (attribution "Source: Bank of Canada", note any changes,
+# no implied endorsement, do not circumvent request limits). This list is also the allowlist that
+# `aegis build --boc` enforces on load. One request per series.
+
+[boc]
+start_date = "2019-01-01"
+
+[[boc.series]]
+id = "V39079"
+role = "policy_rate"      # Target for the overnight rate (business daily)
+
+[[boc.series]]
+id = "BD.CDN.2YR.DQ.YLD"
+role = "goc_benchmark_2y" # a benchmark bond's yield, not a fitted zero curve
+
+[[boc.series]]
+id = "BD.CDN.5YR.DQ.YLD"
+role = "goc_benchmark_5y"
+
+[[boc.series]]
+id = "BD.CDN.10YR.DQ.YLD"
+role = "goc_benchmark_10y"
+
+[[boc.series]]
+id = "FXUSDCAD"
+role = "usd_cad"          # indicative daily average (LSEG-sourced), not for trading
+
+# ---- Federal Reserve Board, H.15 Selected Interest Rates (no key) --------------------------------
+# Terms: https://www.federalreserve.gov/disclaimer.htm (public domain unless otherwise indicated; cite the
+# Board as the source). One file holds every H.15 series with its whole history. `id` is this project's name
+# for a series, unchanged since D-030 because approved assumption sets and reports use it; `name` is the
+# Board's own, and `title` its short description, which must match the file's. Only these series, from start_date, are loaded by `aegis build --frb` (D-236).
+
+[frb]
+start_date = "2019-01-01"
+
+[[frb.series]]
+id = "DGS2"
+name = "RIFLGFCY02_N.B"
+title = "2-year Treasury constant maturity"
+role = "ust_cmt_2y"             # Treasury constant-maturity yield, business daily
+
+[[frb.series]]
+id = "DGS5"
+name = "RIFLGFCY05_N.B"
+title = "5-year Treasury constant maturity"
+role = "ust_cmt_5y"
+
+[[frb.series]]
+id = "DGS10"
+name = "RIFLGFCY10_N.B"
+title = "10-year Treasury constant maturity"
+role = "ust_cmt_10y"
+
+[[frb.series]]
+id = "DFF"
+name = "RIFSPFF_N.D"
+title = "Federal funds"
+role = "fed_funds_effective"    # effective federal funds rate, every calendar day; not the target range
+
+# ---- US Treasury, HQM corporate bond yield curve (no key) ----------------------------------------
+# Page: https://home.treasury.gov/data/treasury-coupon-issues-and-corporate-bond-yield-curve/corporate-bond-yield-curve
+# It states no reuse terms; the rates are a work of the US government (D-236). One file per five years, of
+# monthly average spot rates by maturity. Only these maturities are loaded by `aegis build --ust`.
+
+[ust]
+files = ["hqm_24_28.xls"]       # 2024-2028
+
+[[ust.series]]
+id = "HQMCB10YR"
+maturity = 10.0
+role = "hqm_corporate_spot_10y" # a benchmark for high-grade corporate yields, not HSY's cost of debt

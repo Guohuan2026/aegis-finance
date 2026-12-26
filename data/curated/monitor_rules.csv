@@ -1,0 +1,8 @@
+signal,dimension,anchor,test,threshold,unit,inputs,clears_when,meaning
+S1,leverage,no,increase_at_least,0.5,x,leverage:ratio@latest; leverage:ratio@prior,both years measured and comparable and the rise is below the threshold,Net debt / EBITDA up by at least 0.5x from the prior fiscal year
+S2,profitability,yes,at_most,0,USD,leverage:ebitda@latest,EBITDA measured and above zero,EBITDA of zero or less in the latest fiscal year
+S3,debt_service,no,below_either,3.0; 2.0,x,rates:cover_base@latest; rates:cover_+300bp@latest,both covers measured and neither is below its threshold,Interest cover below 3.0x or below 2.0x after a +300bp shock
+S4,funding,yes,need_above_cash,0,USD,funding:need_after_dividends@latest; funding:usable_cash@latest,need measured and either no need or usable cash covers it,Twelve-month funding need after dividends larger than usable cash
+S5,funding,no,below,0,USD,leverage:fcf_less_dividends@latest,free cash flow less dividends measured and not negative,Free cash flow less dividends negative in the latest fiscal year
+S6,working_capital,no,increase_at_least,15,days,funding:ccc@latest; funding:ccc@prior,both years measured and comparable and the rise is below the threshold,Cash conversion cycle up by at least 15 days from the prior fiscal year
+S7,profitability,no,decrease_at_least,0.10,fraction,fx:revenue@latest; fx:revenue@prior,both years measured and comparable and the fall is below the threshold,Revenue down by at least 10% from the prior fiscal year

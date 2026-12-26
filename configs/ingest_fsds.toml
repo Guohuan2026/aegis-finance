@@ -1,0 +1,13 @@
+# Download plan for the universe's preliminary ranking (M4 increment 3; D-131, D-132 HHH6): SEC's Financial
+# Statement Data Sets, the as-filed statement data of every 10-K and 10-Q, one zip per calendar quarter. Fiscal
+# years ending in 2025 were reported in 10-Ks filed from 2025q1; 2026q3 (to 2026-09-30) is the latest quarter SEC
+# has published, so 10-Ks filed 2026-10-01 to the 2026-11-27 cutoff are not in the ranking (L114). 7 requests to
+# www.sec.gov, about 583 MB. Run `aegis ingest --config configs/ingest_fsds.toml --source sec --dry-run` to see them.
+#
+# The SEC User-Agent is read from SEC_USER_AGENT at run time and never written to disk.
+
+raw_root = "data/raw"
+manifest_root = "data/manifests"
+
+[sec]
+fsds = ["2025q1", "2025q2", "2025q3", "2025q4", "2026q1", "2026q2", "2026q3"]

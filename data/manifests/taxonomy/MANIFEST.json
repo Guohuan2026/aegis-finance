@@ -1,0 +1,560 @@
+{
+  "files": {
+    "http/www.w3.org/2001/xml.xsd": {
+      "bytes": 8836,
+      "sha256": "61960fb3131e38022caad5360e2f33a3382578ab3c80cd58bd74320ede61b20c"
+    },
+    "http/www.xbrl.org/2003/xbrl-instance-2003-12-31.xsd": {
+      "bytes": 23637,
+      "sha256": "5dbad94cecf42918b976449a8e1cb800d57e96442a9d0f5c00ca77e4da831827"
+    },
+    "http/www.xbrl.org/2003/xbrl-linkbase-2003-12-31.xsd": {
+      "bytes": 16088,
+      "sha256": "f906cd30bc47a81bd1c97e24447f4917b21eb3d8a8b4fc520129ce2534ac5bca"
+    },
+    "http/www.xbrl.org/2003/xl-2003-12-31.xsd": {
+      "bytes": 8734,
+      "sha256": "e28b0965d34f4879833b433a62d0d1e86e8b1f22e6b7642bab861983f5bb5818"
+    },
+    "http/www.xbrl.org/2003/xlink-2003-12-31.xsd": {
+      "bytes": 3350,
+      "sha256": "5ffa8cb747ccd11e0d6420cf5668b60e3b7a64e20915d0e1774e5559d3343971"
+    },
+    "http/www.xbrl.org/2005/xbrldt-2005.xsd": {
+      "bytes": 3929,
+      "sha256": "caf850f08d74c087c7946e6ea6d9fb5c0e9f8edf63bf639ccb9143e77e3390c7"
+    },
+    "http/www.xbrl.org/2006/ref-2006-02-27.xsd": {
+      "bytes": 6544,
+      "sha256": "fae0144a41edf741c3b74c866988f64d24714dba4ca822258dea8b490b7904b7"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xbrl/xbrl-instance-2003-12-31-ixmod.xsd": {
+      "bytes": 24007,
+      "sha256": "a94f3708860ea83fd0fc3a44e65c48241a9251ea7f8bed3e0100dbd992d536d5"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xbrl/xbrl-linkbase-2003-12-31-ixmod.xsd": {
+      "bytes": 15818,
+      "sha256": "53bea9d338f3d7358ea75463276a64398bb10ba81180aab2c781fbdf04c30f9b"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xbrl/xl-2003-12-31.xsd": {
+      "bytes": 8449,
+      "sha256": "aee30730060a3d33ff3b24cd0018fb4034efc75f4b3626d27f6d2a9ca6280e51"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xbrl/xlink-2003-12-31.xsd": {
+      "bytes": 3217,
+      "sha256": "42055541d925fa21b0e10c6f68d5c40d06b7490b24415b59d0dc7ded02e68f88"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xhtml-inlinexbrl-1_1-definitions.xsd": {
+      "bytes": 10365,
+      "sha256": "f4d41d3ab1ae0f820d24b2a3a50e0b9c9dc540211c66e02b4f9e60909b148684"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xhtml-inlinexbrl-1_1-model.xsd": {
+      "bytes": 20673,
+      "sha256": "9798e606dd2f118a3e0ca3dcbf27206d1c7617a4b2189b3fd2031fa943f8cb5f"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xhtml-inlinexbrl-1_1-modules.xsd": {
+      "bytes": 19996,
+      "sha256": "d250483fffd79739717cdcd34c0761455c22cb56af21dfd154b722e9b99585fc"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xhtml-inlinexbrl-1_1.xsd": {
+      "bytes": 1331,
+      "sha256": "ca3b7697e99f92b7f3d22b36fbe57c9bb4ffe7250eaf064a4111d07131077884"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xhtml/xhtml-attribs-1.xsd": {
+      "bytes": 3090,
+      "sha256": "3735757aecf3eccc8c4b98ce429d554bd653553c9c6cfb2d67c95c2cb0cf5787"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xhtml/xhtml-base-1.xsd": {
+      "bytes": 1370,
+      "sha256": "683aa6226a81d68306798ca0fbc2a39657de380da0bdf13a89c96e5cb2ab6f55"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xhtml/xhtml-bdo-1.xsd": {
+      "bytes": 3122,
+      "sha256": "49d12ea7ab2501e0e6673259b47d3759b1ab9d4eebbb8bbbdaccd2a68d17efe3"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xhtml/xhtml-blkphras-1.xsd": {
+      "bytes": 6548,
+      "sha256": "3232ba73e8b921f12ea817fb95d9dcf5188ee8144ea91fd70487dbd19d26b3c5"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xhtml/xhtml-blkpres-1.xsd": {
+      "bytes": 1383,
+      "sha256": "6d528719fcb31b10371acc529edfdd2baa636e468463b17cd4f38ea91ff63235"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xhtml/xhtml-blkstruct-1.xsd": {
+      "bytes": 1783,
+      "sha256": "c413a3840cb68e8050eb185c9301eb49790db14e6c8e0f7b4a888fb70252c74b"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xhtml/xhtml-csismap-1.xsd": {
+      "bytes": 4005,
+      "sha256": "160a5e0e9ae1b87016df7b313ce70dfce2684560c3dbb357ff89d1cc78921933"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xhtml/xhtml-datatypes-1.xsd": {
+      "bytes": 4878,
+      "sha256": "d7482741ea338080791e5392c55438c15f5221fea7440063ed17bfee2e76064d"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xhtml/xhtml-edit-1.xsd": {
+      "bytes": 1544,
+      "sha256": "8093b0bd9789b5e551c652d554fe7f50784ce301fbb8103cd55f5d68ce03187c"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xhtml/xhtml-events-1.xsd": {
+      "bytes": 5372,
+      "sha256": "932995924a652991653a80edbc51edba5f2ecdf0754a504aacc0ac351e0743a2"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xhtml/xhtml-form-1.xsd": {
+      "bytes": 13733,
+      "sha256": "2966201caa2ca4b1dc1d53be14cdfd2f098c0922f67e64f00568e10b67059fbd"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xhtml/xhtml-framework-1.xsd": {
+      "bytes": 2557,
+      "sha256": "f534abb42c167e3486a322cc316d7531b92282317d3f975304e5ed312284f812"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xhtml/xhtml-hypertext-1.xsd": {
+      "bytes": 2011,
+      "sha256": "b24be88fe6bbe670fa026c4dbce152b2c2b6aa7f09bc9ab29af8ee9d734e1322"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xhtml/xhtml-image-1.xsd": {
+      "bytes": 1778,
+      "sha256": "8a95326b41b4140580ceb778a63f7d7879dc56b028eda63e7b3a218febfe7bc1"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xhtml/xhtml-inlphras-1.xsd": {
+      "bytes": 6623,
+      "sha256": "e4099a98a23e866dadf036315b15d4683c64fc98d7d21a90a7581985ff205ca5"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xhtml/xhtml-inlpres-1.xsd": {
+      "bytes": 1562,
+      "sha256": "f4fd643750dd51e4f4e0452cbd9abb747443654ee974d133896fb64acc96adf3"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xhtml/xhtml-inlstruct-1.xsd": {
+      "bytes": 1929,
+      "sha256": "36c22a2632806f18f41f836040687b189ccd3918d7b4648ea1e84a5acddb74ad"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xhtml/xhtml-inlstyle-1.xsd": {
+      "bytes": 1036,
+      "sha256": "d173db1e855a369570994a57f2ddde6f5985333d8bf9f950b7342ba7de112e6f"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xhtml/xhtml-link-1.xsd": {
+      "bytes": 1826,
+      "sha256": "e6e8600e9d1fb8e5fb8bac34b06442434e3bc6cafe443a0b1a852f4519fafe09"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xhtml/xhtml-list-1.xsd": {
+      "bytes": 3860,
+      "sha256": "3bf63d00adfa3368c5238a1aaab44bbd1af5a9bb3264f21707406880efaa6fe6"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xhtml/xhtml-meta-1.xsd": {
+      "bytes": 1611,
+      "sha256": "1cf470deb645bb75970c3b2999bdfe6e49eb5c7a537a350560aa02141e573b32"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xhtml/xhtml-object-1.xsd": {
+      "bytes": 2743,
+      "sha256": "4caeceb6176f06cbee30485d5070409b6af4892f76858c1532d5135ad2eb596e"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xhtml/xhtml-param-1.xsd": {
+      "bytes": 2114,
+      "sha256": "cb8b341941fa752e8204629507e4e657b4a08e0c0c01d7d39a8df8dfcdcb9773"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xhtml/xhtml-pres-1.xsd": {
+      "bytes": 1630,
+      "sha256": "7212dc78171b5e6a9a439b5b5786cdd499bc5eb2215605d158dc35b31cba2893"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xhtml/xhtml-ruby-basic-1.xsd": {
+      "bytes": 3389,
+      "sha256": "a1e46a4eaca32fff05eb47471e8bb69de7a42739d962970b5818c433f34c730d"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xhtml/xhtml-script-1.xsd": {
+      "bytes": 2803,
+      "sha256": "bc72e7025c5363e3a64ddd1244b06bc52ee5eeb831ccb752226a8710c9146d42"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xhtml/xhtml-ssismap-1.xsd": {
+      "bytes": 1666,
+      "sha256": "190d805fff1d31e71cf3607512826079367466178eeac3b5fe917fd5b7fbcd8a"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xhtml/xhtml-struct-1.xsd": {
+      "bytes": 3408,
+      "sha256": "25d7e4491f7f573883aadc42edc96a38063cca43bfc1d59f2c17ac985cfc55c0"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xhtml/xhtml-style-1.xsd": {
+      "bytes": 2052,
+      "sha256": "53c4393f1c72659d5f79ebda400a4a982dad9a548cddb25cdbb7a045765a7b56"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xhtml/xhtml-table-1.xsd": {
+      "bytes": 12031,
+      "sha256": "0ae2c765950e49cb846c6e4cec478ff7e63087171970dacc3d46045985d6327a"
+    },
+    "http/www.xbrl.org/2013/inlineXBRL/xhtml/xhtml-text-1.xsd": {
+      "bytes": 2111,
+      "sha256": "e022b7e24b6d04c24f0c8df81b18553c7d801e213a11675652eaa57337e90fca"
+    },
+    "http/www.xbrl.org/lrr/role/negated-2009-12-16.xsd": {
+      "bytes": 2108,
+      "sha256": "b6b3fdd3bb93dad157f13586b5b9f14998b4940875c78af3f29d28116cc0092a"
+    },
+    "http/www.xbrl.org/lrr/role/net-2009-12-16.xsd": {
+      "bytes": 864,
+      "sha256": "de7db88c29983dab5668dd437fdf659f9b66c1235e1e0240b79573305982a446"
+    },
+    "https/www.xbrl.org/2020/extensible-enumerations-2.0.xsd": {
+      "bytes": 2198,
+      "sha256": "17a021e3e3fd5ca2ff0cde05988c78f12a6cadd71077347e0ae4376a78b586e8"
+    },
+    "https/www.xbrl.org/dtr/type/2020-01-21/types.xsd": {
+      "bytes": 43431,
+      "sha256": "a62f1f3635bc6b6cddd1422ab2c9ba00ebbe73cefc3500e207fa0e9c12ee0293"
+    },
+    "https/www.xbrl.org/dtr/type/2024-01-31/types.xsd": {
+      "bytes": 48107,
+      "sha256": "1fdffdb8629c8de20e33d47a0ff1fbdd84abea44f9e8c36e57a3c9e132c9ca35"
+    },
+    "https/xbrl.fasb.org/srt/2022/elts/srt-2022.xsd": {
+      "bytes": 132668,
+      "sha256": "8bb73872e07466f089d682488163f911a0762edc9a8502ec0746345d22137fa8"
+    },
+    "https/xbrl.fasb.org/srt/2022/elts/srt-roles-2022.xsd": {
+      "bytes": 22508,
+      "sha256": "8adafb9d72002d5b13135d3d403c407402ec27be8d9cda834de9b5e4b63d3352"
+    },
+    "https/xbrl.fasb.org/srt/2022/elts/srt-types-2022.xsd": {
+      "bytes": 1436,
+      "sha256": "b9b3aaf6010dc3e9c283c6b03bcd81c1884661e3e2dafd52abaea5c06d603167"
+    },
+    "https/xbrl.fasb.org/srt/2023/elts/srt-2023.xsd": {
+      "bytes": 143257,
+      "sha256": "e6f6c3c94842807268aa6e6310bf23fbaf387e1530247d5a798cccb1f9f6672e"
+    },
+    "https/xbrl.fasb.org/srt/2023/elts/srt-roles-2023.xsd": {
+      "bytes": 23152,
+      "sha256": "168e9b14e9162bff89a16c4c8891c0af4d61cdf9d9ea5551fe4735d16b2c20bb"
+    },
+    "https/xbrl.fasb.org/srt/2023/elts/srt-types-2023.xsd": {
+      "bytes": 1653,
+      "sha256": "2d2425ad2291b3c8d1b31f4f91c1cbd43c85f1fbf4c19fefe7196c312f32879a"
+    },
+    "https/xbrl.fasb.org/srt/2024/elts/srt-2024.xsd": {
+      "bytes": 151814,
+      "sha256": "537bc31cff572d88a840bc61640c6c9e79972a1d4511ae4df67bbba08dd20d97"
+    },
+    "https/xbrl.fasb.org/srt/2024/elts/srt-roles-2024.xsd": {
+      "bytes": 23564,
+      "sha256": "45cbc230f5225a8583b58a70031ba314193d09385fdf5fccdd5abc420d54c1bb"
+    },
+    "https/xbrl.fasb.org/srt/2024/elts/srt-types-2024.xsd": {
+      "bytes": 1653,
+      "sha256": "1884ab69b9d51ce6e807070d92b3ba14530a18699481024887c851b8ab3b1686"
+    },
+    "https/xbrl.fasb.org/srt/2025/elts/srt-2025.xsd": {
+      "bytes": 159426,
+      "sha256": "ac913af701a6cb5b15c6fff85383270d6ab65c86b3da0f6bcef389cd9a23235a"
+    },
+    "https/xbrl.fasb.org/srt/2025/elts/srt-roles-2025.xsd": {
+      "bytes": 22636,
+      "sha256": "db485cc9353e3bbb11db16f3cd95f5906c5cbeecfa328c2be06040314c556a4e"
+    },
+    "https/xbrl.fasb.org/srt/2025/elts/srt-types-2025.xsd": {
+      "bytes": 1653,
+      "sha256": "7c1d7b6e0c7595c3c3fba42d327be55acaf3ba0c4df9ebcd1a132ab601dfb144"
+    },
+    "https/xbrl.fasb.org/srt/2026/elts/srt-2026.xsd": {
+      "bytes": 158620,
+      "sha256": "896f1c578c59fbc2f139feb369b9cdefbf60caecf6053f17b8e808f394bc7611"
+    },
+    "https/xbrl.fasb.org/srt/2026/elts/srt-roles-2026.xsd": {
+      "bytes": 22547,
+      "sha256": "d90f5358e9446c6816c5a12bc29e18419e490fbf16357913c39c5976f22ccfea"
+    },
+    "https/xbrl.fasb.org/srt/2026/elts/srt-types-2026.xsd": {
+      "bytes": 1653,
+      "sha256": "6779e6359c57eb553c5d4d4af2abff98f8fe1dc067aba2dd74f74841b934a8a7"
+    },
+    "https/xbrl.fasb.org/us-gaap/2022/elts/us-gaap-2022.xsd": {
+      "bytes": 4717120,
+      "sha256": "e8c6b324f1b6f463eddee9d21f9e3daf13103165e8cc3ee107b4cec4d38f9693"
+    },
+    "https/xbrl.fasb.org/us-gaap/2022/elts/us-roles-2022.xsd": {
+      "bytes": 235209,
+      "sha256": "31816a63cb72af5d5a433cf05e637ba3ce2e95ff751524ce9b4978eb5c4566eb"
+    },
+    "https/xbrl.fasb.org/us-gaap/2022/elts/us-types-2022.xsd": {
+      "bytes": 11607,
+      "sha256": "9a261d6eb766625e2daea474513e210ab3e31967b62928cefc33662d63274f68"
+    },
+    "https/xbrl.fasb.org/us-gaap/2023/elts/us-gaap-2023.xsd": {
+      "bytes": 4858012,
+      "sha256": "5b23edf9ea3f1a6e35a50214e72d8a21acc2c262c6490d606a72cee0c3fb342e"
+    },
+    "https/xbrl.fasb.org/us-gaap/2023/elts/us-roles-2023.xsd": {
+      "bytes": 235275,
+      "sha256": "207ca9dc6e2890ec585379643e7fa18cd6d8195b2f39e52d1aed9461519f95b3"
+    },
+    "https/xbrl.fasb.org/us-gaap/2023/elts/us-types-2023.xsd": {
+      "bytes": 10759,
+      "sha256": "3edc0cab30fb34f4e600d4cd5a34eb2ba47dae9e5e710e15ec662b7bb18aeafe"
+    },
+    "https/xbrl.fasb.org/us-gaap/2024/elts/us-gaap-2024.xsd": {
+      "bytes": 4999840,
+      "sha256": "6a5daf96dc96edf69876ac9a34a3cb076f23eec3e2899e88ae92c1cecae0d70f"
+    },
+    "https/xbrl.fasb.org/us-gaap/2024/elts/us-roles-2024.xsd": {
+      "bytes": 248268,
+      "sha256": "84881bab38bea0bbc6d0d9bdf4f2bebb01d7809eebd9762e132084821a2092e7"
+    },
+    "https/xbrl.fasb.org/us-gaap/2024/elts/us-types-2024.xsd": {
+      "bytes": 11000,
+      "sha256": "d337b63047992f8ce9cbe741d214711d77e664361b52fa99907ebe1ed7a97842"
+    },
+    "https/xbrl.fasb.org/us-gaap/2025/elts/us-gaap-2025.xsd": {
+      "bytes": 5002637,
+      "sha256": "4639263ec38aaa5d531cb7d0afb33f9582c2d602fb4623d4921e47e365b6ac9f"
+    },
+    "https/xbrl.fasb.org/us-gaap/2025/elts/us-roles-2025.xsd": {
+      "bytes": 255169,
+      "sha256": "5d3c7df850d5b5b753f99007b3326f2273ae556080a8831f5ac113ee031110f2"
+    },
+    "https/xbrl.fasb.org/us-gaap/2025/elts/us-types-2025.xsd": {
+      "bytes": 11000,
+      "sha256": "fd4fe8b98867fce2c54735b9f9fe71275f491aeee4bd01e506cb194775a2673b"
+    },
+    "https/xbrl.fasb.org/us-gaap/2026/elts/us-gaap-2026.xsd": {
+      "bytes": 4966701,
+      "sha256": "5df2d5054b8a37ef1a00bbbad621317833e7c2cb65a421a283128efbd707da7e"
+    },
+    "https/xbrl.fasb.org/us-gaap/2026/elts/us-roles-2026.xsd": {
+      "bytes": 249678,
+      "sha256": "2086d04ad5cf3d9cb558c0ccba04b98e993729b25ec443cc431d97dc820b0256"
+    },
+    "https/xbrl.fasb.org/us-gaap/2026/elts/us-types-2026.xsd": {
+      "bytes": 10707,
+      "sha256": "12b0b39019120c63b923e66c5289333a50c7f8c3f10bcbf6bee3e4c3628332f7"
+    },
+    "https/xbrl.sec.gov/country/2022/country-2022.xsd": {
+      "bytes": 42241,
+      "sha256": "706bf0d76808408c37c736b5202ffc55b35de00895d809596b908f0961f9a729"
+    },
+    "https/xbrl.sec.gov/country/2023/country-2023.xsd": {
+      "bytes": 42500,
+      "sha256": "b020349116649ac236d9a201c1ccf9c934526a58ac12739c11ca4a72ef012ab7"
+    },
+    "https/xbrl.sec.gov/country/2024/country-2024.xsd": {
+      "bytes": 42458,
+      "sha256": "f03371d53118f676c78eb1cafbafcef5a3aac0cefc6d77edebb3726d8db98079"
+    },
+    "https/xbrl.sec.gov/country/2025/country-2025.xsd": {
+      "bytes": 42318,
+      "sha256": "dad858d60293b4a7d89934a33a3950950a3b0066af7998c3ad6570399cc80599"
+    },
+    "https/xbrl.sec.gov/country/2026/country-2026.xsd": {
+      "bytes": 42318,
+      "sha256": "a1a84c1c00fe0348642c795dfe4bd55597a843d50a1e6bb84de32bb1e3f82c50"
+    },
+    "https/xbrl.sec.gov/currency/2023/currency-2023.xsd": {
+      "bytes": 32141,
+      "sha256": "a00eff439b94bf03536907c173afc67202b6c1decb76abd0524e0c0b202a7759"
+    },
+    "https/xbrl.sec.gov/currency/2024/currency-2024.xsd": {
+      "bytes": 32334,
+      "sha256": "3a1d0a698281043d952c5ca75583ca77fa96ad48b29bf3177ab4509584707bc3"
+    },
+    "https/xbrl.sec.gov/currency/2025/currency-2025.xsd": {
+      "bytes": 32028,
+      "sha256": "f9c8785bd27f25426967492d85c1b61b75426e80f894a733bf83ca70b8003445"
+    },
+    "https/xbrl.sec.gov/currency/2026/currency-2026.xsd": {
+      "bytes": 32194,
+      "sha256": "eb248b06b17b7c883db8fa566ba3f5f70d35ed0db4634e54795d840b21964ac1"
+    },
+    "https/xbrl.sec.gov/cyd/2024/cyd-2024.xsd": {
+      "bytes": 50413,
+      "sha256": "b0299729957c8ccf51d0450e6c415885fc662df3a359c91a65dc40f601d67e95"
+    },
+    "https/xbrl.sec.gov/cyd/2024/cyd-af-2024.xsd": {
+      "bytes": 11425,
+      "sha256": "729d3676e513841f84bee264c2e1f485f52600857f691dae39e46a50a0e3085e"
+    },
+    "https/xbrl.sec.gov/cyd/2024/cyd-af-sub-2024.xsd": {
+      "bytes": 29057,
+      "sha256": "d57c98665aa4552bcd0c7addeb94a80242f59f97991031c78f7f9961a50d14d0"
+    },
+    "https/xbrl.sec.gov/cyd/2025/cyd-2025.xsd": {
+      "bytes": 52366,
+      "sha256": "da7e6f4447191c4e62f07ffef156348bf7683fb717743b29316ef2f09688e57e"
+    },
+    "https/xbrl.sec.gov/cyd/2025/cyd-af-2025.xsd": {
+      "bytes": 11802,
+      "sha256": "456e41cd3e86fb8a9f497f9175945c2260a52c5bc2829d8c4eeda95673c85ff4"
+    },
+    "https/xbrl.sec.gov/cyd/2025/cyd-af-sub-2025.xsd": {
+      "bytes": 31457,
+      "sha256": "b8255b4f6224dc9c523908ca014c4839b5c633a5478132cb7d81474d7113a0db"
+    },
+    "https/xbrl.sec.gov/cyd/2026/cyd-2026.xsd": {
+      "bytes": 52366,
+      "sha256": "38e5c3379d49d54c7382a1f5dbe669271a35006464df8114d1714a20b71aa299"
+    },
+    "https/xbrl.sec.gov/cyd/2026/cyd-af-2026.xsd": {
+      "bytes": 11802,
+      "sha256": "75590840d513709063cab3250f83e46784d398c8d5fb6a0d3359dfc44e5279f0"
+    },
+    "https/xbrl.sec.gov/cyd/2026/cyd-af-sub-2026.xsd": {
+      "bytes": 31457,
+      "sha256": "82450ddab7ed78dfffdbe33b7fbe28217eaabf0f6fea7eea24ec9b24823aa576"
+    },
+    "https/xbrl.sec.gov/dei/2022/dei-2022.xsd": {
+      "bytes": 137569,
+      "sha256": "ab7f4ef0960077d050fbd4e59ef2802827bbd317dfaf1296fdd8beb30aec3e66"
+    },
+    "https/xbrl.sec.gov/dei/2023/dei-2023.xsd": {
+      "bytes": 138005,
+      "sha256": "7467723f0ff8a1effe24c49a3306406915ee29c5d1269dddb4a30a43320a8af6"
+    },
+    "https/xbrl.sec.gov/dei/2023/dei-2023_def.xsd": {
+      "bytes": 56162,
+      "sha256": "8b166d9edc3457a6ca80d40ca95ba5e2195e2e436bc65df7430e8e219ed11525"
+    },
+    "https/xbrl.sec.gov/dei/2023/dei-2023_lab.xsd": {
+      "bytes": 105025,
+      "sha256": "401a3526e14c7d504e4cfa6aa94f4a2a5963c0553b3b156e50b1ce7a8892d84c"
+    },
+    "https/xbrl.sec.gov/dei/2023/dei-2023_pre.xsd": {
+      "bytes": 51851,
+      "sha256": "fc124b836b3449ea36c6ffb05d6a8b6653736eb0e0cd0fbebcd0450a46879b10"
+    },
+    "https/xbrl.sec.gov/dei/2023/dei-sub-2023.xsd": {
+      "bytes": 1045,
+      "sha256": "6f0e817f03a5dcbc02592153128d77b262ff7e3e39c7ae9225dc7af105ffb49c"
+    },
+    "https/xbrl.sec.gov/dei/2024/dei-2024.xsd": {
+      "bytes": 75497,
+      "sha256": "711827776f8044cc71a9c274f4695f9e0327c39814e0205845c0a6d03b1074e4"
+    },
+    "https/xbrl.sec.gov/dei/2024/dei-2024_def.xsd": {
+      "bytes": 58556,
+      "sha256": "56c117ddec019b352dd577b22e8f6b5bf6929288633e531fa3ee6e79fa431698"
+    },
+    "https/xbrl.sec.gov/dei/2024/dei-2024_lab.xsd": {
+      "bytes": 108928,
+      "sha256": "284edd3243418df051db76b5de9cfeca906f3ea7300e7dc90caf04a8cde979cd"
+    },
+    "https/xbrl.sec.gov/dei/2024/dei-2024_pre.xsd": {
+      "bytes": 54678,
+      "sha256": "377cf75dc9aa0c1c1496bd976a6202ad103a98916e8518ff6c8cc6a318e928ce"
+    },
+    "https/xbrl.sec.gov/dei/2024/dei-sub-2024.xsd": {
+      "bytes": 990,
+      "sha256": "c3e7962387d0992ed7c34775c5a2bb684bedbdd69f51526ad8cd86a2f8ab37f7"
+    },
+    "https/xbrl.sec.gov/dei/2025/dei-2025.xsd": {
+      "bytes": 74204,
+      "sha256": "d6f84278744794000dea74d93eb49bf19483271d037a6b65c53697bc0caa18fe"
+    },
+    "https/xbrl.sec.gov/dei/2025/dei-2025_def.xsd": {
+      "bytes": 65168,
+      "sha256": "5d6dc27a319625f176af888726548f2c4d4c0bcd413d51eddd954ced7d4c166d"
+    },
+    "https/xbrl.sec.gov/dei/2025/dei-2025_lab.xsd": {
+      "bytes": 112790,
+      "sha256": "530f4f5ce8ac0f0478646d656101a315acbd8e34bb40b663f03043e74319ee86"
+    },
+    "https/xbrl.sec.gov/dei/2025/dei-2025_pre.xsd": {
+      "bytes": 54185,
+      "sha256": "8a001ca9f4f7f83519687b5845a79946f31e0cdecef4dbd676f7f07a578524e8"
+    },
+    "https/xbrl.sec.gov/dei/2025/dei-sub-2025.xsd": {
+      "bytes": 824,
+      "sha256": "420e035e15cc0fda4426878e75d3a5a72ad9fb6f3dde6b85412b1652085d27d1"
+    },
+    "https/xbrl.sec.gov/dei/2026/dei-2026.xsd": {
+      "bytes": 74237,
+      "sha256": "678f0bb9560a5c6a6679ecc134ead63e3a3b999946d1b8cfe59b29002098756e"
+    },
+    "https/xbrl.sec.gov/ecd/2023/ecd-2023.xsd": {
+      "bytes": 156403,
+      "sha256": "1acb063fd11d35496518589072d9e50138eed8b5965e1b5b349249556c24e451"
+    },
+    "https/xbrl.sec.gov/ecd/2023/ecd-sub-2023.xsd": {
+      "bytes": 145299,
+      "sha256": "0b91c12a41121250b07fa617af975bb855fa642f6923292a401525df41829f6b"
+    },
+    "https/xbrl.sec.gov/ecd/2024/ecd-2024.xsd": {
+      "bytes": 175869,
+      "sha256": "8db96ac449485078c0133a0bd4c7a523e7c86782387a98551c610de3aff8b9f9"
+    },
+    "https/xbrl.sec.gov/ecd/2024/ecd-sub-2024.xsd": {
+      "bytes": 168803,
+      "sha256": "54e52e4d3e9ddc3da67e7b228c4e44ba02e1fcf3b7f29231b2f4ba43ff996011"
+    },
+    "https/xbrl.sec.gov/ecd/2025/ecd-2025.xsd": {
+      "bytes": 188353,
+      "sha256": "730691096fe90e516b6434594e7c050bcd71458b0823be01e4f121267f2bfe1d"
+    },
+    "https/xbrl.sec.gov/ecd/2025/ecd-sub-2025.xsd": {
+      "bytes": 169069,
+      "sha256": "c1bf4bda50c4ec7b6e9973880245309f3c5366e6bea604e534c82d1aecfac88c"
+    },
+    "https/xbrl.sec.gov/ecd/2026/ecd-2026.xsd": {
+      "bytes": 188353,
+      "sha256": "77fbf3ab1ecfd6068f4c532ffb3015b92ae47dca58b2f4f3c3477822467979f5"
+    },
+    "https/xbrl.sec.gov/ecd/2026/ecd-sub-2026.xsd": {
+      "bytes": 169069,
+      "sha256": "6b29d3efb973c6519d56d4d084b4553bec10e170ceff966924149e2c2ee57317"
+    },
+    "https/xbrl.sec.gov/exch/2023/exch-2023.xsd": {
+      "bytes": 356929,
+      "sha256": "5a904c5e5c560cd8a169ad02997a90452a8523aad1de9934c465325fe39b1f7b"
+    },
+    "https/xbrl.sec.gov/exch/2024/exch-2024.xsd": {
+      "bytes": 362010,
+      "sha256": "81183626137da463297815f115c60fe6f4e042c30d1c5764440fa7cb8a06a8d0"
+    },
+    "https/xbrl.sec.gov/exch/2025/exch-2025.xsd": {
+      "bytes": 368115,
+      "sha256": "314aa634d685c0344c4bc03366b477e8fbeccb4990e590847f1570278a8029c5"
+    },
+    "https/xbrl.sec.gov/exch/2026/exch-2026.xsd": {
+      "bytes": 378463,
+      "sha256": "0854f11510e7cc3ea19a660b94b14ff3e823048164d79abd40402440a4ad9b1d"
+    },
+    "https/xbrl.sec.gov/naics/2023/naics-2023.xsd": {
+      "bytes": 226732,
+      "sha256": "557101d66f4f3e7a1dfa4f8391934299373cf79d4f320acbfa32fba10466d9c9"
+    },
+    "https/xbrl.sec.gov/naics/2024/naics-2024.xsd": {
+      "bytes": 180074,
+      "sha256": "f23294813ac5e9309ea7a0f2555afef7a00c562ab09ccfdd99d3fa313ef29dca"
+    },
+    "https/xbrl.sec.gov/naics/2025/naics-2025.xsd": {
+      "bytes": 179977,
+      "sha256": "60d7d0cf57ce227fa37e10e823093150bca5f9415a99df2ab30613ea648e1d0d"
+    },
+    "https/xbrl.sec.gov/sic/2023/sic-2023.xsd": {
+      "bytes": 77435,
+      "sha256": "b9a160cdf934875ad4283cb910b8b74c2923f418e013b1e5edbe6bf037b95750"
+    },
+    "https/xbrl.sec.gov/sic/2024/sic-2024.xsd": {
+      "bytes": 77491,
+      "sha256": "f428d46c8562471c91a7806f4ef641160d14cf7dfd07a6d51afc4a835671b091"
+    },
+    "https/xbrl.sec.gov/sic/2025/sic-2025.xsd": {
+      "bytes": 77394,
+      "sha256": "efab16d729cabb26a736074cb8c09d3eff5fe754f44574d1aba7fef20d9f65da"
+    },
+    "https/xbrl.sec.gov/sic/2026/sic-2026.xsd": {
+      "bytes": 77394,
+      "sha256": "f35ba32e1548f6e78fcc8b1aba1e2fac9e661681db3526034d4cc93d1a6e59cc"
+    },
+    "https/xbrl.sec.gov/stpr/2023/stpr-2023.xsd": {
+      "bytes": 12062,
+      "sha256": "2c2f10edf9965f44d405673ddfdbd801c024ba77f7332299533f4c99ba31e288"
+    },
+    "https/xbrl.sec.gov/stpr/2024/stpr-2024.xsd": {
+      "bytes": 12052,
+      "sha256": "3d6f5a2093d6360788961cbe4daabb3e3c4673ad5fba7addd2c08e2aa9fd2d6b"
+    },
+    "https/xbrl.sec.gov/stpr/2025/stpr-2025.xsd": {
+      "bytes": 11955,
+      "sha256": "f72b24f3a5003087e8692545ffbf92545e84bf26acb160fcb5f1b5e9a59a5461"
+    },
+    "https/xbrl.sec.gov/stpr/2026/stpr-2026.xsd": {
+      "bytes": 11955,
+      "sha256": "111c2a0ca6f9fedd383d215303fb714957d036e2fce6a663235197636453113e"
+    }
+  }
+}

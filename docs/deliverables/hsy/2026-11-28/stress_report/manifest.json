@@ -1,0 +1,3378 @@
+{
+  "allow_dirty": false,
+  "as_of": "2026-11-28",
+  "cik": 47111,
+  "code": {
+    "commit": "f51f30305bcf28d8a50b134dfba61aee1f1c5467",
+    "dirty_paths": [],
+    "state": "clean"
+  },
+  "draft": "docs/deliverables/hsy/2026-11-28/stress_demo",
+  "draft_manifest_sha256": "22ce410af28c73f9da6448d5f242e4d4a4b74c81f87a8bc055d6cb0cc2399f96",
+  "entries": [
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0"
+    }
+  ],
+  "figures": [
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "basis",
+      "path": [
+        "columns",
+        {
+          "scenario": "base"
+        },
+        "basis"
+      ],
+      "period": "the base run",
+      "raw": "modelled, quarterly allocation of run 20261202T210421.356488Z-623c2fe45b7c",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "base",
+      "shown": "modelled, quarterly allocation of run 20261202T210421.356488Z-623c2fe45b7c",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "b_validation",
+      "path": [
+        "columns",
+        {
+          "scenario": "base"
+        },
+        "validation"
+      ],
+      "period": "D-006 benchmark",
+      "raw": "passed",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "base",
+      "shown": "passed",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "b_checks",
+      "path": [
+        "columns",
+        {
+          "scenario": "base"
+        },
+        "passed"
+      ],
+      "period": "the schedule's own checks",
+      "raw": "True",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "base",
+      "shown": "yes",
+      "unit": "flag"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "b_run",
+      "path": [
+        "columns",
+        {
+          "scenario": "base"
+        },
+        "run_id"
+      ],
+      "period": "the kept run",
+      "raw": "20261202T210421.356488Z-623c2fe45b7c",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "base",
+      "shown": "20261202T210421.356488Z-623c2fe45b7c",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "b_liq",
+      "path": [
+        "columns",
+        {
+          "scenario": "base"
+        },
+        "measures",
+        {
+          "key": "min_liquidity_annual"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "151.31394590952675",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "base",
+      "shown": "151.3",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "b_liqq",
+      "path": [
+        "columns",
+        {
+          "scenario": "base"
+        },
+        "measures",
+        {
+          "key": "min_liquidity_quarterly"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "-586.1888346895596",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "base",
+      "shown": "-586.2",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "b_gap",
+      "path": [
+        "columns",
+        {
+          "scenario": "base"
+        },
+        "measures",
+        {
+          "key": "first_gap"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "586.1888346895596",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "base",
+      "shown": "586.2",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "b_gap_at",
+      "path": [
+        "columns",
+        {
+          "scenario": "base"
+        },
+        "measures",
+        {
+          "key": "first_gap"
+        },
+        "at"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "2030-10-21 (revolver expires; CP repaid)",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "base",
+      "shown": "2030-10-21 (revolver expires; CP repaid)",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "b_big",
+      "path": [
+        "columns",
+        {
+          "scenario": "base"
+        },
+        "measures",
+        {
+          "key": "largest_gap"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "586.1888346895596",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "base",
+      "shown": "586.2",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "b_big_at",
+      "path": [
+        "columns",
+        {
+          "scenario": "base"
+        },
+        "measures",
+        {
+          "key": "largest_gap"
+        },
+        "at"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "2030-10-21 (revolver expires; CP repaid)",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "base",
+      "shown": "2030-10-21 (revolver expires; CP repaid)",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "b_peak",
+      "path": [
+        "columns",
+        {
+          "scenario": "base"
+        },
+        "measures",
+        {
+          "key": "peak_draw"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "1055.6789888263183",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "base",
+      "shown": "1,055.7",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "b_peak_at",
+      "path": [
+        "columns",
+        {
+          "scenario": "base"
+        },
+        "measures",
+        {
+          "key": "peak_draw"
+        },
+        "at"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "2030-09-30 (Q3 FY2030 end)",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "base",
+      "shown": "2030-09-30 (Q3 FY2030 end)",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "b_refi",
+      "path": [
+        "columns",
+        {
+          "scenario": "base"
+        },
+        "measures",
+        {
+          "key": "refinancing_need"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "1272.3578346895597",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "base",
+      "shown": "1,272.4",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "b_cov",
+      "path": [
+        "columns",
+        {
+          "scenario": "base"
+        },
+        "measures",
+        {
+          "key": "tightest_covenant"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "8.71873794029303",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "base",
+      "shown": "8.72x",
+      "unit": "x"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "b_cov_at",
+      "path": [
+        "columns",
+        {
+          "scenario": "base"
+        },
+        "measures",
+        {
+          "key": "tightest_covenant"
+        },
+        "at"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "four quarters to 2027-09-30, pass",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "base",
+      "shown": "four quarters to 2027-09-30, pass",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "b_dscr",
+      "path": [
+        "columns",
+        {
+          "scenario": "base"
+        },
+        "measures",
+        {
+          "key": "lowest_dscr"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "1.5921161340031385",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "base",
+      "shown": "1.59x",
+      "unit": "x"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "b_lev",
+      "path": [
+        "columns",
+        {
+          "scenario": "base"
+        },
+        "measures",
+        {
+          "key": "highest_leverage"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "1.8367329344936514",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "base",
+      "shown": "1.84x",
+      "unit": "x"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "d_validation",
+      "path": [
+        "columns",
+        {
+          "scenario": "downside"
+        },
+        "validation"
+      ],
+      "period": "D-006 benchmark",
+      "raw": "failed",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "downside",
+      "shown": "failed",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "d_checks",
+      "path": [
+        "columns",
+        {
+          "scenario": "downside"
+        },
+        "passed"
+      ],
+      "period": "the schedule's own checks",
+      "raw": "True",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "downside",
+      "shown": "yes",
+      "unit": "flag"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "d_run",
+      "path": [
+        "columns",
+        {
+          "scenario": "downside"
+        },
+        "run_id"
+      ],
+      "period": "the kept run",
+      "raw": "20261205T000451.857035Z-2d27eb8adf0c",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "downside",
+      "shown": "20261205T000451.857035Z-2d27eb8adf0c",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "d_liq",
+      "path": [
+        "columns",
+        {
+          "scenario": "downside"
+        },
+        "measures",
+        {
+          "key": "min_liquidity_annual"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "-4128.109370075812",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "downside",
+      "shown": "-4,128.1",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "d_liq_chg",
+      "path": [
+        "changes",
+        {
+          "key": "min_liquidity_annual",
+          "scenario": "downside"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "-4279.423315985338",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "downside",
+      "shown": "-4,279.4",
+      "unit": "$m change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "d_liqq",
+      "path": [
+        "columns",
+        {
+          "scenario": "downside"
+        },
+        "measures",
+        {
+          "key": "min_liquidity_quarterly"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "-4664.565019878988",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "downside",
+      "shown": "-4,664.6",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "d_liqq_chg",
+      "path": [
+        "changes",
+        {
+          "key": "min_liquidity_quarterly",
+          "scenario": "downside"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "-4078.3761851894287",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "downside",
+      "shown": "-4,078.4",
+      "unit": "$m change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "d_gap",
+      "path": [
+        "columns",
+        {
+          "scenario": "downside"
+        },
+        "measures",
+        {
+          "key": "first_gap"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "6.089095140639358",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "downside",
+      "shown": "6.1",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "d_gap_at",
+      "path": [
+        "columns",
+        {
+          "scenario": "downside"
+        },
+        "measures",
+        {
+          "key": "first_gap"
+        },
+        "at"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "2028-02-24 (hsy-note-2028-4550 matures)",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "downside",
+      "shown": "2028-02-24 (hsy-note-2028-4550 matures)",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "d_gap_chg",
+      "path": [
+        "changes",
+        {
+          "key": "first_gap",
+          "scenario": "downside"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "None",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "downside",
+      "shown": "by date",
+      "unit": "$m change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "d_big",
+      "path": [
+        "columns",
+        {
+          "scenario": "downside"
+        },
+        "measures",
+        {
+          "key": "largest_gap"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "4664.565019878988",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "downside",
+      "shown": "4,664.6",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "d_big_at",
+      "path": [
+        "columns",
+        {
+          "scenario": "downside"
+        },
+        "measures",
+        {
+          "key": "largest_gap"
+        },
+        "at"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "2030-10-21 (revolver expires; CP repaid)",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "downside",
+      "shown": "2030-10-21 (revolver expires; CP repaid)",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "d_big_chg",
+      "path": [
+        "changes",
+        {
+          "key": "largest_gap",
+          "scenario": "downside"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "4078.3761851894287",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "downside",
+      "shown": "+4,078.4",
+      "unit": "$m change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "d_peak",
+      "path": [
+        "columns",
+        {
+          "scenario": "downside"
+        },
+        "measures",
+        {
+          "key": "peak_draw"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "1605.884",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "downside",
+      "shown": "1,605.9",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "d_peak_at",
+      "path": [
+        "columns",
+        {
+          "scenario": "downside"
+        },
+        "measures",
+        {
+          "key": "peak_draw"
+        },
+        "at"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "2027-09-30 (Q3 FY2027 end)",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "downside",
+      "shown": "2027-09-30 (Q3 FY2027 end)",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "d_peak_chg",
+      "path": [
+        "changes",
+        {
+          "key": "peak_draw",
+          "scenario": "downside"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "550.2050111736817",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "downside",
+      "shown": "+550.2",
+      "unit": "$m change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "d_refi",
+      "path": [
+        "columns",
+        {
+          "scenario": "downside"
+        },
+        "measures",
+        {
+          "key": "refinancing_need"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "1875.0",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "downside",
+      "shown": "1,875.0",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "d_refi_chg",
+      "path": [
+        "changes",
+        {
+          "key": "refinancing_need",
+          "scenario": "downside"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "602.6421653104403",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "downside",
+      "shown": "+602.6",
+      "unit": "$m change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "d_cov",
+      "path": [
+        "columns",
+        {
+          "scenario": "downside"
+        },
+        "measures",
+        {
+          "key": "tightest_covenant"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "2.271557894478814",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "downside",
+      "shown": "2.27x",
+      "unit": "x"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "d_cov_at",
+      "path": [
+        "columns",
+        {
+          "scenario": "downside"
+        },
+        "measures",
+        {
+          "key": "tightest_covenant"
+        },
+        "at"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "four quarters to 2028-12-31, pass",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "downside",
+      "shown": "four quarters to 2028-12-31, pass",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "d_cov_chg",
+      "path": [
+        "changes",
+        {
+          "key": "tightest_covenant",
+          "scenario": "downside"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "-6.447180045814216",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "downside",
+      "shown": "-6.45x",
+      "unit": "x change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "d_dscr",
+      "path": [
+        "columns",
+        {
+          "scenario": "downside"
+        },
+        "measures",
+        {
+          "key": "lowest_dscr"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "0.4115406542664268",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "downside",
+      "shown": "0.41x",
+      "unit": "x"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "d_dscr_chg",
+      "path": [
+        "changes",
+        {
+          "key": "lowest_dscr",
+          "scenario": "downside"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "-1.1805754797367116",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "downside",
+      "shown": "-1.18x",
+      "unit": "x change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "d_lev",
+      "path": [
+        "columns",
+        {
+          "scenario": "downside"
+        },
+        "measures",
+        {
+          "key": "highest_leverage"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "4.968167313086526",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "downside",
+      "shown": "4.97x",
+      "unit": "x"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "d_lev_chg",
+      "path": [
+        "changes",
+        {
+          "key": "highest_leverage",
+          "scenario": "downside"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "3.1314343785928744",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "downside",
+      "shown": "+3.13x",
+      "unit": "x change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rv_validation",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_revenue"
+        },
+        "validation"
+      ],
+      "period": "D-006 benchmark",
+      "raw": "failed",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_revenue",
+      "shown": "failed",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rv_checks",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_revenue"
+        },
+        "passed"
+      ],
+      "period": "the schedule's own checks",
+      "raw": "True",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_revenue",
+      "shown": "yes",
+      "unit": "flag"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rv_run",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_revenue"
+        },
+        "run_id"
+      ],
+      "period": "the kept run",
+      "raw": "20261205T113329.443170Z-e060f21b5374",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_revenue",
+      "shown": "20261205T113329.443170Z-e060f21b5374",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rv_liq",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_revenue"
+        },
+        "measures",
+        {
+          "key": "min_liquidity_annual"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "-115.48739379207166",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_revenue",
+      "shown": "-115.5",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rv_liq_chg",
+      "path": [
+        "changes",
+        {
+          "key": "min_liquidity_annual",
+          "scenario": "stress_revenue"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "-266.8013397015984",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_revenue",
+      "shown": "-266.8",
+      "unit": "$m change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rv_liqq",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_revenue"
+        },
+        "measures",
+        {
+          "key": "min_liquidity_quarterly"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "-821.0526875720426",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_revenue",
+      "shown": "-821.1",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rv_liqq_chg",
+      "path": [
+        "changes",
+        {
+          "key": "min_liquidity_quarterly",
+          "scenario": "stress_revenue"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "-234.863852882483",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_revenue",
+      "shown": "-234.9",
+      "unit": "$m change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rv_gap",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_revenue"
+        },
+        "measures",
+        {
+          "key": "first_gap"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "821.0526875720426",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_revenue",
+      "shown": "821.1",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rv_gap_at",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_revenue"
+        },
+        "measures",
+        {
+          "key": "first_gap"
+        },
+        "at"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "2030-10-21 (revolver expires; CP repaid)",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_revenue",
+      "shown": "2030-10-21 (revolver expires; CP repaid)",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rv_gap_chg",
+      "path": [
+        "changes",
+        {
+          "key": "first_gap",
+          "scenario": "stress_revenue"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "None",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_revenue",
+      "shown": "by date",
+      "unit": "$m change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rv_big",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_revenue"
+        },
+        "measures",
+        {
+          "key": "largest_gap"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "821.0526875720426",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_revenue",
+      "shown": "821.1",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rv_big_at",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_revenue"
+        },
+        "measures",
+        {
+          "key": "largest_gap"
+        },
+        "at"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "2030-10-21 (revolver expires; CP repaid)",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_revenue",
+      "shown": "2030-10-21 (revolver expires; CP repaid)",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rv_big_chg",
+      "path": [
+        "changes",
+        {
+          "key": "largest_gap",
+          "scenario": "stress_revenue"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "234.863852882483",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_revenue",
+      "shown": "+234.9",
+      "unit": "$m change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rv_peak",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_revenue"
+        },
+        "measures",
+        {
+          "key": "peak_draw"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "1279.932707286801",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_revenue",
+      "shown": "1,279.9",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rv_peak_at",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_revenue"
+        },
+        "measures",
+        {
+          "key": "peak_draw"
+        },
+        "at"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "2030-09-30 (Q3 FY2030 end)",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_revenue",
+      "shown": "2030-09-30 (Q3 FY2030 end)",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rv_peak_chg",
+      "path": [
+        "changes",
+        {
+          "key": "peak_draw",
+          "scenario": "stress_revenue"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "224.25371846048256",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_revenue",
+      "shown": "+224.3",
+      "unit": "$m change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rv_refi",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_revenue"
+        },
+        "measures",
+        {
+          "key": "refinancing_need"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "1507.2216875720426",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_revenue",
+      "shown": "1,507.2",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rv_refi_chg",
+      "path": [
+        "changes",
+        {
+          "key": "refinancing_need",
+          "scenario": "stress_revenue"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "234.8638528824829",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_revenue",
+      "shown": "+234.9",
+      "unit": "$m change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rv_cov",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_revenue"
+        },
+        "measures",
+        {
+          "key": "tightest_covenant"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "8.551914660499474",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_revenue",
+      "shown": "8.55x",
+      "unit": "x"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rv_cov_at",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_revenue"
+        },
+        "measures",
+        {
+          "key": "tightest_covenant"
+        },
+        "at"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "four quarters to 2027-09-30, pass",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_revenue",
+      "shown": "four quarters to 2027-09-30, pass",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rv_cov_chg",
+      "path": [
+        "changes",
+        {
+          "key": "tightest_covenant",
+          "scenario": "stress_revenue"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "-0.16682327979355627",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_revenue",
+      "shown": "-0.17x",
+      "unit": "x change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rv_dscr",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_revenue"
+        },
+        "measures",
+        {
+          "key": "lowest_dscr"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "1.3563502688136075",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_revenue",
+      "shown": "1.36x",
+      "unit": "x"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rv_dscr_chg",
+      "path": [
+        "changes",
+        {
+          "key": "lowest_dscr",
+          "scenario": "stress_revenue"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "-0.2357658651895309",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_revenue",
+      "shown": "-0.24x",
+      "unit": "x change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rv_lev",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_revenue"
+        },
+        "measures",
+        {
+          "key": "highest_leverage"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "1.8367329344936514",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_revenue",
+      "shown": "1.84x",
+      "unit": "x"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rv_lev_chg",
+      "path": [
+        "changes",
+        {
+          "key": "highest_leverage",
+          "scenario": "stress_revenue"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "0.0",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_revenue",
+      "shown": "+0.00x",
+      "unit": "x change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "mg_validation",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_margin"
+        },
+        "validation"
+      ],
+      "period": "D-006 benchmark",
+      "raw": "failed",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_margin",
+      "shown": "failed",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "mg_checks",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_margin"
+        },
+        "passed"
+      ],
+      "period": "the schedule's own checks",
+      "raw": "True",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_margin",
+      "shown": "yes",
+      "unit": "flag"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "mg_run",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_margin"
+        },
+        "run_id"
+      ],
+      "period": "the kept run",
+      "raw": "20261205T113332.551882Z-024c196d9115",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_margin",
+      "shown": "20261205T113332.551882Z-024c196d9115",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "mg_liq",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_margin"
+        },
+        "measures",
+        {
+          "key": "min_liquidity_annual"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "-1686.3355782060275",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_margin",
+      "shown": "-1,686.3",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "mg_liq_chg",
+      "path": [
+        "changes",
+        {
+          "key": "min_liquidity_annual",
+          "scenario": "stress_margin"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "-1837.6495241155544",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_margin",
+      "shown": "-1,837.6",
+      "unit": "$m change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "mg_liqq",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_margin"
+        },
+        "measures",
+        {
+          "key": "min_liquidity_quarterly"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "-2295.1403746658125",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_margin",
+      "shown": "-2,295.1",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "mg_liqq_chg",
+      "path": [
+        "changes",
+        {
+          "key": "min_liquidity_quarterly",
+          "scenario": "stress_margin"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "-1708.951539976253",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_margin",
+      "shown": "-1,709.0",
+      "unit": "$m change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "mg_gap",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_margin"
+        },
+        "measures",
+        {
+          "key": "first_gap"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "195.50050916838933",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_margin",
+      "shown": "195.5",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "mg_gap_at",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_margin"
+        },
+        "measures",
+        {
+          "key": "first_gap"
+        },
+        "at"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "2030-06-01 (hsy-note-2030-1700 matures)",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_margin",
+      "shown": "2030-06-01 (hsy-note-2030-1700 matures)",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "mg_gap_chg",
+      "path": [
+        "changes",
+        {
+          "key": "first_gap",
+          "scenario": "stress_margin"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "None",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_margin",
+      "shown": "by date",
+      "unit": "$m change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "mg_big",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_margin"
+        },
+        "measures",
+        {
+          "key": "largest_gap"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "2295.1403746658125",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_margin",
+      "shown": "2,295.1",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "mg_big_at",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_margin"
+        },
+        "measures",
+        {
+          "key": "largest_gap"
+        },
+        "at"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "2030-10-21 (revolver expires; CP repaid)",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_margin",
+      "shown": "2030-10-21 (revolver expires; CP repaid)",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "mg_big_chg",
+      "path": [
+        "changes",
+        {
+          "key": "largest_gap",
+          "scenario": "stress_margin"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "1708.951539976253",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_margin",
+      "shown": "+1,709.0",
+      "unit": "$m change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "mg_peak",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_margin"
+        },
+        "measures",
+        {
+          "key": "peak_draw"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "1605.884",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_margin",
+      "shown": "1,605.9",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "mg_peak_at",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_margin"
+        },
+        "measures",
+        {
+          "key": "peak_draw"
+        },
+        "at"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "2029-03-31 (Q1 FY2029 end)",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_margin",
+      "shown": "2029-03-31 (Q1 FY2029 end)",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "mg_peak_chg",
+      "path": [
+        "changes",
+        {
+          "key": "peak_draw",
+          "scenario": "stress_margin"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "550.2050111736817",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_margin",
+      "shown": "+550.2",
+      "unit": "$m change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "mg_refi",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_margin"
+        },
+        "measures",
+        {
+          "key": "refinancing_need"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "1875.0",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_margin",
+      "shown": "1,875.0",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "mg_refi_chg",
+      "path": [
+        "changes",
+        {
+          "key": "refinancing_need",
+          "scenario": "stress_margin"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "602.6421653104403",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_margin",
+      "shown": "+602.6",
+      "unit": "$m change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "mg_cov",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_margin"
+        },
+        "measures",
+        {
+          "key": "tightest_covenant"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "6.986236193977718",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_margin",
+      "shown": "6.99x",
+      "unit": "x"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "mg_cov_at",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_margin"
+        },
+        "measures",
+        {
+          "key": "tightest_covenant"
+        },
+        "at"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "four quarters to 2027-09-30, pass",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_margin",
+      "shown": "four quarters to 2027-09-30, pass",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "mg_cov_chg",
+      "path": [
+        "changes",
+        {
+          "key": "tightest_covenant",
+          "scenario": "stress_margin"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "-1.7325017463153118",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_margin",
+      "shown": "-1.73x",
+      "unit": "x change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "mg_dscr",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_margin"
+        },
+        "measures",
+        {
+          "key": "lowest_dscr"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "0.6220245347420241",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_margin",
+      "shown": "0.62x",
+      "unit": "x"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "mg_dscr_chg",
+      "path": [
+        "changes",
+        {
+          "key": "lowest_dscr",
+          "scenario": "stress_margin"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "-0.9700915992611143",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_margin",
+      "shown": "-0.97x",
+      "unit": "x change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "mg_lev",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_margin"
+        },
+        "measures",
+        {
+          "key": "highest_leverage"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "2.435314487738963",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_margin",
+      "shown": "2.44x",
+      "unit": "x"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "mg_lev_chg",
+      "path": [
+        "changes",
+        {
+          "key": "highest_leverage",
+          "scenario": "stress_margin"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "0.5985815532453116",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_margin",
+      "shown": "+0.60x",
+      "unit": "x change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rt_validation",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_rates"
+        },
+        "validation"
+      ],
+      "period": "D-006 benchmark",
+      "raw": "failed",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_rates",
+      "shown": "failed",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rt_checks",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_rates"
+        },
+        "passed"
+      ],
+      "period": "the schedule's own checks",
+      "raw": "True",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_rates",
+      "shown": "yes",
+      "unit": "flag"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rt_run",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_rates"
+        },
+        "run_id"
+      ],
+      "period": "the kept run",
+      "raw": "20261205T113335.496072Z-f83d2e20149a",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_rates",
+      "shown": "20261205T113335.496072Z-f83d2e20149a",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rt_liq",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_rates"
+        },
+        "measures",
+        {
+          "key": "min_liquidity_annual"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "66.41666992389253",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_rates",
+      "shown": "66.4",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rt_liq_chg",
+      "path": [
+        "changes",
+        {
+          "key": "min_liquidity_annual",
+          "scenario": "stress_rates"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "-84.89727598563422",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_rates",
+      "shown": "-84.9",
+      "unit": "$m change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rt_liqq",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_rates"
+        },
+        "measures",
+        {
+          "key": "min_liquidity_quarterly"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "-727.5555935391368",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_rates",
+      "shown": "-727.6",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rt_liqq_chg",
+      "path": [
+        "changes",
+        {
+          "key": "min_liquidity_quarterly",
+          "scenario": "stress_rates"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "-141.3667588495772",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_rates",
+      "shown": "-141.4",
+      "unit": "$m change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rt_gap",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_rates"
+        },
+        "measures",
+        {
+          "key": "first_gap"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "727.5555935391368",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_rates",
+      "shown": "727.6",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rt_gap_at",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_rates"
+        },
+        "measures",
+        {
+          "key": "first_gap"
+        },
+        "at"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "2030-10-21 (revolver expires; CP repaid)",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_rates",
+      "shown": "2030-10-21 (revolver expires; CP repaid)",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rt_gap_chg",
+      "path": [
+        "changes",
+        {
+          "key": "first_gap",
+          "scenario": "stress_rates"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "None",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_rates",
+      "shown": "by date",
+      "unit": "$m change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rt_big",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_rates"
+        },
+        "measures",
+        {
+          "key": "largest_gap"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "727.5555935391368",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_rates",
+      "shown": "727.6",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rt_big_at",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_rates"
+        },
+        "measures",
+        {
+          "key": "largest_gap"
+        },
+        "at"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "2030-10-21 (revolver expires; CP repaid)",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_rates",
+      "shown": "2030-10-21 (revolver expires; CP repaid)",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rt_big_chg",
+      "path": [
+        "changes",
+        {
+          "key": "largest_gap",
+          "scenario": "stress_rates"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "141.3667588495772",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_rates",
+      "shown": "+141.4",
+      "unit": "$m change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rt_peak",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_rates"
+        },
+        "measures",
+        {
+          "key": "peak_draw"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "1193.4415329307062",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_rates",
+      "shown": "1,193.4",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rt_peak_at",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_rates"
+        },
+        "measures",
+        {
+          "key": "peak_draw"
+        },
+        "at"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "2030-09-30 (Q3 FY2030 end)",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_rates",
+      "shown": "2030-09-30 (Q3 FY2030 end)",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rt_peak_chg",
+      "path": [
+        "changes",
+        {
+          "key": "peak_draw",
+          "scenario": "stress_rates"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "137.76254410438787",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_rates",
+      "shown": "+137.8",
+      "unit": "$m change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rt_refi",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_rates"
+        },
+        "measures",
+        {
+          "key": "refinancing_need"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "1413.7245935391368",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_rates",
+      "shown": "1,413.7",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rt_refi_chg",
+      "path": [
+        "changes",
+        {
+          "key": "refinancing_need",
+          "scenario": "stress_rates"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "141.36675884957708",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_rates",
+      "shown": "+141.4",
+      "unit": "$m change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rt_cov",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_rates"
+        },
+        "measures",
+        {
+          "key": "tightest_covenant"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "8.178214063948506",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_rates",
+      "shown": "8.18x",
+      "unit": "x"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rt_cov_at",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_rates"
+        },
+        "measures",
+        {
+          "key": "tightest_covenant"
+        },
+        "at"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "four quarters to 2027-09-30, pass",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_rates",
+      "shown": "four quarters to 2027-09-30, pass",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rt_cov_chg",
+      "path": [
+        "changes",
+        {
+          "key": "tightest_covenant",
+          "scenario": "stress_rates"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "-0.5405238763445244",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_rates",
+      "shown": "-0.54x",
+      "unit": "x change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rt_dscr",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_rates"
+        },
+        "measures",
+        {
+          "key": "lowest_dscr"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "1.4955658843398116",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_rates",
+      "shown": "1.50x",
+      "unit": "x"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rt_dscr_chg",
+      "path": [
+        "changes",
+        {
+          "key": "lowest_dscr",
+          "scenario": "stress_rates"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "-0.09655024966332681",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_rates",
+      "shown": "-0.10x",
+      "unit": "x change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rt_lev",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_rates"
+        },
+        "measures",
+        {
+          "key": "highest_leverage"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "1.8367329344936514",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_rates",
+      "shown": "1.84x",
+      "unit": "x"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "rt_lev_chg",
+      "path": [
+        "changes",
+        {
+          "key": "highest_leverage",
+          "scenario": "stress_rates"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "0.0",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_rates",
+      "shown": "+0.00x",
+      "unit": "x change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "iv_validation",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_inventory"
+        },
+        "validation"
+      ],
+      "period": "D-006 benchmark",
+      "raw": "failed",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_inventory",
+      "shown": "failed",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "iv_checks",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_inventory"
+        },
+        "passed"
+      ],
+      "period": "the schedule's own checks",
+      "raw": "True",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_inventory",
+      "shown": "yes",
+      "unit": "flag"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "iv_run",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_inventory"
+        },
+        "run_id"
+      ],
+      "period": "the kept run",
+      "raw": "20261205T113338.352131Z-453e93a78448",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_inventory",
+      "shown": "20261205T113338.352131Z-453e93a78448",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "iv_liq",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_inventory"
+        },
+        "measures",
+        {
+          "key": "min_liquidity_annual"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "-88.10815537145447",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_inventory",
+      "shown": "-88.1",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "iv_liq_chg",
+      "path": [
+        "changes",
+        {
+          "key": "min_liquidity_annual",
+          "scenario": "stress_inventory"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "-239.42210128098122",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_inventory",
+      "shown": "-239.4",
+      "unit": "$m change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "iv_liqq",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_inventory"
+        },
+        "measures",
+        {
+          "key": "min_liquidity_quarterly"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "-826.8150722022739",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_inventory",
+      "shown": "-826.8",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "iv_liqq_chg",
+      "path": [
+        "changes",
+        {
+          "key": "min_liquidity_quarterly",
+          "scenario": "stress_inventory"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "-240.62623751271428",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_inventory",
+      "shown": "-240.6",
+      "unit": "$m change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "iv_gap",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_inventory"
+        },
+        "measures",
+        {
+          "key": "first_gap"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "826.8150722022739",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_inventory",
+      "shown": "826.8",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "iv_gap_at",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_inventory"
+        },
+        "measures",
+        {
+          "key": "first_gap"
+        },
+        "at"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "2030-10-21 (revolver expires; CP repaid)",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_inventory",
+      "shown": "2030-10-21 (revolver expires; CP repaid)",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "iv_gap_chg",
+      "path": [
+        "changes",
+        {
+          "key": "first_gap",
+          "scenario": "stress_inventory"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "None",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_inventory",
+      "shown": "by date",
+      "unit": "$m change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "iv_big",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_inventory"
+        },
+        "measures",
+        {
+          "key": "largest_gap"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "826.8150722022739",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_inventory",
+      "shown": "826.8",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "iv_big_at",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_inventory"
+        },
+        "measures",
+        {
+          "key": "largest_gap"
+        },
+        "at"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "2030-10-21 (revolver expires; CP repaid)",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_inventory",
+      "shown": "2030-10-21 (revolver expires; CP repaid)",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "iv_big_chg",
+      "path": [
+        "changes",
+        {
+          "key": "largest_gap",
+          "scenario": "stress_inventory"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "240.62623751271428",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_inventory",
+      "shown": "+240.6",
+      "unit": "$m change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "iv_peak",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_inventory"
+        },
+        "measures",
+        {
+          "key": "peak_draw"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "1295.3005890261438",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_inventory",
+      "shown": "1,295.3",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "iv_peak_at",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_inventory"
+        },
+        "measures",
+        {
+          "key": "peak_draw"
+        },
+        "at"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "2030-09-30 (Q3 FY2030 end)",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_inventory",
+      "shown": "2030-09-30 (Q3 FY2030 end)",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "iv_peak_chg",
+      "path": [
+        "changes",
+        {
+          "key": "peak_draw",
+          "scenario": "stress_inventory"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "239.62160019982548",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_inventory",
+      "shown": "+239.6",
+      "unit": "$m change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "iv_refi",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_inventory"
+        },
+        "measures",
+        {
+          "key": "refinancing_need"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "1512.9840722022739",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_inventory",
+      "shown": "1,513.0",
+      "unit": "$m"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "iv_refi_chg",
+      "path": [
+        "changes",
+        {
+          "key": "refinancing_need",
+          "scenario": "stress_inventory"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "240.62623751271417",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_inventory",
+      "shown": "+240.6",
+      "unit": "$m change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "iv_cov",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_inventory"
+        },
+        "measures",
+        {
+          "key": "tightest_covenant"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "8.674927817543058",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_inventory",
+      "shown": "8.67x",
+      "unit": "x"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 1,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "iv_cov_at",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_inventory"
+        },
+        "measures",
+        {
+          "key": "tightest_covenant"
+        },
+        "at"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "four quarters to 2027-09-30, pass",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_inventory",
+      "shown": "four quarters to 2027-09-30, pass",
+      "unit": "text"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "iv_cov_chg",
+      "path": [
+        "changes",
+        {
+          "key": "tightest_covenant",
+          "scenario": "stress_inventory"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "-0.043810122749972535",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_inventory",
+      "shown": "-0.04x",
+      "unit": "x change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "iv_dscr",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_inventory"
+        },
+        "measures",
+        {
+          "key": "lowest_dscr"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "1.3547022403384357",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_inventory",
+      "shown": "1.35x",
+      "unit": "x"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "iv_dscr_chg",
+      "path": [
+        "changes",
+        {
+          "key": "lowest_dscr",
+          "scenario": "stress_inventory"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "-0.23741389366470278",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_inventory",
+      "shown": "-0.24x",
+      "unit": "x change"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "iv_lev",
+      "path": [
+        "columns",
+        {
+          "scenario": "stress_inventory"
+        },
+        "measures",
+        {
+          "key": "highest_leverage"
+        },
+        "value"
+      ],
+      "period": "the run's forecast, quarterly allocation",
+      "raw": "1.8367329344936514",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_inventory",
+      "shown": "1.84x",
+      "unit": "x"
+    },
+    {
+      "as_of": "2026-11-28",
+      "code": "221cea163c64d483d9e4bf5808adda3c381136f7",
+      "command": "liquidity headroom",
+      "digits": 2,
+      "entry_id": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+      "key": "iv_lev_chg",
+      "path": [
+        "changes",
+        {
+          "key": "highest_leverage",
+          "scenario": "stress_inventory"
+        },
+        "change"
+      ],
+      "period": "change from the base",
+      "raw": "0.0",
+      "result_sha256": "33db3e975aaf4a91a4b33c4ebf8f1a91c9ca539458e8cc80d552fea506fd68a0",
+      "scenario": "stress_inventory",
+      "shown": "+0.00x",
+      "unit": "x change"
+    }
+  ],
+  "file": "stress_report.md",
+  "kind": "stress-report",
+  "log": "outputs/run_log.jsonl",
+  "stamp": {
+    "as_of": "2026-11-28",
+    "basis": [
+      "as_of:2026-11-28"
+    ],
+    "built": "2026-12-18",
+    "source_cutoffs": [
+      "2026-11-28"
+    ],
+    "version": 1
+  },
+  "template_sha256": "7bfb03294b9596c31da60e08b4f1d0b7313c087b71ba540d7d2a1688157fa154",
+  "text_sha256": "ae180279f202506d3923a2190674f4a3abf12a0256ef0b8620cfd219d897e052"
+}

@@ -1,0 +1,95 @@
+{
+  "cik": 320193,
+  "issuer": "APPLE INC",
+  "cutoff": "2026-11-28",
+  "decision": {
+    "outcome": "approve_with_conditions",
+    "text": "Hold the simulated revolver the pinned generator gives Apple in the M4 book, on the two conditions below. Simulated, not a real position, a rating or advice.",
+    "conditions": [
+      {
+        "text": "The approval covers only the simulated revolver the pinned case study shows: no larger commitment and no maturity extension without a new committee decision.",
+        "test": "`aegis deliver case-study --cik 320193 --as-of 2026-11-28`",
+        "pass": "The revolver shows a commitment of {{case.rv_commitment}} $m in the {{case.rv_bucket}} bucket, and no other facility is held.",
+        "answers": [
+          "commitment-limit"
+        ]
+      },
+      {
+        "text": "Once the issuer's next 10-K is in the store, re-run the case study and bring the hold back to the committee for fresh approval, with documented interest expense and a dated liquidity schedule under a full draw of the revolver.",
+        "test": "`aegis deliver case-study --cik 320193 --as-of 2027-11-30`, on a store that holds that 10-K",
+        "pass": "The watch flag is off, leverage is measured, interest cover is available, and a dated schedule shows no uncovered payment with the revolver fully drawn.",
+        "answers": [
+          "co-retest",
+          "annual-review"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "case",
+      "folder": "docs/deliverables/aapl/2026-11-28/case_study",
+      "manifest_sha256": "c53a7564b5b549727b7ad42c9779794e0c7c430f16005956782cea4871bb4e95"
+    }
+  ],
+  "roles": [
+    {
+      "role": "credit_officer",
+      "author": "Claude",
+      "stance": "support_with_conditions",
+      "conditions": [
+        {
+          "id": "co-retest",
+          "text": "Re-run the case study once the issuer's next 10-K is in the store, and send the hold back to the committee if the watch flag is on or leverage can no longer be measured.",
+          "met": true
+        }
+      ],
+      "sha256": "3603be9d4def3f402bd601389cc97c7f4f678cd146b7f45c84b90d767c4b4709"
+    },
+    {
+      "role": "equity_analyst",
+      "author": "Claude",
+      "stance": "support",
+      "conditions": [],
+      "sha256": "9ff07c37e85ad7eeb26c4ae80e255e664f1291d57c4a2f082063bcc50dc5491e"
+    },
+    {
+      "role": "treasury",
+      "author": "Claude",
+      "stance": "support",
+      "conditions": [],
+      "sha256": "6794795da691b90cce8498d2072a0a2c937d7a089e140c92779021960951e9d0"
+    },
+    {
+      "role": "validator",
+      "author": "Codex",
+      "stance": "support_with_conditions",
+      "conditions": [
+        {
+          "id": "commitment-limit",
+          "text": "Limit the hold to the existing simulated revolver with funded and undrawn amounts together capped at USD {{case.rv_commitment}} million and no maturity extension.",
+          "met": true
+        },
+        {
+          "id": "annual-review",
+          "text": "At the next 10-K, require fresh committee approval for continued support based on documented interest expense and a dated liquidity schedule showing no uncovered payments under full draw.",
+          "met": true
+        }
+      ],
+      "sha256": "ce3cd0b5978fca1e6f55db679911a9fe0afa821af9fcf3938f51c3ad694738b9"
+    }
+  ],
+  "dissent": [],
+  "stamp": {
+    "version": 1,
+    "built": "2026-12-17",
+    "basis": [
+      "own-year 10-K as filed",
+      "simulated, no filing"
+    ],
+    "as_of": "2026-11-28",
+    "source_cutoffs": [
+      "2026-11-28"
+    ]
+  }
+}

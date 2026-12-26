@@ -1,0 +1,6 @@
+accession,reason,confirmed_by,confirmed_on,decision
+0001683168-26-003002,"the filer's own schema uses xbrldt substitution groups without importing http://xbrl.org/2005/xbrldt, so it cannot be read whole","Claude (evidence checked by Codex, BAG1)",2026-12-21,D-228
+0001683168-26-007653,"the filer's own schema uses xbrldt substitution groups without importing http://xbrl.org/2005/xbrldt, so it cannot be read whole","Claude (evidence checked by Codex, BAG1)",2026-12-21,D-228
+0001493152-26-034187,"the filer's own schema uses xbrldt substitution groups without importing http://xbrl.org/2005/xbrldt, so it cannot be read whole","Claude (evidence checked by Codex, BAG1)",2026-12-21,D-228
+0001493152-25-020857,"the filer's own schema uses xbrldt substitution groups without importing http://xbrl.org/2005/xbrldt, so it cannot be read whole","Claude (evidence checked by Codex, BAG1)",2026-12-21,D-228
+0001683168-26-001641,"the filer's own schema uses xbrldt substitution groups without importing http://xbrl.org/2005/xbrldt, so it cannot be read whole","Claude (evidence checked by Codex, BAG1)",2026-12-21,D-228

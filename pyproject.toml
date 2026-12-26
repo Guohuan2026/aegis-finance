@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aegis-finance"
+version = "0.1.0"
+description = "Aegis Finance: corporate credit, valuation and financial-decision platform (educational)"
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [{ name = "Guohuan Yu" }]
+license = { text = "MIT" }
+dependencies = [
+    "arelle-release==2.48.1",
+    "duckdb>=1.1",
+    "openpyxl>=3.1.5",
+    "pandas>=2.2",
+    "xlrd==2.0.2",  # Treasury publishes its corporate yield curve as old .xls files only (D-236)
+]
+
+[project.optional-dependencies]
+dev = ["hypothesis>=6.170", "pytest>=8", "ruff>=0.6"]
+# the read-only app page only (D-171, D-173); the core package never imports it
+app = ["streamlit==1.68.0"]
+
+[project.scripts]
+aegis = "aegis.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+aegis = ["store/*.sql", "standardize/*.csv"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -m 'not network'"
+markers = [
+    "network: downloads live data from SEC EDGAR, the Bank of Canada, the Federal Reserve Board or the US Treasury (deselected by default)",
+    "libreoffice: recalculates with the pinned LibreOffice (D-051, D-052); skipped when it is absent, unless AEGIS_LIBREOFFICE=required",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]

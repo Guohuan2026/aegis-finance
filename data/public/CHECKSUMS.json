@@ -1,0 +1,249 @@
+{
+ "about": "What `aegis reproduce` must rebuild (docs/METHODOLOGY.md, section 38). Made by scripts/make_public_case.py.",
+ "extract_sha256": "31e2e8bc5fa2990fe6f4197dc2cc257ecfa31952008fc93e5a596a1396804e4f",
+ "entries": {
+  "0545260359c37ce0473b60512397a14a5f0be4b4d8e6e8b0b233d643bddb2a46": "credit cfads",
+  "05ef8dfc24402917b0042549a83cee865ae59814bd5bee7ab15afafd2a4a1d08": "committee decision",
+  "069384d7db1f4b2180f1458423d14c960fdbfb5153d5011d8321b0f862a98ef3": "credit ladder",
+  "234bec88163a9289f8af25ac58cb54c0041155cc789e2337cb17f6e713127323": "liquidity quarterly",
+  "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9": "treasury table",
+  "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7": "monitor watchlist",
+  "4b865e5b80b3e175dd47c124f7f7829b4feba8f7a07a09bef5c6b2cc0d30714a": "value wacc",
+  "4daa3c77e2e6a325ba1bf2fd82cb24cd0c67f0d5395fc77c57b7ffebe84a1327": "credit metrics",
+  "689af3fc4e0c883179c617b9ae47c36252e71cbc83703941b88e7473206be5bc": "value grid wacc-growth",
+  "7794d4bdfe4f0e19b4c2437b59c028415da6f1a90960cfc91850fc18c27f7578": "credit risk",
+  "7e3e1f71d31bd87c7f4c296516caed7db3c325c864b84006cc6e239f8f0f6109": "portfolio hold",
+  "868c1b3bd8c85a2bde0c8f92db2cd0dc15e90af33a7e18a77e35add12bca774c": "liquidity refinancing",
+  "9a548b197523fff781babb0f7e8c8c394be1cc2df5511f603ee57027dcc7cdba": "credit bridge",
+  "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9": "liquidity headroom",
+  "ad081214d9f35006d6598f09ddb4eaf3d0c8433c3e199b31a2ca6562ef784eac": "credit ltm",
+  "af6e1196fb3056bafc1f8837dc6cd933219f7ceb92a849a951afe1fd65c670be": "portfolio exposures",
+  "b3f35efe86a376742b620a51a0c6495485789051af76ed66629646391627d386": "value dcf",
+  "b4ea06a320470b26256058a300012db0c8bd387ecf8844d7bbaf334b1b87a0f0": "value grid margin-growth",
+  "c524e74638bf9eb79f23a3d2fb79cb1fcf2a772bc6ed94bb8601e7481b2b0c05": "liquidity covenant",
+  "d11b03cce59095fb3236c2fca6b691f834c802cbb6e9777be0eb633a39c0c5af": "value bridge",
+  "d3cfa5899b25e6c017687dc5685194b25d8751bf2fac8752f26890b917f1c680": "committee decision",
+  "f9a40e24073f930f0d135ea3cab0e1de8ebb4f758ea913fb69ec2c3e86f003ab": "liquidity headroom"
+ },
+ "cut_lines": {
+  "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9": [
+   "config.argv[4]",
+   "inputs.write.path"
+  ]
+ },
+ "forecasts": {
+  "hsy_base": {
+   "approved_run": "20261202T210421.356488Z-623c2fe45b7c",
+   "label": "base case: Guohuan's picks from the guided H5 (D-059); every other driver keeps the mechanical value",
+   "sha256": "d336fb397bfd90e470c808e23e5c9277ed2a1a33a0e27abe1d2697154d177635",
+   "checksum": "82d1a4a72c2f26f597960f52e55c7042cd230435bcdd513cb7a6d2c86832de4c"
+  },
+  "hsy_downside": {
+   "approved_run": "20261205T000451.857035Z-2d27eb8adf0c",
+   "label": "downside case: a cocoa squeeze, volume loss and dearer funding from FY2027 (slice 4a, D-081)",
+   "sha256": "bb2ecf18d778440f5f26b594dd4148d66be73bd2eb3dc86094aa33a27e0f944a",
+   "checksum": "63e00d1470bb11b219f5ce15423e488b54455264f2f1393606d852681f935471"
+  },
+  "hsy_stress_revenue": {
+   "approved_run": "20261205T113329.443170Z-e060f21b5374",
+   "label": "one-factor stress: sales growth 2 points lower, FY2027-FY2030 (slice 4c, D-084)",
+   "sha256": "487b132df0922859792462de231f2be706c69b483983525294797dde2a91f467",
+   "checksum": "a618d07d4da6ccbe5ba73d8fd7f32f0c4bd10fe7b6a5b7ad2361f2d739e8a259"
+  },
+  "hsy_stress_margin": {
+   "approved_run": "20261205T113332.551882Z-024c196d9115",
+   "label": "one-factor stress: gross margin 4 points lower, FY2027-FY2030 (slice 4c, D-084)",
+   "sha256": "fb740f0ae689e6524a7fada1c3abf7e4ef4c4349b7ae1922d52b61d1bed25876",
+   "checksum": "868e822735aa8adb1baebeb37e3036493ca199f234eea282e8e13a2b0dbdc7af"
+  },
+  "hsy_stress_rates": {
+   "approved_run": "20261205T113335.496072Z-f83d2e20149a",
+   "label": "one-factor stress: new borrowing 2 points dearer, FY2027-FY2030 (slice 4c, D-084)",
+   "sha256": "857109ed4757ed57509503d39edab9db392ca9828b0ce2d50eef91be34a990f9",
+   "checksum": "39a4445be91754d747b952ad14cf8a395720c0d1949274d52600cb043f592690"
+  },
+  "hsy_stress_inventory": {
+   "approved_run": "20261205T113338.352131Z-453e93a78448",
+   "label": "one-factor stress: inventory held 10 days longer, FY2027-FY2030 (slice 4c, D-084)",
+   "sha256": "c14f0442592cd0a2598077b8191cdcc89b6a05b9f55bf00795650a74ce03bd31",
+   "checksum": "a843650ef3adb0f17d2c7af2d4866d9f63ce98a7fa8a76e7ddb034277d137b42"
+  }
+ },
+ "results": {
+  "credit metrics": {
+   "entry": "4daa3c77e2e6a325ba1bf2fd82cb24cd0c67f0d5395fc77c57b7ffebe84a1327",
+   "checksum": "f53d70e5fbb2eadbd6b56f704e5bcb3190c8189c7c5947a8357ca79f4d260a69"
+  },
+  "credit bridge": {
+   "entry": "9a548b197523fff781babb0f7e8c8c394be1cc2df5511f603ee57027dcc7cdba",
+   "checksum": "bf4d9105dd206b210af0c5b720160089c407ee73ba15cd7e16ebef8f9d1fd28e"
+  },
+  "credit cfads": {
+   "entry": "0545260359c37ce0473b60512397a14a5f0be4b4d8e6e8b0b233d643bddb2a46",
+   "checksum": "e7b3d4324162bea84bcbe502c645cfe881a805402cf1833a4e9f9e7cd9af1478"
+  },
+  "credit ladder": {
+   "entry": "069384d7db1f4b2180f1458423d14c960fdbfb5153d5011d8321b0f862a98ef3",
+   "checksum": "aa646ff816394bada8db8070c5219dbfab9b5aa97fb9d79f70c22c9c9e0a5d7e"
+  },
+  "credit ltm": {
+   "entry": "ad081214d9f35006d6598f09ddb4eaf3d0c8433c3e199b31a2ca6562ef784eac",
+   "checksum": "129c5972b3450c82b31df88dbee90fc8da0ebc5ac88a3a2aaa9d8310e6e86329"
+  },
+  "credit risk": {
+   "entry": "7794d4bdfe4f0e19b4c2437b59c028415da6f1a90960cfc91850fc18c27f7578",
+   "checksum": "fe0f086e391180cd87c719887e764fd77bab589fd84265b935aea9a71ef02b9f"
+  },
+  "liquidity quarterly": {
+   "entry": "234bec88163a9289f8af25ac58cb54c0041155cc789e2337cb17f6e713127323",
+   "checksum": "dbbc43d81f983e7c154fb60fd49e9da6d101158095bd50cd704b7b73c14678ff"
+  },
+  "liquidity covenant": {
+   "entry": "c524e74638bf9eb79f23a3d2fb79cb1fcf2a772bc6ed94bb8601e7481b2b0c05",
+   "checksum": "2f3636ec5137e8078a9150214b727681be3e300ca7f8f14d958212e1fb6881a4"
+  },
+  "liquidity refinancing": {
+   "entry": "868c1b3bd8c85a2bde0c8f92db2cd0dc15e90af33a7e18a77e35add12bca774c",
+   "checksum": "b0b872555c258bae4ac76cba8d457a1530eba5bb25f6e129cbca01edd0a7a7e8"
+  },
+  "liquidity headroom": {
+   "entry": "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9",
+   "checksum": "a2f13c88fde1a6f64ea96b4782ee9c6b5ee3305c2901d9c9807c18959465d96f"
+  },
+  "value wacc": {
+   "entry": "4b865e5b80b3e175dd47c124f7f7829b4feba8f7a07a09bef5c6b2cc0d30714a",
+   "checksum": "30bcf461cd3be54ed885d398aa0fbdf3fa911be330b5a6cb880be0fb262ce704"
+  },
+  "value dcf": {
+   "entry": "b3f35efe86a376742b620a51a0c6495485789051af76ed66629646391627d386",
+   "checksum": "cee630356f50f9bf76ffe76d9ed2d8f2d6eac3702d87753d0148bb0c4b5e0bc9"
+  },
+  "value bridge": {
+   "entry": "d11b03cce59095fb3236c2fca6b691f834c802cbb6e9777be0eb633a39c0c5af",
+   "checksum": "f7c9ad9b47a2801d37dfbaa86cf8c0ce6ec698afc036b5e4ad15e94e2a9181dc"
+  },
+  "value grid wacc-growth": {
+   "entry": "689af3fc4e0c883179c617b9ae47c36252e71cbc83703941b88e7473206be5bc",
+   "checksum": "331cafd63f60c9b844c64a623498cb124101f9005a4cc0627b12a2a99865099f"
+  },
+  "value grid margin-growth": {
+   "entry": "b4ea06a320470b26256058a300012db0c8bd387ecf8844d7bbaf334b1b87a0f0",
+   "checksum": "5760cdf98fad73b39c04baf1ecfab12569d2efe9e9d1b04427d0fbb9f0b819ce"
+  }
+ },
+ "reports": {
+  "docs/committee/aapl/2026-11-28": [
+   "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+   "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+   "af6e1196fb3056bafc1f8837dc6cd933219f7ceb92a849a951afe1fd65c670be"
+  ],
+  "docs/committee/flr/2026-11-28": [
+   "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+   "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+   "af6e1196fb3056bafc1f8837dc6cd933219f7ceb92a849a951afe1fd65c670be"
+  ],
+  "docs/deliverables/aapl/2026-11-28/case_study": [
+   "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+   "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+   "af6e1196fb3056bafc1f8837dc6cd933219f7ceb92a849a951afe1fd65c670be"
+  ],
+  "docs/deliverables/aapl/2026-11-28/final_case_study": [
+   "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+   "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+   "af6e1196fb3056bafc1f8837dc6cd933219f7ceb92a849a951afe1fd65c670be",
+   "d3cfa5899b25e6c017687dc5685194b25d8751bf2fac8752f26890b917f1c680"
+  ],
+  "docs/deliverables/flr/2026-11-28/case_study": [
+   "367792fa40438af578d32bcdaa3ac008304ab887b0129f46ffc3b1c93bf11cd9",
+   "3f534829f9ef7e96f6b91d26942c5aa42e8828dca2730d93f03064ad6cea4cc7",
+   "af6e1196fb3056bafc1f8837dc6cd933219f7ceb92a849a951afe1fd65c670be"
+  ],
+  "docs/deliverables/hsy/2026-11-28/credit_memo": [
+   "069384d7db1f4b2180f1458423d14c960fdbfb5153d5011d8321b0f862a98ef3",
+   "234bec88163a9289f8af25ac58cb54c0041155cc789e2337cb17f6e713127323",
+   "7794d4bdfe4f0e19b4c2437b59c028415da6f1a90960cfc91850fc18c27f7578",
+   "868c1b3bd8c85a2bde0c8f92db2cd0dc15e90af33a7e18a77e35add12bca774c",
+   "ad081214d9f35006d6598f09ddb4eaf3d0c8433c3e199b31a2ca6562ef784eac",
+   "c524e74638bf9eb79f23a3d2fb79cb1fcf2a772bc6ed94bb8601e7481b2b0c05",
+   "f9a40e24073f930f0d135ea3cab0e1de8ebb4f758ea913fb69ec2c3e86f003ab"
+  ],
+  "docs/deliverables/hsy/2026-11-28/exposure_note": [
+   "7e3e1f71d31bd87c7f4c296516caed7db3c325c864b84006cc6e239f8f0f6109"
+  ],
+  "docs/deliverables/hsy/2026-11-28/stress_demo": [
+   "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9"
+  ],
+  "docs/deliverables/hsy/2026-11-28/stress_report": [
+   "9eada2f929dbdecc5328a5d817edc725bd9c224005160c3e28a3917e447d7bc9"
+  ]
+ },
+ "reports_not_checked": {
+  "docs/committee/hsy/2026-11-28": "it needs Hershey's typed closing price, which is not published (H3)",
+  "docs/deliverables/hsy/2026-11-28/final_credit_memo": "it needs Hershey's typed closing price, which is not published (H3)",
+  "docs/deliverables/hsy/2026-11-28/final_valuation_report": "it needs Hershey's typed closing price, which is not published (H3)",
+  "docs/deliverables/hsy/2026-11-28/valuation_report": "it needs Hershey's typed closing price, which is not published (H3)",
+  "docs/deliverables/m5/2026-11-28/presentation": "it needs Hershey's typed closing price, which is not published (H3)"
+ },
+ "results_not_here": {
+  "value comps": "it needs Hershey's typed closing price, which is not published (H3)",
+  "value reverse revenue-growth": "it needs Hershey's typed closing price, which is not published (H3)",
+  "value reverse gross-margin": "it needs Hershey's typed closing price, which is not published (H3)"
+ },
+ "decisions": [
+  "006",
+  "061",
+  "065",
+  "067",
+  "068",
+  "072",
+  "073",
+  "074",
+  "077",
+  "081",
+  "083",
+  "084",
+  "085",
+  "086",
+  "087",
+  "088",
+  "090",
+  "092",
+  "093",
+  "094",
+  "095",
+  "096",
+  "097",
+  "099",
+  "101",
+  "109",
+  "111",
+  "114",
+  "116",
+  "122",
+  "150",
+  "151",
+  "153",
+  "157",
+  "164",
+  "165",
+  "177",
+  "181",
+  "182",
+  "183",
+  "187",
+  "189",
+  "191",
+  "193",
+  "194",
+  "195",
+  "196",
+  "197",
+  "199",
+  "200",
+  "202",
+  "203",
+  "204",
+  "205",
+  "210"
+ ]
+}

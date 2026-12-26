@@ -1,0 +1,118 @@
+# Universe 10-K XBRL download plan, reserve 4 (M4 slice 3d; D-131, D-136): for each issuer of this
+# release of data/curated/universe_ranked.csv, the 10-Ks of its latest three fiscal years usable by the
+# 2026-11-28 cutoff, one -xbrl.zip per filing. Written by `aegis universe xbrl-plan`. `aegis ingest` admits
+# only companies Guohuan approved in data/curated/universe_pool.csv. The SEC User-Agent is read from
+# SEC_USER_AGENT at run time and never written to disk.
+
+raw_root = "data/raw"
+manifest_root = "data/manifests"
+
+[[sec.company]]  # 61. DIAMONDBACK ENERGY, INC.
+cik = 1539838
+ticker = "CIK1539838"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/1539838/000153983826000010/0001539838-26-000010-xbrl.zip",  # FY ending 2025-12-31, filed 2026-02-25
+    "Archives/edgar/data/1539838/000153983825000021/0001539838-25-000021-xbrl.zip",  # FY ending 2024-12-31, filed 2025-02-26
+    "Archives/edgar/data/1539838/000153983824000019/0001539838-24-000019-xbrl.zip",  # FY ending 2023-12-31, filed 2024-02-22
+]
+
+[[sec.company]]  # 62. TOLL BROTHERS, INC.
+cik = 794170
+ticker = "CIK794170"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/794170/000079417025000112/0000794170-25-000112-xbrl.zip",  # FY ending 2025-10-31, filed 2025-12-19
+    "Archives/edgar/data/794170/000079417024000051/0000794170-24-000051-xbrl.zip",  # FY ending 2024-10-31, filed 2024-12-20
+    "Archives/edgar/data/794170/000079417023000066/0000794170-23-000066-xbrl.zip",  # FY ending 2023-10-31, filed 2023-12-21
+]
+
+[[sec.company]]  # 63. CALAVO GROWERS INC
+cik = 1133470
+ticker = "CIK1133470"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/1133470/000110465926003786/0001104659-26-003786-xbrl.zip",  # FY ending 2025-10-31, filed 2026-01-14
+    "Archives/edgar/data/1133470/000155837025000209/0001558370-25-000209-xbrl.zip",  # FY ending 2024-10-31, filed 2025-01-14
+    "Archives/edgar/data/1133470/000155837024000671/0001558370-24-000671-xbrl.zip",  # FY ending 2023-10-31, filed 2024-01-31
+]
+
+[[sec.company]]  # 64. TARGET CORP
+cik = 27419
+ticker = "CIK27419"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/27419/000002741926000016/0000027419-26-000016-xbrl.zip",  # FY ending 2026-01-31, filed 2026-03-11
+    "Archives/edgar/data/27419/000002741925000018/0000027419-25-000018-xbrl.zip",  # FY ending 2025-02-01, filed 2025-03-12
+    "Archives/edgar/data/27419/000002741924000032/0000027419-24-000032-xbrl.zip",  # FY ending 2024-02-03, filed 2024-03-13
+]
+
+[[sec.company]]  # 65. DELL TECHNOLOGIES INC.
+cik = 1571996
+ticker = "CIK1571996"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/1571996/000157199626000008/0001571996-26-000008-xbrl.zip",  # FY ending 2026-01-30, filed 2026-03-16
+    "Archives/edgar/data/1571996/000157199625000034/0001571996-25-000034-xbrl.zip",  # FY ending 2025-01-31, filed 2025-03-25
+    "Archives/edgar/data/1571996/000157199624000036/0001571996-24-000036-xbrl.zip",  # FY ending 2024-02-02, filed 2024-03-25
+]
+
+[[sec.company]]  # 66. CHARTER COMMUNICATIONS, INC. /MO/
+cik = 1091667
+ticker = "CIK1091667"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/1091667/000109166726000017/0001091667-26-000017-xbrl.zip",  # FY ending 2025-12-31, filed 2026-01-30
+    "Archives/edgar/data/1091667/000109166725000034/0001091667-25-000034-xbrl.zip",  # FY ending 2024-12-31, filed 2025-01-31
+    "Archives/edgar/data/1091667/000109166724000028/0001091667-24-000028-xbrl.zip",  # FY ending 2023-12-31, filed 2024-02-02
+]
+
+[[sec.company]]  # 67. SALESFORCE, INC.
+cik = 1108524
+ticker = "CIK1108524"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/1108524/000110852426000060/0001108524-26-000060-xbrl.zip",  # FY ending 2026-01-31, filed 2026-03-02
+    "Archives/edgar/data/1108524/000110852425000006/0001108524-25-000006-xbrl.zip",  # FY ending 2025-01-31, filed 2025-03-05
+    "Archives/edgar/data/1108524/000110852424000005/0001108524-24-000005-xbrl.zip",  # FY ending 2024-01-31, filed 2024-03-06
+]
+
+[[sec.company]]  # 68. SOUTHERN COPPER CORP/
+cik = 1001838
+ticker = "CIK1001838"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/1001838/000110465926021492/0001104659-26-021492-xbrl.zip",  # FY ending 2025-12-31, filed 2026-02-27
+    "Archives/edgar/data/1001838/000155837025002017/0001558370-25-002017-xbrl.zip",  # FY ending 2024-12-31, filed 2025-03-03
+    "Archives/edgar/data/1001838/000155837024002119/0001558370-24-002119-xbrl.zip",  # FY ending 2023-12-31, filed 2024-02-29
+]
+
+[[sec.company]]  # 69. NVR INC
+cik = 906163
+ticker = "CIK906163"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/906163/000090616326000018/0000906163-26-000018-xbrl.zip",  # FY ending 2025-12-31, filed 2026-02-11
+    "Archives/edgar/data/906163/000090616325000011/0000906163-25-000011-xbrl.zip",  # FY ending 2024-12-31, filed 2025-02-12
+    "Archives/edgar/data/906163/000090616324000033/0000906163-24-000033-xbrl.zip",  # FY ending 2023-12-31, filed 2024-02-14
+]
+
+[[sec.company]]  # 70. VILLAGE FARMS INTERNATIONAL, INC.
+cik = 1584549
+ticker = "CIK1584549"
+companyfacts = false
+submissions = false
+documents = [
+    "Archives/edgar/data/1584549/000119312526104189/0001193125-26-104189-xbrl.zip",  # FY ending 2025-12-31, filed 2026-03-12
+    "Archives/edgar/data/1584549/000095017025038326/0000950170-25-038326-xbrl.zip",  # FY ending 2024-12-31, filed 2025-03-13
+    "Archives/edgar/data/1584549/000095017024030499/0000950170-24-030499-xbrl.zip",  # FY ending 2023-12-31, filed 2024-03-13
+]

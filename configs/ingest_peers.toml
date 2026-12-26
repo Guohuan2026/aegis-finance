@@ -1,0 +1,57 @@
+# Download plan for the comps peers (M3 increment 8, slice 8b; D-102, D-103). Run
+# `aegis ingest --config configs/ingest_peers.toml --dry-run` to see every URL without making a request.
+#
+# Only companies approved in data/curated/peers.csv may be downloaded: `aegis ingest` refuses a live run while any
+# company here is a peer that is not approved. The SEC User-Agent is read from SEC_USER_AGENT at run time and never
+# written to disk. Hershey is not here: its own plan is configs/ingest.toml.
+
+raw_root = "data/raw"
+manifest_root = "data/manifests"
+
+[[sec.company]]
+cik = 1103982
+ticker = "MDLZ"
+companyfacts = true
+submissions = true
+
+[[sec.company]]
+cik = 40704
+ticker = "GIS"
+companyfacts = true
+submissions = true
+
+[[sec.company]]
+cik = 1637459
+ticker = "KHC"
+companyfacts = true
+submissions = true
+
+[[sec.company]]
+cik = 91419
+ticker = "SJM"
+companyfacts = true
+submissions = true
+
+[[sec.company]]
+cik = 16732
+ticker = "CPB"
+companyfacts = true
+submissions = true
+
+[[sec.company]]
+cik = 23217
+ticker = "CAG"
+companyfacts = true
+submissions = true
+
+[[sec.company]]
+cik = 63754
+ticker = "MKC"
+companyfacts = true
+submissions = true
+
+[[sec.company]]
+cik = 48465
+ticker = "HRL"
+companyfacts = true
+submissions = true

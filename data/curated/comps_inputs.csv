@@ -1,0 +1,103 @@
+cik,input,priority,concept,sign,citation,author
+1103982,revenue,1,us-gaap:Revenues,1,"MDLZ: the tag as reported in its 10-Q accession 0001628280-26-068256, the filing used at 2026-11-28",Claude
+1103982,operating_income,1,us-gaap:OperatingIncomeLoss,1,"MDLZ: the tag as reported in its 10-Q accession 0001628280-26-068256, the filing used at 2026-11-28",Claude
+1103982,d_and_a,1,us-gaap:DepreciationAndAmortization,1,"MDLZ: the tag as reported in its 10-Q accession 0001628280-26-068256, the filing used at 2026-11-28",Claude
+1103982,d_and_a,2,us-gaap:Depreciation,1,MDLZ: fallback if the first choice is missing; tags seen in its 10-Q accession 0001628280-26-068256 or earlier filings,Claude
+1103982,d_and_a,2,us-gaap:AmortizationOfIntangibleAssets,1,MDLZ: fallback if the first choice is missing; tags seen in its 10-Q accession 0001628280-26-068256 or earlier filings,Claude
+1103982,diluted_eps,1,us-gaap:EarningsPerShareDiluted,1,"MDLZ: the tag as reported in its 10-Q accession 0001628280-26-068256, the filing used at 2026-11-28",Claude
+1103982,cash,1,us-gaap:CashAndCashEquivalentsAtCarryingValue,1,"MDLZ: the tag as reported in its 10-Q accession 0001628280-26-068256, the filing used at 2026-11-28",Claude
+1103982,cash,2,us-gaap:CashAndCashEquivalentsAtCarryingValueIncludingDiscontinuedOperations,1,MDLZ: fallback if the first choice is missing; tags seen in its 10-Q accession 0001628280-26-068256 or earlier filings,Claude
+1103982,debt,1,us-gaap:ShortTermBorrowings,1,"MDLZ: the tag as reported in its 10-Q accession 0001628280-26-068256, the filing used at 2026-11-28",Claude
+1103982,debt,1,us-gaap:LongTermDebtAndCapitalLeaseObligationsCurrent,1,"MDLZ: the tag as reported in its 10-Q accession 0001628280-26-068256, the filing used at 2026-11-28",Claude
+1103982,debt,1,us-gaap:LongTermDebtAndCapitalLeaseObligations,1,"MDLZ: the tag as reported in its 10-Q accession 0001628280-26-068256, the filing used at 2026-11-28",Claude
+1103982,nci,1,us-gaap:MinorityInterest,1,"MDLZ: the tag as reported in its 10-Q accession 0001628280-26-068256, the filing used at 2026-11-28",Claude
+1103982,shares,1,dei:EntityCommonStockSharesOutstanding,1,"MDLZ: the tag as reported in its 10-Q accession 0001628280-26-068256, the filing used at 2026-11-28",Claude
+40704,revenue,1,us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax,1,"GIS: the tag as reported in its 10-Q accession 0001628280-26-063201, the filing used at 2026-11-28",Claude
+40704,operating_income,1,us-gaap:OperatingIncomeLoss,1,"GIS: the tag as reported in its 10-Q accession 0001628280-26-063201, the filing used at 2026-11-28",Claude
+40704,d_and_a,1,us-gaap:DepreciationDepletionAndAmortization,1,"GIS: the tag as reported in its 10-Q accession 0001628280-26-063201, the filing used at 2026-11-28",Claude
+40704,diluted_eps,1,us-gaap:EarningsPerShareDiluted,1,"GIS: the tag as reported in its 10-Q accession 0001628280-26-063201, the filing used at 2026-11-28",Claude
+40704,cash,1,us-gaap:CashAndCashEquivalentsAtCarryingValue,1,"GIS: the tag as reported in its 10-Q accession 0001628280-26-063201, the filing used at 2026-11-28",Claude
+40704,debt,1,us-gaap:ShortTermBorrowings,1,"GIS: the tag as reported in its 10-Q accession 0001628280-26-063201, the filing used at 2026-11-28",Claude
+40704,debt,1,us-gaap:LongTermDebtAndCapitalLeaseObligationsCurrent,1,"GIS: the tag as reported in its 10-Q accession 0001628280-26-063201, the filing used at 2026-11-28",Claude
+40704,debt,1,us-gaap:LongTermDebtAndCapitalLeaseObligations,1,"GIS: the tag as reported in its 10-Q accession 0001628280-26-063201, the filing used at 2026-11-28",Claude
+40704,nci,1,us-gaap:MinorityInterest,1,"GIS: the tag as reported in its 10-Q accession 0001628280-26-063201, the filing used at 2026-11-28",Claude
+40704,shares,1,dei:EntityCommonStockSharesOutstanding,1,"GIS: the tag as reported in its 10-Q accession 0001628280-26-063201, the filing used at 2026-11-28",Claude
+1637459,revenue,1,us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax,1,"KHC: the tag as reported in its 10-Q accession 0001637459-26-000081, the filing used at 2026-11-28",Claude
+1637459,operating_income,1,us-gaap:OperatingIncomeLoss,1,"KHC: the tag as reported in its 10-Q accession 0001637459-26-000081, the filing used at 2026-11-28",Claude
+1637459,d_and_a,1,us-gaap:DepreciationDepletionAndAmortization,1,"KHC: the tag as reported in its 10-Q accession 0001637459-26-000081, the filing used at 2026-11-28",Claude
+1637459,diluted_eps,1,us-gaap:EarningsPerShareDiluted,1,"KHC: the tag as reported in its 10-Q accession 0001637459-26-000081, the filing used at 2026-11-28",Claude
+1637459,cash,1,us-gaap:CashAndCashEquivalentsAtCarryingValue,1,"KHC: the tag as reported in its 10-Q accession 0001637459-26-000081, the filing used at 2026-11-28",Claude
+1637459,debt,1,us-gaap:ShortTermBorrowings,1,"KHC: the tag as reported in its 10-Q accession 0001637459-26-000081, the filing used at 2026-11-28",Claude
+1637459,debt,1,us-gaap:LongTermDebtAndCapitalLeaseObligationsCurrent,1,"KHC: the tag as reported in its 10-Q accession 0001637459-26-000081, the filing used at 2026-11-28",Claude
+1637459,debt,1,us-gaap:LongTermDebtAndCapitalLeaseObligations,1,"KHC: the tag as reported in its 10-Q accession 0001637459-26-000081, the filing used at 2026-11-28",Claude
+1637459,debt,2,us-gaap:LongTermDebtAndCapitalLeaseObligationsCurrent,1,KHC: fallback if the first choice is missing; tags seen in its 10-Q accession 0001637459-26-000081 or earlier filings,Claude
+1637459,debt,2,us-gaap:LongTermDebtAndCapitalLeaseObligations,1,KHC: fallback if the first choice is missing; tags seen in its 10-Q accession 0001637459-26-000081 or earlier filings,Claude
+1637459,nci,1,us-gaap:MinorityInterest,1,"KHC: the tag as reported in its 10-Q accession 0001637459-26-000081, the filing used at 2026-11-28",Claude
+1637459,shares,1,dei:EntityCommonStockSharesOutstanding,1,"KHC: the tag as reported in its 10-Q accession 0001637459-26-000081, the filing used at 2026-11-28",Claude
+91419,revenue,1,us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax,1,"SJM: the tag as reported in its 10-Q accession 0000091419-26-000111, the filing used at 2026-11-28",Claude
+91419,operating_income,1,us-gaap:OperatingIncomeLoss,1,"SJM: the tag as reported in its 10-Q accession 0000091419-26-000111, the filing used at 2026-11-28",Claude
+91419,d_and_a,1,us-gaap:Depreciation,1,"SJM: the tag as reported in its 10-Q accession 0000091419-26-000111, the filing used at 2026-11-28",Claude
+91419,d_and_a,1,us-gaap:AmortizationOfIntangibleAssets,1,"SJM: the tag as reported in its 10-Q accession 0000091419-26-000111, the filing used at 2026-11-28",Claude
+91419,diluted_eps,1,us-gaap:EarningsPerShareDiluted,1,"SJM: the tag as reported in its 10-Q accession 0000091419-26-000111, the filing used at 2026-11-28",Claude
+91419,cash,1,us-gaap:CashAndCashEquivalentsAtCarryingValue,1,"SJM: the tag as reported in its 10-Q accession 0000091419-26-000111, the filing used at 2026-11-28",Claude
+91419,cash,2,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,1,SJM: fallback if the first choice is missing; tags seen in its 10-Q accession 0000091419-26-000111 or earlier filings,Claude
+91419,debt,1,us-gaap:ShortTermBorrowings,1,"SJM: the tag as reported in its 10-Q accession 0000091419-26-000111, the filing used at 2026-11-28",Claude
+91419,debt,1,us-gaap:LongTermDebtCurrent,1,"SJM: the tag as reported in its 10-Q accession 0000091419-26-000111, the filing used at 2026-11-28",Claude
+91419,debt,1,us-gaap:LongTermDebtNoncurrent,1,"SJM: the tag as reported in its 10-Q accession 0000091419-26-000111, the filing used at 2026-11-28",Claude
+91419,nci,1,us-gaap:MinorityInterest,1,"SJM: the tag as reported in its 10-Q accession 0000091419-26-000111, the filing used at 2026-11-28",Claude
+91419,shares,1,dei:EntityCommonStockSharesOutstanding,1,"SJM: the tag as reported in its 10-Q accession 0000091419-26-000111, the filing used at 2026-11-28",Claude
+16732,revenue,1,us-gaap:Revenues,1,"CPB: the tag as reported in its 10-K accession 0000016732-26-000026, the filing used at 2026-11-28",Claude
+16732,operating_income,1,us-gaap:OperatingIncomeLoss,1,"CPB: the tag as reported in its 10-K accession 0000016732-26-000026, the filing used at 2026-11-28",Claude
+16732,d_and_a,1,us-gaap:DepreciationDepletionAndAmortization,1,"CPB: the tag as reported in its 10-K accession 0000016732-26-000026, the filing used at 2026-11-28",Claude
+16732,diluted_eps,1,us-gaap:EarningsPerShareDiluted,1,"CPB: the tag as reported in its 10-K accession 0000016732-26-000026, the filing used at 2026-11-28",Claude
+16732,cash,1,us-gaap:CashAndCashEquivalentsAtCarryingValue,1,"CPB: the tag as reported in its 10-K accession 0000016732-26-000026, the filing used at 2026-11-28",Claude
+16732,debt,1,us-gaap:DebtLongtermAndShorttermCombinedAmount,1,"CPB: the tag as reported in its 10-K accession 0000016732-26-000026, the filing used at 2026-11-28",Claude
+16732,debt,2,us-gaap:DebtCurrent,1,CPB: fallback if the first choice is missing; tags seen in its 10-K accession 0000016732-26-000026 or earlier filings,Claude
+16732,debt,2,us-gaap:LongTermDebtAndCapitalLeaseObligations,1,CPB: fallback if the first choice is missing; tags seen in its 10-K accession 0000016732-26-000026 or earlier filings,Claude
+16732,nci,1,us-gaap:MinorityInterest,1,"CPB: the tag as reported in its 10-K accession 0000016732-26-000026, the filing used at 2026-11-28",Claude
+16732,shares,1,dei:EntityCommonStockSharesOutstanding,1,"CPB: the tag as reported in its 10-K accession 0000016732-26-000026, the filing used at 2026-11-28",Claude
+23217,revenue,1,us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax,1,"CAG: the tag as reported in its 10-Q accession 0001104659-26-112354, the filing used at 2026-11-28",Claude
+23217,operating_income,1,us-gaap:OperatingIncomeLoss,1,"CAG: the tag as reported in its 10-Q accession 0001104659-26-112354, the filing used at 2026-11-28",Claude
+23217,d_and_a,1,us-gaap:DepreciationDepletionAndAmortization,1,"CAG: the tag as reported in its 10-Q accession 0001104659-26-112354, the filing used at 2026-11-28",Claude
+23217,diluted_eps,1,us-gaap:EarningsPerShareDiluted,1,"CAG: the tag as reported in its 10-Q accession 0001104659-26-112354, the filing used at 2026-11-28",Claude
+23217,cash,1,us-gaap:CashAndCashEquivalentsAtCarryingValue,1,"CAG: the tag as reported in its 10-Q accession 0001104659-26-112354, the filing used at 2026-11-28",Claude
+23217,debt,1,us-gaap:ShortTermBorrowings,1,"CAG: the tag as reported in its 10-Q accession 0001104659-26-112354, the filing used at 2026-11-28",Claude
+23217,debt,1,us-gaap:LongTermDebtCurrent,1,"CAG: the tag as reported in its 10-Q accession 0001104659-26-112354, the filing used at 2026-11-28",Claude
+23217,debt,1,us-gaap:LongTermDebtNoncurrent,1,"CAG: the tag as reported in its 10-Q accession 0001104659-26-112354, the filing used at 2026-11-28",Claude
+23217,debt,2,us-gaap:ShortTermBorrowings,1,CAG: fallback if the first choice is missing; tags seen in its 10-Q accession 0001104659-26-112354 or earlier filings,Claude
+23217,debt,2,us-gaap:LongTermDebt,1,CAG: fallback if the first choice is missing; tags seen in its 10-Q accession 0001104659-26-112354 or earlier filings,Claude
+23217,nci,1,us-gaap:MinorityInterest,1,"CAG: the tag as reported in its 10-Q accession 0001104659-26-112354, the filing used at 2026-11-28",Claude
+23217,shares,1,dei:EntityCommonStockSharesOutstanding,1,"CAG: the tag as reported in its 10-Q accession 0001104659-26-112354, the filing used at 2026-11-28",Claude
+63754,revenue,1,us-gaap:Revenues,1,"MKC: the tag as reported in its 10-Q accession 0000063754-26-000329, the filing used at 2026-11-28",Claude
+63754,operating_income,1,us-gaap:OperatingIncomeLoss,1,"MKC: the tag as reported in its 10-Q accession 0000063754-26-000329, the filing used at 2026-11-28",Claude
+63754,d_and_a,1,us-gaap:DepreciationDepletionAndAmortization,1,"MKC: the tag as reported in its 10-Q accession 0000063754-26-000329, the filing used at 2026-11-28",Claude
+63754,diluted_eps,1,us-gaap:EarningsPerShareDiluted,1,"MKC: the tag as reported in its 10-Q accession 0000063754-26-000329, the filing used at 2026-11-28",Claude
+63754,cash,1,us-gaap:CashAndCashEquivalentsAtCarryingValue,1,"MKC: the tag as reported in its 10-Q accession 0000063754-26-000329, the filing used at 2026-11-28",Claude
+63754,debt,1,us-gaap:ShortTermBorrowings,1,"MKC: the tag as reported in its 10-Q accession 0000063754-26-000329, the filing used at 2026-11-28",Claude
+63754,debt,1,us-gaap:LongTermDebtCurrent,1,"MKC: the tag as reported in its 10-Q accession 0000063754-26-000329, the filing used at 2026-11-28",Claude
+63754,debt,1,us-gaap:LongTermDebtNoncurrent,1,"MKC: the tag as reported in its 10-Q accession 0000063754-26-000329, the filing used at 2026-11-28",Claude
+63754,nci,1,us-gaap:MinorityInterest,1,"MKC: the tag as reported in its 10-Q accession 0000063754-26-000329, the filing used at 2026-11-28",Claude
+63754,shares,1,dei:EntityCommonStockSharesOutstanding,1,MKC: no share count in its companyfacts (snapshot 2026-12-14); the cover tag is listed so the peer fails reported:shares,Claude
+48465,revenue,1,us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax,1,"HRL: the tag as reported in its 10-Q accession 0000048465-26-000055, the filing used at 2026-11-28",Claude
+48465,operating_income,1,us-gaap:OperatingIncomeLoss,1,"HRL: the tag as reported in its 10-Q accession 0000048465-26-000055, the filing used at 2026-11-28",Claude
+48465,d_and_a,1,us-gaap:DepreciationDepletionAndAmortization,1,"HRL: the tag as reported in its 10-Q accession 0000048465-26-000055, the filing used at 2026-11-28",Claude
+48465,diluted_eps,1,us-gaap:EarningsPerShareDiluted,1,"HRL: the tag as reported in its 10-Q accession 0000048465-26-000055, the filing used at 2026-11-28",Claude
+48465,cash,1,us-gaap:CashAndCashEquivalentsAtCarryingValue,1,"HRL: the tag as reported in its 10-Q accession 0000048465-26-000055, the filing used at 2026-11-28",Claude
+48465,debt,1,us-gaap:ShortTermBorrowings,1,"HRL: the tag as reported in its 10-Q accession 0000048465-26-000055, the filing used at 2026-11-28",Claude
+48465,debt,1,us-gaap:LongTermDebtCurrent,1,"HRL: the tag as reported in its 10-Q accession 0000048465-26-000055, the filing used at 2026-11-28",Claude
+48465,debt,1,us-gaap:LongTermDebtNoncurrent,1,"HRL: the tag as reported in its 10-Q accession 0000048465-26-000055, the filing used at 2026-11-28",Claude
+48465,debt,2,us-gaap:LongTermDebtCurrent,1,HRL: fallback if the first choice is missing; tags seen in its 10-Q accession 0000048465-26-000055 or earlier filings,Claude
+48465,debt,2,us-gaap:LongTermDebtNoncurrent,1,HRL: fallback if the first choice is missing; tags seen in its 10-Q accession 0000048465-26-000055 or earlier filings,Claude
+48465,nci,1,us-gaap:MinorityInterest,1,"HRL: the tag as reported in its 10-Q accession 0000048465-26-000055, the filing used at 2026-11-28",Claude
+48465,shares,1,dei:EntityCommonStockSharesOutstanding,1,HRL: no share count in its companyfacts (snapshot 2026-12-14); the cover tag is listed so the peer fails reported:shares,Claude
+47111,revenue,1,us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax,1,"HSY: the tag as reported in its 10-Q accession 0001628280-26-068136, the filing used at 2026-11-27",Claude
+47111,operating_income,1,us-gaap:OperatingIncomeLoss,1,"HSY: the tag as reported in its 10-Q accession 0001628280-26-068136, the filing used at 2026-11-27",Claude
+47111,d_and_a,1,us-gaap:DepreciationDepletionAndAmortization,1,"HSY: the tag as reported in its 10-Q accession 0001628280-26-068136, the filing used at 2026-11-27",Claude
+47111,diluted_eps,1,us-gaap:EarningsPerShareDiluted,1,"HSY: reported per share class only, so absent undimensioned; Hershey's P / E is not shown (D-111, WW3 A)",Claude
+47111,cash,1,us-gaap:CashAndCashEquivalentsAtCarryingValue,1,"HSY: first choice, absent in its 10-Q accession 0001628280-26-068136",Claude
+47111,cash,2,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,1,"HSY: the tag as reported in its 10-Q accession 0001628280-26-068136 (includes any restricted cash)",Claude
+47111,debt,1,us-gaap:ShortTermBorrowings,1,"HSY: the tag as reported in its 10-Q accession 0001628280-26-068136, the filing used at 2026-11-27",Claude
+47111,debt,1,us-gaap:LongTermDebtCurrent,1,"HSY: the tag as reported in its 10-Q accession 0001628280-26-068136, the filing used at 2026-11-27",Claude
+47111,debt,1,us-gaap:LongTermDebtNoncurrent,1,"HSY: the tag as reported in its 10-Q accession 0001628280-26-068136, the filing used at 2026-11-27",Claude
+47111,nci,1,us-gaap:MinorityInterest,1,"HSY: none reported; counted 0",Claude
+47111,shares,1,dei:EntityCommonStockSharesOutstanding,1,"HSY: absent; shares come from data/curated/valuation_shares.csv instead (D-111, WW2 A)",Claude

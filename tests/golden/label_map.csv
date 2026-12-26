@@ -1,0 +1,104 @@
+statement,label,line_item,sign,first_seen
+IS,Net sales,revenue,1,FY2025 10-K
+IS,Cost of sales,cogs,-1,FY2025 10-K
+IS,Gross profit,gross_profit,1,FY2025 10-K
+IS,"Selling, marketing and administrative expense",sga,-1,FY2025 10-K
+IS,Business realignment costs,restructuring_costs,-1,FY2025 10-K
+IS,Operating profit,operating_income,1,FY2025 10-K
+IS,"Interest expense, net",interest_net,-1,FY2025 10-K
+IS,"Other (income) expense, net",other_nonoperating,-1,FY2025 10-K
+IS,Income before income taxes,pretax_income,1,FY2025 10-K
+IS,Provision for income taxes,income_tax,-1,FY2025 10-K
+IS,Net income,net_income,1,FY2025 10-K
+IS,Common stock,-,1,FY2025 10-K
+IS,Class B common stock,-,1,FY2025 10-K
+IS,Common stock#2,-,1,FY2025 10-K
+IS,Class B common stock#2,-,1,FY2025 10-K
+IS,Common stock#3,-,1,FY2025 10-K
+IS,Class B common stock#3,-,1,FY2025 10-K
+BS,Cash and cash equivalents,cash,1,FY2025 10-K
+BS,"Accounts receivable—trade, net",accounts_receivable,1,FY2025 10-K
+BS,Inventories,inventory,1,FY2025 10-K
+BS,Prepaid expenses and other,prepaid_other_current,1,FY2025 10-K
+BS,Total current assets,total_current_assets,1,FY2025 10-K
+BS,"Property, plant and equipment, net",ppe_net,1,FY2025 10-K
+BS,Goodwill,goodwill,1,FY2025 10-K
+BS,Other intangibles,intangibles,1,FY2025 10-K
+BS,Other non-current assets,other_noncurrent_assets,1,FY2025 10-K
+BS,Deferred income taxes,deferred_tax_assets,1,FY2025 10-K
+BS,Total assets,total_assets,1,FY2025 10-K
+BS,Accounts payable,accounts_payable,1,FY2025 10-K
+BS,Accrued liabilities,accrued_liabilities,1,FY2025 10-K
+BS,Accrued income taxes,accrued_income_taxes,1,FY2025 10-K
+BS,Short-term debt,short_term_debt,1,FY2025 10-K
+BS,Current portion of long-term debt,current_ltd,1,FY2025 10-K
+BS,Total current liabilities,total_current_liabilities,1,FY2025 10-K
+BS,Long-term debt,long_term_debt,1,FY2025 10-K
+BS,Other long-term liabilities,other_lt_liabilities,1,FY2025 10-K
+BS,Deferred income taxes#2,deferred_tax_liabilities,1,FY2025 10-K
+BS,Total liabilities,total_liabilities,1,FY2025 10-K
+BS,"Preferred stock, shares issued",-,1,FY2025 10-K
+BS,"Common stock, shares issued",-,1,FY2025 10-K
+BS,"Class B common stock, shares issued",-,1,FY2025 10-K
+BS,Additional paid-in capital,-,1,FY2025 10-K
+BS,Retained earnings,-,1,FY2025 10-K
+BS,"Treasury—common stock shares, at cost",-,1,FY2025 10-K
+BS,Accumulated other comprehensive loss,-,1,FY2025 10-K
+BS,Total stockholders’ equity,total_equity,1,FY2025 10-K
+BS,Total liabilities and stockholders’ equity,total_liabilities_and_equity,1,FY2025 10-K
+CF,Net income,-,1,FY2025 10-K
+CF,Depreciation and amortization,d_and_a,1,FY2025 10-K
+CF,Stock-based compensation expense,stock_comp,1,FY2025 10-K
+CF,Deferred income taxes,-,1,FY2025 10-K
+CF,Goodwill impairment charges,-,1,FY2025 10-K
+CF,Write-down of equity investments,-,1,FY2025 10-K
+CF,Unrealized losses (gains) on derivative contracts,-,1,FY2025 10-K
+CF,Other,-,1,FY2025 10-K
+CF,"Accounts receivable—trade, net",-,1,FY2025 10-K
+CF,Inventories,-,1,FY2025 10-K
+CF,Prepaid expenses and other current assets,-,1,FY2025 10-K
+CF,Accounts payable and accrued liabilities,-,1,FY2025 10-K
+CF,Accrued income taxes,-,1,FY2025 10-K
+CF,Contributions to pension and other benefit plans,-,1,FY2025 10-K
+CF,Other assets and liabilities,-,1,FY2025 10-K
+CF,Net cash provided by operating activities,cfo,1,FY2025 10-K
+CF,Capital additions (including software),capex,1,FY2025 10-K
+CF,Receipts (payments) related to equity investments in tax credit qualifying partnerships,-,1,FY2025 10-K
+CF,"Business acquisitions, net of cash and cash equivalents acquired",acquisitions,1,FY2025 10-K
+CF,Purchase of intangible assets,-,1,FY2025 10-K
+CF,Other investing activities,-,1,FY2025 10-K
+CF,Net cash used in investing activities,cfi,1,FY2025 10-K
+CF,Net (decrease) increase in short-term debt,st_debt_net,1,FY2025 10-K
+CF,"Long-term borrowings, net of debt issuance costs",ltd_issued,1,FY2025 10-K
+CF,Repayment of long-term debt and finance leases,ltd_repaid,1,FY2025 10-K
+CF,Cash dividends paid,dividends,1,FY2025 10-K
+CF,Repurchase of common stock,buybacks,1,FY2025 10-K
+CF,Exercise of stock options,-,1,FY2025 10-K
+CF,Taxes withheld and paid on employee stock awards,-,1,FY2025 10-K
+CF,Net cash used in financing activities,cff,1,FY2025 10-K
+CF,Effect of exchange rate changes on cash and cash equivalents,fx_effect,1,FY2025 10-K
+CF,Increase (decrease) in cash and cash equivalents,net_change_cash,1,FY2025 10-K
+CF,"Cash and cash equivalents, beginning of period",cash_cf_begin,1,FY2025 10-K
+CF,"Cash and cash equivalents, end of period",cash_cf_end,1,FY2025 10-K
+CF,Interest paid,interest_paid,1,FY2025 10-K
+CF,Income taxes paid,taxes_paid,1,FY2025 10-K
+IS,Long-lived asset impairment charges,impairment_charges,-1,FY2022 10-K
+IS,Long-lived and intangible asset impairment charges,impairment_charges,-1,FY2021 10-K
+IS,Net income including noncontrolling interest,-,1,FY2023 10-K
+IS,Less: Net gain attributable to noncontrolling interest,nci_income,-1,FY2023 10-K
+IS,Less: Net gain (loss) attributable to noncontrolling interest,nci_income,-1,FY2022 10-K
+IS,Net income attributable to The Hershey Company,net_income,1,FY2023 10-K
+BS,Total—The Hershey Company stockholders’ equity,-,1,FY2021 10-K
+BS,Noncontrolling interest in subsidiary,nci,1,FY2021 10-K
+CF,Net income including noncontrolling interest,-,1,FY2023 10-K
+CF,Impairment of long-lived assets (see Note 6),-,1,FY2022 10-K
+CF,Impairment of long-lived and intangible assets (see Note 6),-,1,FY2021 10-K
+CF,Unrealized gains on derivative contracts,-,1,FY2024 10-K
+CF,Equity investments in tax credit qualifying partnerships,-,1,FY2024 10-K
+CF,Net increase (decrease) in short-term debt,st_debt_net,1,FY2024 10-K
+CF,"(Decrease) increase in cash and cash equivalents, including cash classified as held for sale",-,1,FY2023 10-K
+CF,"Increase (decrease) in cash and cash equivalents, including cash classified as held for sale",-,1,FY2022 10-K
+CF,Less: Decrease in cash and cash equivalents classified as held for sale,held_for_sale_cash_change,1,FY2023 10-K
+CF,Less: Decrease (increase) in cash and cash equivalents classified as held for sale,held_for_sale_cash_change,1,FY2022 10-K
+CF,Net (decrease) increase in cash and cash equivalents,net_change_cash,1,FY2023 10-K
+CF,Net increase (decrease) in cash and cash equivalents,net_change_cash,1,FY2022 10-K

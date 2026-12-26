@@ -1,0 +1,44 @@
+{
+  "files": {
+    "BD.CDN.10YR.DQ.YLD.json": {
+      "bytes": 256721,
+      "license_class": "attribution_required",
+      "retrieved_at": "2026-11-26T11:23:50+00:00",
+      "sha256": "ea053a675c69fa5dbc3f839c169f830f25cca4073d3027573144de0aaf6ae80f",
+      "source": "boc.valet",
+      "url": "https://www.bankofcanada.ca/valet/observations/BD.CDN.10YR.DQ.YLD/json?start_date=2019-01-01"
+    },
+    "BD.CDN.2YR.DQ.YLD.json": {
+      "bytes": 254708,
+      "license_class": "attribution_required",
+      "retrieved_at": "2026-11-26T11:23:47+00:00",
+      "sha256": "129c2529915258af2ea4aa232f02360011801d38e91cf7dfbf6b573e10f9049a",
+      "source": "boc.valet",
+      "url": "https://www.bankofcanada.ca/valet/observations/BD.CDN.2YR.DQ.YLD/json?start_date=2019-01-01"
+    },
+    "BD.CDN.5YR.DQ.YLD.json": {
+      "bytes": 254692,
+      "license_class": "attribution_required",
+      "retrieved_at": "2026-11-26T11:23:49+00:00",
+      "sha256": "f4880d1a5d23e6fd9b08c60359bd58f1d119192e3944216fac535b074b81248e",
+      "source": "boc.valet",
+      "url": "https://www.bankofcanada.ca/valet/observations/BD.CDN.5YR.DQ.YLD/json?start_date=2019-01-01"
+    },
+    "FXUSDCAD.json": {
+      "bytes": 240913,
+      "license_class": "attribution_required",
+      "retrieved_at": "2026-11-26T11:23:52+00:00",
+      "sha256": "659e2b25e02e64f7250b8ebbd56f3daf33df78a6768e90272c74177640e38a68",
+      "source": "boc.valet",
+      "url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?start_date=2019-01-01"
+    },
+    "V39079.json": {
+      "bytes": 242220,
+      "license_class": "attribution_required",
+      "retrieved_at": "2026-11-26T11:23:45+00:00",
+      "sha256": "3fd1f37e76e185d8d1faff3813a4d9bc7fdb9e982ba0355992df41d812bf1ba4",
+      "source": "boc.valet",
+      "url": "https://www.bankofcanada.ca/valet/observations/V39079/json?start_date=2019-01-01"
+    }
+  }
+}

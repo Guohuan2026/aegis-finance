@@ -1,0 +1,134 @@
+statement,line_item,fiscal_year,value_thousands,label
+IS,revenue,2025,11692576,Net sales
+IS,revenue,2024,11202263,Net sales
+IS,revenue,2023,11164992,Net sales
+IS,cogs,2025,-7769885,Cost of sales
+IS,cogs,2024,-5901375,Cost of sales
+IS,cogs,2023,-6167176,Cost of sales
+IS,gross_profit,2025,3922691,Gross profit
+IS,gross_profit,2024,5300888,Gross profit
+IS,gross_profit,2023,4997816,Gross profit
+IS,sga,2025,-2460569,"Selling, marketing and administrative expense"
+IS,sga,2024,-2373621,"Selling, marketing and administrative expense"
+IS,sga,2023,-2436508,"Selling, marketing and administrative expense"
+IS,restructuring_costs,2025,-20594,Business realignment costs
+IS,restructuring_costs,2024,-29035,Business realignment costs
+IS,restructuring_costs,2023,-441,Business realignment costs
+IS,operating_income,2025,1441528,Operating profit
+IS,operating_income,2024,2898232,Operating profit
+IS,operating_income,2023,2560867,Operating profit
+IS,interest_net,2025,-190206,"Interest expense, net"
+IS,interest_net,2024,-165655,"Interest expense, net"
+IS,interest_net,2023,-151785,"Interest expense, net"
+IS,other_nonoperating,2025,-37114,"Other (income) expense, net"
+IS,other_nonoperating,2024,-258641,"Other (income) expense, net"
+IS,other_nonoperating,2023,-237218,"Other (income) expense, net"
+IS,pretax_income,2025,1214208,Income before income taxes
+IS,pretax_income,2024,2473936,Income before income taxes
+IS,pretax_income,2023,2171864,Income before income taxes
+IS,income_tax,2025,-330949,Provision for income taxes
+IS,income_tax,2024,-252697,Provision for income taxes
+IS,income_tax,2023,-310077,Provision for income taxes
+IS,net_income,2025,883259,Net income
+IS,net_income,2024,2221239,Net income
+IS,net_income,2023,1861787,Net income
+BS,cash,2025,925859,Cash and cash equivalents
+BS,cash,2024,730746,Cash and cash equivalents
+BS,accounts_receivable,2025,729547,"Accounts receivable—trade, net"
+BS,accounts_receivable,2024,800402,"Accounts receivable—trade, net"
+BS,inventory,2025,1429254,Inventories
+BS,inventory,2024,1254094,Inventories
+BS,prepaid_other_current,2025,504239,Prepaid expenses and other
+BS,prepaid_other_current,2024,974215,Prepaid expenses and other
+BS,total_current_assets,2025,3588899,Total current assets
+BS,total_current_assets,2024,3759457,Total current assets
+BS,ppe_net,2025,3529608,"Property, plant and equipment, net"
+BS,ppe_net,2024,3458853,"Property, plant and equipment, net"
+BS,goodwill,2025,2996005,Goodwill
+BS,goodwill,2024,2705753,Goodwill
+BS,intangibles,2025,2475698,Other intangibles
+BS,intangibles,2024,1873866,Other intangibles
+BS,other_noncurrent_assets,2025,1123285,Other non-current assets
+BS,other_noncurrent_assets,2024,1111867,Other non-current assets
+BS,deferred_tax_assets,2025,27802,Deferred income taxes (assets)
+BS,deferred_tax_assets,2024,37065,Deferred income taxes (assets)
+BS,total_assets,2025,13741297,Total assets
+BS,total_assets,2024,12946861,Total assets
+BS,accounts_payable,2025,1255701,Accounts payable
+BS,accounts_payable,2024,1159177,Accounts payable
+BS,accrued_liabilities,2025,970597,Accrued liabilities
+BS,accrued_liabilities,2024,807341,Accrued liabilities
+BS,accrued_income_taxes,2025,63725,Accrued income taxes
+BS,accrued_income_taxes,2024,51036,Accrued income taxes
+BS,short_term_debt,2025,218546,Short-term debt
+BS,short_term_debt,2024,1306976,Short-term debt
+BS,current_ltd,2025,503327,Current portion of long-term debt
+BS,current_ltd,2024,604965,Current portion of long-term debt
+BS,total_current_liabilities,2025,3011896,Total current liabilities
+BS,total_current_liabilities,2024,3929495,Total current liabilities
+BS,long_term_debt,2025,4681194,Long-term debt
+BS,long_term_debt,2024,3190210,Long-term debt
+BS,other_lt_liabilities,2025,731917,Other long-term liabilities
+BS,other_lt_liabilities,2024,688259,Other long-term liabilities
+BS,deferred_tax_liabilities,2025,679540,Deferred income taxes (liabilities)
+BS,deferred_tax_liabilities,2024,424243,Deferred income taxes (liabilities)
+BS,total_liabilities,2025,9104547,Total liabilities
+BS,total_liabilities,2024,8232207,Total liabilities
+BS,total_equity,2025,4636750,Total stockholders’ equity
+BS,total_equity,2024,4714654,Total stockholders’ equity
+BS,total_liabilities_and_equity,2025,13741297,Total liabilities and stockholders’ equity
+BS,total_liabilities_and_equity,2024,12946861,Total liabilities and stockholders’ equity
+CF,d_and_a,2025,503701,Depreciation and amortization
+CF,d_and_a,2024,455255,Depreciation and amortization
+CF,d_and_a,2023,419815,Depreciation and amortization
+CF,stock_comp,2025,65460,Stock-based compensation expense
+CF,stock_comp,2024,44414,Stock-based compensation expense
+CF,stock_comp,2023,81021,Stock-based compensation expense
+CF,cfo,2025,2277367,Net cash provided by operating activities
+CF,cfo,2024,2531596,Net cash provided by operating activities
+CF,cfo,2023,2323190,Net cash provided by operating activities
+CF,capex,2025,-454622,Capital additions (including software)
+CF,capex,2024,-605942,Capital additions (including software)
+CF,capex,2023,-771109,Capital additions (including software)
+CF,acquisitions,2025,-756135,"Business acquisitions, net of cash and cash equivalents acquired"
+CF,acquisitions,2024,-75500,"Business acquisitions, net of cash and cash equivalents acquired"
+CF,acquisitions,2023,-165818,"Business acquisitions, net of cash and cash equivalents acquired"
+CF,cfi,2025,-1278717,Net cash used in investing activities
+CF,cfi,2024,-960314,Net cash used in investing activities
+CF,cfi,2023,-1198676,Net cash used in investing activities
+CF,st_debt_net,2025,-1098731,Net (decrease) increase in short-term debt
+CF,st_debt_net,2024,607006,Net (decrease) increase in short-term debt
+CF,st_debt_net,2023,26049,Net (decrease) increase in short-term debt
+CF,ltd_issued,2025,1984545,"Long-term borrowings, net of debt issuance costs"
+CF,ltd_issued,2024,0,"Long-term borrowings, net of debt issuance costs"
+CF,ltd_issued,2023,744092,"Long-term borrowings, net of debt issuance costs"
+CF,ltd_repaid,2025,-606393,Repayment of long-term debt and finance leases
+CF,ltd_repaid,2024,-306359,Repayment of long-term debt and finance leases
+CF,ltd_repaid,2023,-755414,Repayment of long-term debt and finance leases
+CF,dividends,2025,-1085296,Cash dividends paid
+CF,dividends,2024,-1084802,Cash dividends paid
+CF,dividends,2023,-889071,Cash dividends paid
+CF,buybacks,2025,0,Repurchase of common stock
+CF,buybacks,2024,-494191,Repurchase of common stock
+CF,buybacks,2023,-264913,Repurchase of common stock
+CF,cff,2025,-803357,Net cash used in financing activities
+CF,cff,2024,-1296501,Net cash used in financing activities
+CF,cff,2023,-1148251,Net cash used in financing activities
+CF,fx_effect,2025,-180,Effect of exchange rate changes on cash and cash equivalents
+CF,fx_effect,2024,54063,Effect of exchange rate changes on cash and cash equivalents
+CF,fx_effect,2023,-38250,Effect of exchange rate changes on cash and cash equivalents
+CF,net_change_cash,2025,195113,Increase (decrease) in cash and cash equivalents
+CF,net_change_cash,2024,328844,Increase (decrease) in cash and cash equivalents
+CF,net_change_cash,2023,-61987,Increase (decrease) in cash and cash equivalents
+CF,cash_cf_begin,2025,730746,"Cash and cash equivalents, beginning of period"
+CF,cash_cf_begin,2024,401902,"Cash and cash equivalents, beginning of period"
+CF,cash_cf_begin,2023,463889,"Cash and cash equivalents, beginning of period"
+CF,cash_cf_end,2025,925859,"Cash and cash equivalents, end of period"
+CF,cash_cf_end,2024,730746,"Cash and cash equivalents, end of period"
+CF,cash_cf_end,2023,401902,"Cash and cash equivalents, end of period"
+CF,interest_paid,2025,195927,Interest paid
+CF,interest_paid,2024,179777,Interest paid
+CF,interest_paid,2023,160729,Interest paid
+CF,taxes_paid,2025,140616,Income taxes paid
+CF,taxes_paid,2024,201799,Income taxes paid
+CF,taxes_paid,2023,303942,Income taxes paid

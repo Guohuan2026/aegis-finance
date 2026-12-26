@@ -1,0 +1,10 @@
+input,priority,concept,sign,required,caption,source
+pretax_income,1,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,1,1,Income before income taxes,Consolidated Statements of Income (10-K FY2025 0001628280-26-008586; 10-Q Q3 2026 0001628280-26-068136)
+income_tax,1,IncomeTaxExpenseBenefit,1,1,Provision for income taxes,Consolidated Statements of Income (as above)
+net_income,1,NetIncomeLoss,1,1,Net income,Consolidated Statements of Income (as above)
+nci_income,1,NetIncomeLossAttributableToNoncontrollingInterest,1,0,Net income attributable to noncontrolling interests (none printed in 2025 or 2026),Consolidated Statements of Income (as above)
+gross_interest_expense,1,InterestExpenseDebt,1,1,Interest expense (first line: before capitalized interest),"Interest expense, net note (Note 4 of the Q3 2026 10-Q)"
+capitalized_interest,1,InterestCostsCapitalizedAdjustment,1,1,Capitalized interest (printed in parentheses),"Interest expense, net note (as above)"
+interest_income,1,InvestmentIncomeInterest,1,1,Interest income (printed in parentheses),"Interest expense, net note (as above)"
+net_interest_expense,1,InterestIncomeExpenseNonoperatingNet,-1,1,"Interest expense, net","Consolidated Statements of Income and the interest expense, net note (as above)"
+restructuring_charges,1,RestructuringCharges,1,0,Business realignment charges (for the add-back table of slice 1b; not used in any sum here),Business realignment activities note (Note 9 of the Q3 2026 10-Q)

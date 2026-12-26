@@ -1,0 +1,28 @@
+{
+  "files": {
+    "Archives__edgar__data__1755672__000175567224000004__0001755672-24-000004-xbrl.zip": {
+      "bytes": 992557,
+      "license_class": "public_filing",
+      "retrieved_at": "2026-12-15T10:27:47+00:00",
+      "sha256": "ed9069c6d80e84d9b385f4bc59a69a53069c9a77836fddc53672562cb5a0e9f9",
+      "source": "sec.document",
+      "url": "https://www.sec.gov/Archives/edgar/data/1755672/000175567224000004/0001755672-24-000004-xbrl.zip"
+    },
+    "Archives__edgar__data__1755672__000175567225000005__0001755672-25-000005-xbrl.zip": {
+      "bytes": 1096949,
+      "license_class": "public_filing",
+      "retrieved_at": "2026-12-15T10:27:36+00:00",
+      "sha256": "7068152519340bf63e039955bfe9a9e1b874f75cea2ab20433fab1a747caab36",
+      "source": "sec.document",
+      "url": "https://www.sec.gov/Archives/edgar/data/1755672/000175567225000005/0001755672-25-000005-xbrl.zip"
+    },
+    "Archives__edgar__data__1755672__000175567226000004__0001755672-26-000004-xbrl.zip": {
+      "bytes": 979787,
+      "license_class": "public_filing",
+      "retrieved_at": "2026-12-15T10:27:35+00:00",
+      "sha256": "1c7167a6b2dc42d207546baf8b4adaffa1f37398d12f22b632f7356536d57586",
+      "source": "sec.document",
+      "url": "https://www.sec.gov/Archives/edgar/data/1755672/000175567226000004/0001755672-26-000004-xbrl.zip"
+    }
+  }
+}

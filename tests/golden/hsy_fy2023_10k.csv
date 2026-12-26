@@ -1,0 +1,140 @@
+statement,line_item,fiscal_year,value_thousands,label
+IS,revenue,2023,11164992,Net sales
+IS,revenue,2022,10419294,Net sales
+IS,revenue,2021,8971337,Net sales
+IS,cogs,2023,-6167176,Cost of sales
+IS,cogs,2022,-5920509,Cost of sales
+IS,cogs,2021,-4922739,Cost of sales
+IS,gross_profit,2023,4997816,Gross profit
+IS,gross_profit,2022,4498785,Gross profit
+IS,gross_profit,2021,4048598,Gross profit
+IS,sga,2023,-2436508,"Selling, marketing and administrative expense"
+IS,sga,2022,-2236009,"Selling, marketing and administrative expense"
+IS,sga,2021,-2001351,"Selling, marketing and administrative expense"
+IS,restructuring_costs,2023,-441,Business realignment costs
+IS,restructuring_costs,2022,-1989,Business realignment costs
+IS,restructuring_costs,2021,-3525,Business realignment costs
+IS,operating_income,2023,2560867,Operating profit
+IS,operating_income,2022,2260787,Operating profit
+IS,operating_income,2021,2043722,Operating profit
+IS,interest_net,2023,-151785,"Interest expense, net"
+IS,interest_net,2022,-137557,"Interest expense, net"
+IS,interest_net,2021,-127417,"Interest expense, net"
+IS,other_nonoperating,2023,-237218,"Other (income) expense, net"
+IS,other_nonoperating,2022,-206159,"Other (income) expense, net"
+IS,other_nonoperating,2021,-119081,"Other (income) expense, net"
+IS,pretax_income,2023,2171864,Income before income taxes
+IS,pretax_income,2022,1917071,Income before income taxes
+IS,pretax_income,2021,1797224,Income before income taxes
+IS,income_tax,2023,-310077,Provision for income taxes
+IS,income_tax,2022,-272254,Provision for income taxes
+IS,income_tax,2021,-314405,Provision for income taxes
+IS,nci_income,2023,0,Less: Net gain attributable to noncontrolling interest
+IS,nci_income,2022,0,Less: Net gain attributable to noncontrolling interest
+IS,nci_income,2021,-5307,Less: Net gain attributable to noncontrolling interest
+IS,net_income,2023,1861787,Net income attributable to The Hershey Company
+IS,net_income,2022,1644817,Net income attributable to The Hershey Company
+IS,net_income,2021,1477512,Net income attributable to The Hershey Company
+BS,cash,2023,401902,Cash and cash equivalents
+BS,cash,2022,463889,Cash and cash equivalents
+BS,accounts_receivable,2023,823617,"Accounts receivable—trade, net"
+BS,accounts_receivable,2022,711203,"Accounts receivable—trade, net"
+BS,inventory,2023,1340996,Inventories
+BS,inventory,2022,1173119,Inventories
+BS,prepaid_other_current,2023,345588,Prepaid expenses and other
+BS,prepaid_other_current,2022,272195,Prepaid expenses and other
+BS,total_current_assets,2023,2912103,Total current assets
+BS,total_current_assets,2022,2620406,Total current assets
+BS,ppe_net,2023,3309678,"Property, plant and equipment, net"
+BS,ppe_net,2022,2769702,"Property, plant and equipment, net"
+BS,goodwill,2023,2696050,Goodwill
+BS,goodwill,2022,2606956,Goodwill
+BS,intangibles,2023,1879229,Other intangibles
+BS,intangibles,2022,1966269,Other intangibles
+BS,other_noncurrent_assets,2023,1061427,Other non-current assets
+BS,other_noncurrent_assets,2022,944989,Other non-current assets
+BS,deferred_tax_assets,2023,44454,Deferred income taxes
+BS,deferred_tax_assets,2022,40498,Deferred income taxes
+BS,total_assets,2023,11902941,Total assets
+BS,total_assets,2022,10948820,Total assets
+BS,accounts_payable,2023,1086183,Accounts payable
+BS,accounts_payable,2022,970558,Accounts payable
+BS,accrued_liabilities,2023,867815,Accrued liabilities
+BS,accrued_liabilities,2022,832518,Accrued liabilities
+BS,accrued_income_taxes,2023,29457,Accrued income taxes
+BS,accrued_income_taxes,2022,6710,Accrued income taxes
+BS,short_term_debt,2023,719839,Short-term debt
+BS,short_term_debt,2022,693790,Short-term debt
+BS,current_ltd,2023,305058,Current portion of long-term debt
+BS,current_ltd,2022,753578,Current portion of long-term debt
+BS,total_current_liabilities,2023,3008352,Total current liabilities
+BS,total_current_liabilities,2022,3257154,Total current liabilities
+BS,long_term_debt,2023,3789132,Long-term debt
+BS,long_term_debt,2022,3343977,Long-term debt
+BS,other_lt_liabilities,2023,660673,Other long-term liabilities
+BS,other_lt_liabilities,2022,719742,Other long-term liabilities
+BS,deferred_tax_liabilities,2023,345698,Deferred income taxes#2
+BS,deferred_tax_liabilities,2022,328403,Deferred income taxes#2
+BS,total_liabilities,2023,7803855,Total liabilities
+BS,total_liabilities,2022,7649276,Total liabilities
+BS,total_equity,2023,4099086,Total stockholders’ equity
+BS,total_equity,2022,3299544,Total stockholders’ equity
+BS,total_liabilities_and_equity,2023,11902941,Total liabilities and stockholders’ equity
+BS,total_liabilities_and_equity,2022,10948820,Total liabilities and stockholders’ equity
+CF,d_and_a,2023,419815,Depreciation and amortization
+CF,d_and_a,2022,378959,Depreciation and amortization
+CF,d_and_a,2021,315002,Depreciation and amortization
+CF,stock_comp,2023,81021,Stock-based compensation expense
+CF,stock_comp,2022,65991,Stock-based compensation expense
+CF,stock_comp,2021,66711,Stock-based compensation expense
+CF,cfo,2023,2323190,Net cash provided by operating activities
+CF,cfo,2022,2327837,Net cash provided by operating activities
+CF,cfo,2021,2082884,Net cash provided by operating activities
+CF,capex,2023,-771109,Capital additions (including software)
+CF,capex,2022,-519481,Capital additions (including software)
+CF,capex,2021,-495877,Capital additions (including software)
+CF,acquisitions,2023,-165818,"Business acquisitions, net of cash and cash equivalents acquired"
+CF,acquisitions,2022,0,"Business acquisitions, net of cash and cash equivalents acquired"
+CF,acquisitions,2021,-1601073,"Business acquisitions, net of cash and cash equivalents acquired"
+CF,cfi,2023,-1198676,Net cash used in investing activities
+CF,cfi,2022,-787376,Net cash used in investing activities
+CF,cfi,2021,-2222828,Net cash used in investing activities
+CF,st_debt_net,2023,26049,Net increase (decrease) in short-term debt
+CF,st_debt_net,2022,-245633,Net increase (decrease) in short-term debt
+CF,st_debt_net,2021,869030,Net increase (decrease) in short-term debt
+CF,ltd_issued,2023,744092,"Long-term borrowings, net of debt issuance costs"
+CF,ltd_issued,2022,0,"Long-term borrowings, net of debt issuance costs"
+CF,ltd_issued,2021,0,"Long-term borrowings, net of debt issuance costs"
+CF,ltd_repaid,2023,-755414,Repayment of long-term debt and finance leases
+CF,ltd_repaid,2022,-4741,Repayment of long-term debt and finance leases
+CF,ltd_repaid,2021,-439444,Repayment of long-term debt and finance leases
+CF,dividends,2023,-889071,Cash dividends paid
+CF,dividends,2022,-775030,Cash dividends paid
+CF,dividends,2021,-685987,Cash dividends paid
+CF,buybacks,2023,-264913,Repurchase of common stock
+CF,buybacks,2022,-388964,Repurchase of common stock
+CF,buybacks,2021,-457946,Repurchase of common stock
+CF,cff,2023,-1148251,Net cash used in financing activities
+CF,cff,2022,-1415725,Net cash used in financing activities
+CF,cff,2021,-681136,Net cash used in financing activities
+CF,fx_effect,2023,-38250,Effect of exchange rate changes on cash and cash equivalents
+CF,fx_effect,2022,9887,Effect of exchange rate changes on cash and cash equivalents
+CF,fx_effect,2021,-5075,Effect of exchange rate changes on cash and cash equivalents
+CF,held_for_sale_cash_change,2023,0,Less: Decrease in cash and cash equivalents classified as held for sale
+CF,held_for_sale_cash_change,2022,0,Less: Decrease in cash and cash equivalents classified as held for sale
+CF,held_for_sale_cash_change,2021,11434,Less: Decrease in cash and cash equivalents classified as held for sale
+CF,net_change_cash,2023,-61987,Net (decrease) increase in cash and cash equivalents
+CF,net_change_cash,2022,134623,Net (decrease) increase in cash and cash equivalents
+CF,net_change_cash,2021,-814721,Net (decrease) increase in cash and cash equivalents
+CF,cash_cf_begin,2023,463889,"Cash and cash equivalents, beginning of period"
+CF,cash_cf_begin,2022,329266,"Cash and cash equivalents, beginning of period"
+CF,cash_cf_begin,2021,1143987,"Cash and cash equivalents, beginning of period"
+CF,cash_cf_end,2023,401902,"Cash and cash equivalents, end of period"
+CF,cash_cf_end,2022,463889,"Cash and cash equivalents, end of period"
+CF,cash_cf_end,2021,329266,"Cash and cash equivalents, end of period"
+CF,interest_paid,2023,160729,Interest paid
+CF,interest_paid,2022,131757,Interest paid
+CF,interest_paid,2021,127726,Interest paid
+CF,taxes_paid,2023,303942,Income taxes paid
+CF,taxes_paid,2022,221321,Income taxes paid
+CF,taxes_paid,2021,275171,Income taxes paid

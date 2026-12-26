@@ -1,0 +1,2 @@
+set_id,cik,scenario,as_of,file,approved_by,frozen_by,frozen_at,reason
+45040ec5934d0b5ec4ee6365551e3b975b694831c437cbab679dccbe317ad041,47111,base,2026-11-28,configs/assumptions/hsy_base.toml,Guohuan,Claude,2026-12-08T22:08:49+00:00,"slice 6c: the base set feeds the first DCF (PP3 A, D-089; D-095)"

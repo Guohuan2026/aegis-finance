@@ -1,0 +1,2 @@
+cik,test_date,cutoff,bridge_sha256,reviewed_by,reviewed_in,evidence
+47111,2026-09-27,2026-11-28,e143e077ed45d0ccc21e2d58c42c4419d6dd528cdc0b6b5e6732e67c700ad1e1,Guohuan 2026-12-03,slice 1c in chat (D-067),"hand check of 22 printed figures against the FY2025 10-K (pages 42, 53, 69) and the Q3 2026 10-Q (pages 2, 12): all match; bridge 1,793,601 + 524,909 + 196,531 + 6,403 = 2,521,444 over 205,832 ($ thousands), 12.25 times"

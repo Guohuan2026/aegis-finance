@@ -1,0 +1,12 @@
+{
+  "files": {
+    "submissions__CIK0000104169.json": {
+      "bytes": 157346,
+      "license_class": "public_filing",
+      "retrieved_at": "2026-12-15T04:25:00+00:00",
+      "sha256": "4bffdb04f68251916edc0597d1f9c9824f9f5a31df363102390f8d9d84b304b8",
+      "source": "sec.submissions",
+      "url": "https://data.sec.gov/submissions/CIK0000104169.json"
+    }
+  }
+}

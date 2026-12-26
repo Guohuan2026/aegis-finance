@@ -1,0 +1,76 @@
+line_item,priority,concept,sign,notes
+revenue,1,RevenueFromContractWithCustomerExcludingAssessedTax,1,ASC 606 revenue
+revenue,2,Revenues,1,
+revenue,3,SalesRevenueNet,1,pre-2018 filings
+cogs,1,CostOfGoodsAndServicesSold,-1,
+cogs,2,CostOfRevenue,-1,
+cogs,3,CostOfGoodsSold,-1,pre-2018 filings
+gross_profit,1,GrossProfit,1,
+sga,1,SellingGeneralAndAdministrativeExpense,-1,HSY: selling marketing and administrative expense
+operating_income,1,OperatingIncomeLoss,1,
+interest_net,1,InterestIncomeExpenseNonoperatingNet,1,HSY: interest expense net
+interest_net,2,InterestIncomeExpenseNet,1,
+other_nonoperating,1,OtherNonoperatingIncomeExpense,1,
+pretax_income,1,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,1,
+pretax_income,2,IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments,1,
+income_tax,1,IncomeTaxExpenseBenefit,-1,
+nci_income,1,NetIncomeLossAttributableToNoncontrollingInterest,-1,
+net_income,1,NetIncomeLoss,1,
+cash,1,CashAndCashEquivalentsAtCarryingValue,1,
+cash,2,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,1,HSY tags its balance-sheet cash line with this concept; the current-assets footing check confirms it
+accounts_receivable,1,AccountsReceivableNetCurrent,1,
+inventory,1,InventoryNet,1,
+prepaid_other_current,1,PrepaidExpenseAndOtherAssetsCurrent,1,
+total_current_assets,1,AssetsCurrent,1,
+ppe_net,1,PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization,1,includes finance-lease right-of-use assets (HSY from FY2021)
+ppe_net,2,PropertyPlantAndEquipmentNet,1,HSY to FY2020; definition may differ from priority 1
+goodwill,1,Goodwill,1,
+intangibles,1,IntangibleAssetsNetExcludingGoodwill,1,
+other_noncurrent_assets,1,OtherAssetsNoncurrent,1,HSY: includes operating-lease right-of-use assets
+deferred_tax_assets,1,DeferredIncomeTaxAssetsNet,1,
+total_assets,1,Assets,1,
+accounts_payable,1,AccountsPayableCurrent,1,
+accrued_liabilities,1,AccruedLiabilitiesCurrent,1,
+accrued_income_taxes,1,AccruedIncomeTaxesCurrent,1,
+short_term_debt,1,ShortTermBorrowings,1,
+current_ltd,1,LongTermDebtAndCapitalLeaseObligationsCurrent,1,includes finance leases (HSY from FY2021)
+current_ltd,2,LongTermDebtCurrent,1,HSY to FY2020
+total_current_liabilities,1,LiabilitiesCurrent,1,
+long_term_debt,1,LongTermDebtAndCapitalLeaseObligations,1,includes finance leases
+long_term_debt,2,LongTermDebtNoncurrent,1,
+other_lt_liabilities,1,OtherLiabilitiesNoncurrent,1,
+deferred_tax_liabilities,1,DeferredIncomeTaxLiabilitiesNet,1,
+deferred_tax_liabilities,2,DeferredTaxLiabilitiesNoncurrent,1,
+total_liabilities,1,Liabilities,1,
+nci,1,MinorityInterest,1,
+total_equity,1,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest,1,
+total_equity,2,StockholdersEquity,1,parent equity; equals total equity only without NCI; the balance-sheet identity check confirms it
+total_liabilities_and_equity,1,LiabilitiesAndStockholdersEquity,1,
+d_and_a,1,DepreciationDepletionAndAmortization,1,
+d_and_a,2,DepreciationAndAmortization,1,
+stock_comp,1,ShareBasedCompensation,1,
+cfo,1,NetCashProvidedByUsedInOperatingActivities,1,
+capex,1,PaymentsToAcquirePropertyPlantAndEquipment,-1,HSY: capital additions including software
+capex,2,PaymentsToAcquireProductiveAssets,-1,
+acquisitions,1,PaymentsToAcquireBusinessesNetOfCashAcquired,-1,
+cfi,1,NetCashProvidedByUsedInInvestingActivities,1,
+st_debt_net,1,ProceedsFromRepaymentsOfShortTermDebt,1,
+ltd_issued,1,ProceedsFromIssuanceOfLongTermDebt,1,
+ltd_repaid,1,RepaymentsOfLongTermDebt,-1,
+dividends,1,PaymentsOfDividendsCommonStock,-1,
+dividends,2,PaymentsOfDividends,-1,
+buybacks,1,PaymentsForRepurchaseOfCommonStock,-1,
+cff,1,NetCashProvidedByUsedInFinancingActivities,1,
+fx_effect,1,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,1,
+fx_effect,2,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsIncludingDisposalGroupAndDiscontinuedOperations,1,
+fx_effect,3,EffectOfExchangeRateOnCashAndCashEquivalents,1,
+net_change_cash,1,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,1,
+net_change_cash,2,CashAndCashEquivalentsPeriodIncreaseDecrease,1,
+cash_cf_begin,1,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,1,
+cash_cf_begin,2,CashAndCashEquivalentsAtCarryingValue,1,pre-2018 cash flow statements
+cash_cf_end,1,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,1,
+cash_cf_end,2,CashAndCashEquivalentsAtCarryingValue,1,pre-2018 cash flow statements
+interest_paid,1,InterestPaidNet,1,
+interest_paid,2,InterestPaid,1,
+taxes_paid,1,IncomeTaxesPaidNet,1,
+taxes_paid,2,IncomeTaxesPaid,1,

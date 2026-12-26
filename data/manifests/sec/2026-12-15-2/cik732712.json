@@ -1,0 +1,44 @@
+{
+  "files": {
+    "submissions__CIK0000732712-submissions-001.json": {
+      "bytes": 353067,
+      "license_class": "public_filing",
+      "retrieved_at": "2026-12-15T04:29:57+00:00",
+      "sha256": "984c867f3d15ba4e3f9bfe0cbf8f2038c3eb29b55966f6c8204cac3451751408",
+      "source": "sec.submissions",
+      "url": "https://data.sec.gov/submissions/CIK0000732712-submissions-001.json"
+    },
+    "submissions__CIK0000732712-submissions-002.json": {
+      "bytes": 312682,
+      "license_class": "public_filing",
+      "retrieved_at": "2026-12-15T04:29:58+00:00",
+      "sha256": "43e1a77476fccb74f45e338ec294da87692c24acdb2728231274ab603dead43f",
+      "source": "sec.submissions",
+      "url": "https://data.sec.gov/submissions/CIK0000732712-submissions-002.json"
+    },
+    "submissions__CIK0000732712-submissions-003.json": {
+      "bytes": 313005,
+      "license_class": "public_filing",
+      "retrieved_at": "2026-12-15T04:29:58+00:00",
+      "sha256": "b23aa713d46e58e9cb5244d8cd77c5d4fb8095fb19f21360b5fa2b2c183d3396",
+      "source": "sec.submissions",
+      "url": "https://data.sec.gov/submissions/CIK0000732712-submissions-003.json"
+    },
+    "submissions__CIK0000732712-submissions-004.json": {
+      "bytes": 308663,
+      "license_class": "public_filing",
+      "retrieved_at": "2026-12-15T04:29:59+00:00",
+      "sha256": "70dfbb76522fd70345e5312f6130ace8c39f106ba4d29c1786dd8124201b0426",
+      "source": "sec.submissions",
+      "url": "https://data.sec.gov/submissions/CIK0000732712-submissions-004.json"
+    },
+    "submissions__CIK0000732712-submissions-005.json": {
+      "bytes": 197289,
+      "license_class": "public_filing",
+      "retrieved_at": "2026-12-15T04:30:00+00:00",
+      "sha256": "7a375ec888d377c01507626cff025fec4fc7d3bdd52c795e8b3bb7970720f5d3",
+      "source": "sec.submissions",
+      "url": "https://data.sec.gov/submissions/CIK0000732712-submissions-005.json"
+    }
+  }
+}

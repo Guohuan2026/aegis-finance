@@ -1,0 +1,2 @@
+concept,reason,author,approved_by
+us-gaap:CommitmentsAndContingencies,"The balance sheet caption ""Commitments and contingencies"" refers the reader to a note and carries no amount; filers tag it nil. It is left out of a sum only where every fact is nil and the inline document shows it blank or as a dash.",claude,Codex FFF2 (design)

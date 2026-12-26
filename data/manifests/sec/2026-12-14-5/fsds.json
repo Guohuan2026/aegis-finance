@@ -1,0 +1,60 @@
+{
+  "files": {
+    "files__dera__data__financial-statement-data-sets__2025q1.zip": {
+      "bytes": 127765057,
+      "license_class": "public_filing",
+      "retrieved_at": "2026-12-14T23:52:13+00:00",
+      "sha256": "4386e7057cc216b6fc729d8f957998acb831d29be7b16f6d8ed0f6b1ab74eba5",
+      "source": "sec.fsds",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2025q1.zip"
+    },
+    "files__dera__data__financial-statement-data-sets__2025q2.zip": {
+      "bytes": 78973768,
+      "license_class": "public_filing",
+      "retrieved_at": "2026-12-14T23:52:19+00:00",
+      "sha256": "81bf19bdb5606d5ee0164a8de8b7e96d5546170e42e59bcbf95b652ca83ac5d7",
+      "source": "sec.fsds",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2025q2.zip"
+    },
+    "files__dera__data__financial-statement-data-sets__2025q3.zip": {
+      "bytes": 127842298,
+      "license_class": "public_filing",
+      "retrieved_at": "2026-12-14T23:52:29+00:00",
+      "sha256": "ebe25fa74c3655f4738ed9eb144af3953c3981c80f57d74829fb9ad68b114710",
+      "source": "sec.fsds",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2025q3.zip"
+    },
+    "files__dera__data__financial-statement-data-sets__2025q4.zip": {
+      "bytes": 65830170,
+      "license_class": "public_filing",
+      "retrieved_at": "2026-12-14T23:52:36+00:00",
+      "sha256": "2b36ac3850c022cf19edd882e31c3c453c7666677b9fdd2e1f7748fdb5768c6e",
+      "source": "sec.fsds",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2025q4.zip"
+    },
+    "files__dera__data__financial-statement-data-sets__2026q1.zip": {
+      "bytes": 85259424,
+      "license_class": "public_filing",
+      "retrieved_at": "2026-12-14T23:52:42+00:00",
+      "sha256": "d18c01c615da8f5cd46273b0dacaeee5b1163f4089171da0f84153a5f3c362f6",
+      "source": "sec.fsds",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2026q1.zip"
+    },
+    "files__dera__data__financial-statement-data-sets__2026q2.zip": {
+      "bytes": 60419016,
+      "license_class": "public_filing",
+      "retrieved_at": "2026-12-14T23:52:46+00:00",
+      "sha256": "d7c815395cd420cfbe09b29dbae73a45406c5d0652d5ae1859ae11ea2e22df77",
+      "source": "sec.fsds",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2026q2.zip"
+    },
+    "files__dera__data__financial-statement-data-sets__2026q3.zip": {
+      "bytes": 65148008,
+      "license_class": "public_filing",
+      "retrieved_at": "2026-12-14T23:52:53+00:00",
+      "sha256": "b6ebdc56b78526a6423f5b99f6e355afcb0510e7264324300ee5f0d3bd1bad21",
+      "source": "sec.fsds",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2026q3.zip"
+    }
+  }
+}
