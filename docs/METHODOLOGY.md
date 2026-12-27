@@ -1224,7 +1224,7 @@ no Bridge sheet and buybacks = −(program + offset) from the Inputs sheet, as b
   Repurchase assumptions are edited on the Inputs sheet.
 - **Programs (S2).** One row per program and kind, in blocks by kind, so that the programs before one are a
   range: cited programs in the effective sequence, then one assumed program per forecast year ("assumed
-  FY<year>"). A cited program opens in year 1 if approved by its year end, later in the year whose year end
+  FY`<year>`"). A cited program opens in year 1 if approved by its year end, later in the year whose year end
   is the first on or after its approval date (the Debt sheet's year-end rows); an assumed one opens in its
   year if that year's buyback_new_authorization is above $1, with that amount. Balance at the start = last
   year's balance at the year end + the amount in the year it opens.
@@ -1240,7 +1240,7 @@ no Bridge sheet and buybacks = −(program + offset) from the Inputs sheet, as b
   program_implied = MIN(incremental, what is left after the disclosed purchases); program = disclosed +
   implied; offset = MAX(offset assumed, disclosed); offset_implied = offset − disclosed; program_cut =
   incremental − implied; budget_close = the balances at the year end. Each program's balance at the year end
-  is the row "remaining <program>", as in the engine's plan. The cash flow's buybacks = −(program + offset).
+  is the row "remaining `<program>`", as in the engine's plan. The cash flow's buybacks = −(program + offset).
 - **The $1 threshold (S4).** One cutoff since engine m2.6 (Guohuan's O10, D-056; L60 before it): an assumed
   authorization counts only above $1, in authorization_added (`IF(new>$1,new,0)`) and in the budget alike, so
   budget_open equals last year's budget_close plus authorization_added exactly. Disclosed program purchases of $1
@@ -1702,7 +1702,7 @@ The ratios: total debt / EBITDA, net debt / EBITDA, EBITDA / net interest, EBIT 
 ratio, labelled net cash (GG6). History comes from the approved annual window, point in time. Forecast years come
 only from the verified published run that `current.json` names, and only when its record matches the request: the
 same company and cutoff, the approved base set, verified with validation passed, a run id ending in its input hash,
-and the forecast file's SHA-256 equal to the record's (GG5). They are labelled "modelled, run <id>". `aegis credit
+and the forecast file's SHA-256 equal to the record's (GG5). They are labelled "modelled, run `<id>`". `aegis credit
 metrics --cik --as-of` prints the table with each year's basis; nothing is published yet (GG7).
 
 Hershey as of 2026-11-28 (history FY2019–FY2025; FY2026–FY2030 from run `20261202T210421.356488Z-623c2fe45b7c`, the
@@ -1991,8 +1991,8 @@ approved quarterly inputs, so they show "n.a.".
   consolidated net interest expense (gross − capitalized − interest income) + the counted covenant adjustments = the
   bridged PTI. The total is the sum of the printed steps. Every line comes from the LTM map's columns, except the
   adjustments, which are the calculator's counted ones. The bridged PTI must equal `covenants.covenant_test`'s PTI
-  within 0.0005 $m (half the filings' $ thousands), and both must read the same filing columns. Otherwise the tie fails
-  and the ratios are withheld. The comparison prints the calculator's status, ratio and compliance; it adds no
+  within 0.0005 $m (half of the thousand dollars to which the filings round), and both must read the same filing
+  columns. Otherwise the tie fails and the ratios are withheld. The comparison prints the calculator's status, ratio and compliance; it adds no
   conclusion of its own.
 
 Hershey as of 2026-11-28, LTM to 2026-09-27 (FY2025 10-K `0001628280-26-008586` + nine months 2026 − nine months
@@ -2131,7 +2131,7 @@ available at the cutoff whose tie-outs all pass (2026-09-27 for the 2026-11-28 c
 - **Outputs.** The first funding gap (cash below zero after all available capacity), the peak draw, each dated
   principal payment with its refinanced part and the residual need (the unrefinanced part less cash above the
   minimum and undrawn capacity, floored at zero), and the minimum-cash shortfall apart. Everything is labelled
-  "modelled, quarterly allocation of run <id>". A gap is a finding (exit 0); a failed check or an unapproved table
+  "modelled, quarterly allocation of run `<id>`". A gap is a finding (exit 0); a failed check or an unapproved table
   exits 2.
 
 For the base run at 2026-11-28, the first gap is 586.2 at 2030-10-21, when the revolver expires and CP is repaid.
@@ -3752,6 +3752,13 @@ support removes only sensitive data such as passwords. So:
   It is a condition of gate G6. `aegis release check` reads one version of the files, so it cannot see this (L167).
 - The approval to publish (H8) names the exact commit and GitHub's own id for the repository, because the trial has had
   the same name.
+- Since 2026-12-26 the repository is public, so every upload is public at once (D-251). A later commit is therefore made
+  on the owner's computer first. The export with its final check, the tests, and a search of the commit with its author
+  and message come before the upload. Guohuan then approves the exact commit, GitHub's id of the repository and the list
+  of changed files. The run on GitHub and the search of the whole repository come right after it. A failed run can be
+  repaired with one more commit; a detail that was shown cannot be taken back (Codex BBJ3).
+- If such a commit only makes the evidence clearer, gate G6 stays closed after a review of the difference, once the checks
+  above hold. A change of a criterion, the verdict, a calculation or what is published opens it again (Codex BBI6, D-252).
 
 ### 36.2 Share prices (H3; D-245)
 

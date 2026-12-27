@@ -184,6 +184,38 @@ def test_a_wrong_link_is_found():
     assert bad_links("docs/A.md", "[a](../README.md) [b](x/y.png) [c](../docs/B.md)\n", decided) == ["../docs/B.md"]
 
 
+def shown_wrong(text: str) -> list[str]:
+    """What GitHub does not show as it is written (D-252). A bar ends a table cell, also between backticks, unless a
+    backslash stands before it, and a row's cells beyond the head's are dropped. Rows without a head line are no table.
+    A word in angle brackets is read as HTML and dropped, and two dollar signs can make a formula of what is between."""
+    wrong = []
+    for table in re.findall(r"(?:^ *\|.*\n?)+", prose(text), re.M):
+        rows = table.splitlines()
+        cells = [len(re.split(r"(?<!\\)\|", row.strip())) for row in rows]
+        if len(rows) < 2 or not re.fullmatch(r" *\|(?: *:?-+:? *\|)+ *", rows[1]):
+            wrong.append(f"no head: {rows[0]}")
+        wrong += [f"uneven: {row}" for row, n in zip(rows, cells, strict=True) if n != cells[0]]
+    for part in re.split(r"\n\s*\n|\n(?= *(?:[-*+]|\d+\.) )|\n(?= *\|)|\n(?=#)", prose(text)):
+        for piece in re.split(r"(?<!\\)\|", re.sub(r"`[^`]*`", "", part)):
+            wrong += [f"HTML: {tag}" for tag in re.findall(r"<[A-Za-z/!][^<>]*>", piece)]
+            wrong += [f"formula: {found}" for found in re.findall(r"\$(?=[^\s$])[^$]*\$(?![0-9A-Za-z])", piece)]
+    return wrong
+
+
+def test_github_shows_every_document_as_it_is_written(decided):
+    documents = [n for n, decision in decided.items() if n.endswith(".md") and decision != release.PRIVATE]
+    assert {n: wrong for n in documents if (wrong := shown_wrong(read(n)))} == {}
+
+
+def test_what_github_shows_wrongly_is_found():
+    head = "| a | b |\n|---|---|\n"
+    good = f"{head}| `x\\|y` | $5 and $6 |\n\n- `<id>` for $5\n- in $ millions\n\n```text\n| 1 | <id>\n```\n"
+    assert shown_wrong(good) == []
+    assert shown_wrong(f"{head}| 1 |\n| `x|y` | 2 |\n") == ["uneven: | 1 |", "uneven: | `x|y` | 2 |"]
+    assert shown_wrong(f"{head}| 1 | 2 |\n\n| 3 | 4 |\n| 5 | 6 |\n") == ["no head: | 3 | 4 |"]
+    assert shown_wrong("run <id>, by unit ($m, $m from $, x)\n") == ["HTML: <id>", "formula: $m from $"]
+
+
 def unpublished(word: str, decided: dict[str, str]) -> bool:
     """Whether everything at or below a path is private, so that the public copy does not have it (D-245)."""
 
@@ -277,9 +309,10 @@ def test_the_figures_of_the_readme_are_the_approved_ones(approved):
         f"| Discount rate (WACC) | {d['wacc']:.2%} | modelled, from market rates and cited inputs usable at "
         f"{b['cutoff']} |",
         f"| Long-term growth | {d['growth']:.2%} a year | Claude's judgment, from FY2031 on |",
-        f"| Debt / EBITDA | {leverage['value']:.2f}x | reported, FY2025 |",
+        f"| Debt / EBITDA | {leverage['value']:.2f}x | calculated from reported FY2025 figures |",
         f"Hershey's bank credit line of ${line:,.1f} million ends on {ladder['expiry']}.",
-        f"It is short by ${gap['gap']:,.1f} million, and ${gap['shortfall']:,.1f} million would need refinancing",
+        f"first shows a gap on it: ${gap['gap']:,.1f} million, and ${gap['shortfall']:,.1f} million would need "
+        f"refinancing",
     ]
     assert gap["when"] == ladder["expiry"] and [s for s in expected if s not in flat("README.md")] == []
     assert figures(read("README.md")) == sum(map(figures, expected), Counter())

@@ -21,7 +21,7 @@ has approved it. Every credit exposure in it is **simulated**.
 | Enterprise value | $43,002.3 million | modelled, base case, at 2026-09-27; 83% of it lies beyond FY2030 |
 | Discount rate (WACC) | 6.58% | modelled, from market rates and cited inputs usable at 2026-11-28 |
 | Long-term growth | 2.50% a year | Claude's judgment, from FY2031 on |
-| Debt / EBITDA | 2.78x | reported, FY2025 |
+| Debt / EBITDA | 2.78x | calculated from reported FY2025 figures |
 
 ## Run it
 
@@ -54,9 +54,10 @@ Hershey's bank credit line of $1,875.0 million ends on 2030-10-21. Should the fo
   report for the third quarter of 2026 still gives the same end date (0001628280-26-068136).
 - **Decision.** Guohuan chose no renewal (D-059). The model has a rule behind it: a line that has expired cannot lend.
   Hershey's notes are treated the other way: a new one replaces each one that falls due (D-059, L165).
-- **Result.** The base case pays everything that falls due until that day, and then runs out of cash. It is short by
-  $586.2 million, and $1,272.4 million would need refinancing to keep the minimum cash. The credit memo calls this "a
-  refinancing date to plan for, not a forecast of default".
+- **Result.** Under these two assumptions the model pays everything that falls due until that day and first shows a gap
+  on it: $586.2 million, and $1,272.4 million would need refinancing to keep the minimum cash. The gap follows from the
+  assumptions. It does not say that Hershey will be unable to pay: the credit memo calls it "a refinancing date to plan
+  for, not a forecast of default".
 - **What would change it.** A filing that shows an extension or a new line. The assumption would get a new value and a
   new source, Guohuan would approve the set again, and every result would be run again.
 

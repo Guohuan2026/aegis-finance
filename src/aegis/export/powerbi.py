@@ -449,9 +449,9 @@ def dictionary() -> str:
     for t in SCHEMA:
         lines += [f"## {t.name} ({t.kind})", "", t.description, "", f"Key: {', '.join(t.key)}", "",
                   "| Column | Type | Required | Description |", "|---|---|---|---|"]  # fmt: skip
-        lines += [
-            f"| {c.name} | {TYPES[c.type]} | {'no' if c.nullable else 'yes'} | {c.description} |" for c in t.columns
-        ]
+        for c in t.columns:  # a bar inside a cell would end the cell on GitHub (D-252)
+            said = c.description.replace("|", "\\|")
+            lines.append(f"| {c.name} | {TYPES[c.type]} | {'no' if c.nullable else 'yes'} | {said} |")
         lines.append("")
     lines += ["## Relationships", "", "Every relationship is many-to-one, filtering from dimension to fact.", "",
               "| Fact column | Dimension key |", "|---|---|"]  # fmt: skip

@@ -709,7 +709,7 @@ price input (D-003, H3); the peer list and the SEC User-Agent for peer ingest; f
 
 - **Depends on:** G4 and G5. Both passed (G5 on 2026-12-18, D-213; G4 under amended design v2 on 2026-12-23, D-231).
   **Planned (D-232, Codex BAI); increments 1, 1b and 2 to 7 built (D-233, D-236 to D-244); 8, the release, done
-  (D-245 to D-250). G6 closed with one waiver on 2026-12-26 (D-250).**
+  (D-245 to D-252). G6 closed with one waiver on 2026-12-26 (D-250); public since then (H8, D-251).**
   M5's approved reports were written before the pass, and those that mention G4 still say it failed (L153).
 - **Work:** a keyless **public fixture** built only from inputs cleared for redistribution (if no
   price is cleared under H3, the public DCF and credit case stay populated and reverse DCF needs a
@@ -760,9 +760,10 @@ price input (D-003, H3); the peer list and the SEC User-Agent for peer ingest; f
      every figure to the page and the approved results. A private part of this step is not described here (D-246).
   8. **Release.** Guohuan creates a private repository from the allowlist (H2); CI must be green on the exact release
      commit; the fixture is reproduced on a second machine; then the G6 review and Guohuan's decision on making it
-     public (H8). Hosting an app is a separate approval. **Done** (D-245 to D-250): Guohuan decided to publish no share
+     public (H8). Hosting an app is a separate approval. **Done** (D-245 to D-252): Guohuan decided to publish no share
      price (H3) and allowed a private repository (H2). `aegis release export` makes its files. A first upload on
      2026-12-25 was a trial, green on GitHub's Linux machine (D-246), and Codex reviewed the step (D-247). The typed
      closes agree with a second source, Codex's condition at G3 (D-248, L101). On 2026-12-26 Guohuan made the public
      repository anew, without the trial. Its first run is green, the case is the same there, G6 is closed with one
-     waiver, and Guohuan decided that it becomes public (H8, D-250).
+     waiver, and Guohuan made it public by their own hand (H8, D-250, D-251). On 2026-12-27 Codex reviewed the waiver,
+     the verdict and the public files: the verdict stands, and its corrections are made (D-252).

@@ -29,12 +29,14 @@ session id. The folder is cut from the public copy, and `data/public/CHECKSUMS.j
 
 On 2026-12-25 the check took two long decimals in the monitor's treasury table for keys (D-241). They are shares of a
 revenue change with 32 decimals. The rule for that one file now says so. It holds only for the exact file that was
-reviewed, and only for a decimal that fills its field in one named column: a key anywhere else is still found.
+reviewed, and only for a decimal that fills its field in one named column. Everywhere else the check looks for keys as
+before.
 
 **What the check cannot do.** It knows the forms of private details listed in `src/aegis/release.py`, not every
-possible one, and it does not read pictures: a file that is not text ships only as the exact bytes a person reviewed. It
-finds a typed price only as the number itself, not a number worked out from one (L166). A person reads the release
-before it is published; what was read is in L168.
+possible one, and it does not read pictures: a file that is not text ships only as the exact bytes that Claude looked at.
+It finds a typed price only as the number itself, not a number worked out from one (L166). So the release has to be read
+as well. Two AI models read it: Claude, which also wrote it, and Codex, which read parts. The only person known to have
+read any of it as a release is Guohuan, who read the README (L168).
 
 ## Where this copy comes from
 

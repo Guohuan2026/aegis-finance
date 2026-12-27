@@ -15,7 +15,7 @@ in them was typed or changed by hand.
 | `run_log_extract.jsonl` | The approved results: 26 lines of this project's run log, 25 of them unchanged; from one line a private folder is cut in two places | this project |
 | `CHECKSUMS.json` | What must come out: a checksum for each result, and which entries each report is checked against | this project |
 | `forecasts/` | The six approved forecasts in $ millions, one file each: the base case, the downside and four stresses. Modelled estimates, not predictions | this project |
-| `excel_check.json` | What Microsoft Excel calculated in the base case's workbook, as published and with one input changed, compared with the model (452 cells) and with LibreOffice (all 4,411 formula cells). Claude worked in Excel. No person has done it by hand, which Guohuan waived (`docs/LIMITATIONS.md`, L164). The files Excel saved are not here, because they hold the name of its user | this project |
+| `excel_check.json` | What Microsoft Excel calculated in the base case's workbook, as published and with one input changed, compared with the model (448 cells), with 4 reported figures of the opening year, and with LibreOffice (all 4,411 formula cells). Claude worked in Excel. No person has done it by hand, which Guohuan waived (`docs/LIMITATIONS.md`, L164). The files Excel saved are not here, because they hold the name of its user | this project |
 | `powerbi_v2/` | The issuer monitor as it was logged: nine tables, each as CSV and Parquet, and their manifest. The figures of 46 companies come from their SEC filings; every exposure is **simulated** | this project, from SEC filings |
 | `powerbi_v2_log.jsonl` | The line of this project's run log that names those tables and their hashes, unchanged | this project |
 

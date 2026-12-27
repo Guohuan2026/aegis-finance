@@ -4,7 +4,7 @@
 (`*` also crosses folders). The files are those git tracks or would add. A file without a decision, a pattern clash,
 a private detail in a file that ships or is held, or a typed closing price in one that ships is a problem. It names
 the file, the line and the kind of finding, never the text found. A file that is not text ships only as the exact
-bytes a person reviewed, and a link never does. A number that equals a typed close by chance may stay in a file whose
+bytes that were reviewed, and a link never does. A number that equals a typed close by chance may stay in a file whose
 rule says why, again for the exact reviewed bytes only (D-239), and so may a long decimal that looks like a key, when
 it fills its field of the CSV column that the rule names (D-241). The check reads only. `export` copies what `shipped`
 returns after the final check, which allows no hold and needs the local price input, into a new folder (D-245), and

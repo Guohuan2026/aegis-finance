@@ -152,7 +152,7 @@ LibreOffice 26.8.3.1 is optional: it recalculates the workbook in tests and with
 - The page listens on your own computer only and sends no usage statistics.
 - The CI recipe pins its actions by commit and has a read-only token.
 - `aegis release check` looks for private details, keys and the typed share prices before anything is published. It
-  knows their usual forms, not every possible one, so a person must read the release too (L156, L166).
+  knows their usual forms, not every possible one, so the release has to be read as well (L156, L166, L168).
 - The public repository is a copy. `aegis release export` makes it from one saved version and compares every file with
   what git saved; the private history and fourteen files stay with the owner ([RELEASE_SOURCES](RELEASE_SOURCES.md),
   D-245, D-247).

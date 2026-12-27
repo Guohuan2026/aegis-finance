@@ -75,7 +75,7 @@ Key: figure_key
 
 | Column | Type | Required | Description |
 |---|---|---|---|
-| figure_key | VARCHAR | yes | tool|figure|stress|bucket|scope |
+| figure_key | VARCHAR | yes | tool\|figure\|stress\|bucket\|scope |
 | tool | VARCHAR | yes | the treasury table's tool |
 | figure | VARCHAR | yes | the treasury table's figure |
 | stress | VARCHAR | no | the treasury table's stress |
